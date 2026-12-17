@@ -86,12 +86,9 @@ export default function HomePage() {
       {/* GALLERY PREVIEW */}
       <section className="py-14 md:py-20 border-t border-border">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
-          <div className="flex items-end justify-between mb-8 md:mb-12">
-            <div>
-              <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</span>
-              <h2 className="font-display text-5xl md:text-6xl mt-4">{h.platesTitle}</h2>
-            </div>
-            <Link to={to("/gallery")} className="link-elegant text-[0.72rem] tracking-luxury uppercase font-sans hidden md:inline">
+          <div className="flex items-baseline justify-between mb-6 md:mb-8">
+            <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</h2>
+            <Link to={to("/gallery")} className="link-elegant text-[0.72rem] tracking-luxury uppercase font-sans">
               {h.fullGallery}
             </Link>
           </div>
