@@ -364,7 +364,7 @@ h1, h2, h3, h4, .font-display, .font-sans, .btn-noir { font-size-adjust: none; }
   width: 260vw;
   height: auto;
   left: 60%;
-  top: -130px;
+  top: -70px;
   transform: translateX(-50%);
   opacity: 0.8;
   pointer-events: none;
