@@ -1,5 +1,5 @@
 ---
-title: Гроза
+title: Винни
 date: 2025-11-28
 tags: Stories
 cover: 2025-11-28-1357-1.jpg

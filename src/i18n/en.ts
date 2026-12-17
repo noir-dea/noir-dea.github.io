@@ -139,7 +139,7 @@ en.galleryTitles = {
   "birthday-2026": "Birthday",
   "night-shift": "Night Shift",
   "but-its-true": "But It's True",
-  "storm": "Storm",
+  "storm": "Vinnie",
   "portrait": "Portrait",
   "pov": "POV",
   "frames": "Frames",

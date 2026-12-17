@@ -138,7 +138,7 @@ const ru: Dict = {
     "birthday-2026": "День рождения",
     "night-shift": "Ночная смена",
     "but-its-true": "Но это правда",
-    "storm": "Гроза",
+    "storm": "Винни",
     "portrait": "Портрет",
     "pov": "POV",
     "frames": "Фреймы",
