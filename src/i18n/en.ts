@@ -2,14 +2,14 @@
 const en = {
   meta: {
     siteTitle: "Noir Dea — A Paranormal Detective Comic",
-    read: "Read — Noir Dea",
+    read: "Comic — Noir Dea",
     prologue: "Prologue — Noir Dea",
     gallery: "Gallery — Noir Dea",
     about: "About — Noir Dea",
     blog: "Blog — Noir Dea",
   },
   nav: {
-    read: "Read",
+    read: "Comic",
     blog: "Blog",
     gallery: "Gallery",
     about: "About",

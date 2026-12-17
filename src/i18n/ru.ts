@@ -4,14 +4,14 @@ import type { Dict } from "./en";
 const ru: Dict = {
   meta: {
     siteTitle: "Noir Dea — комикс в жанре паранормальный детектив",
-    read: "Читать — Noir Dea",
+    read: "Комикс — Noir Dea",
     prologue: "Пролог — Noir Dea",
     gallery: "Галерея — Noir Dea",
     about: "О проекте — Noir Dea",
     blog: "Блог — Noir Dea",
   },
   nav: {
-    read: "Читать",
+    read: "Комикс",
     blog: "Блог",
     gallery: "Галерея",
     about: "О проекте",
