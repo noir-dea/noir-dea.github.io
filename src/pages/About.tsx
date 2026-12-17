@@ -1,16 +1,28 @@
-import { useLang, useTitle } from "@/i18n";
+import { useEffect, useState } from "react";
+import { useLang, useTitle, type Lang } from "@/i18n";
 import { asset } from "@/config";
 
 const sectionIds = ["author", "comic", "world", "characters"] as const;
-const characterImages = [
-  { src: "gallery/are-you-listening.jpg", pos: "60% 25%" },
-  { src: "gallery/accidental-coffee.jpg", pos: "35% 15%" },
+// Character sheets live in public/characters/<lang>/<file>.jpg.
+// Add a language to `langs` once its sheet is uploaded; others fall back to Russian.
+const characterSheets = [
+  { file: "kassandra.jpg", langs: ["ru"] as Lang[] },
+  { file: "vincente.jpg", langs: ["ru"] as Lang[] },
 ];
+const sheetSrc = (i: number, lang: Lang) =>
+  asset(`characters/${characterSheets[i].langs.includes(lang) ? lang : "ru"}/${characterSheets[i].file}`);
 
 export default function AboutPage() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const a = t.about;
   useTitle(t.meta.about);
+  const [open, setOpen] = useState<number | null>(null);
+  useEffect(() => {
+    if (open === null) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
 
   return (
     <div className="pt-28">
@@ -66,9 +78,9 @@ export default function AboutPage() {
             <div className="grid sm:grid-cols-2 gap-8 mt-8">
               {a.characters.map((c, i) => (
                 <figure key={c.name} className="group">
-                  <div className="gallery-card aspect-[3/4] mb-5">
-                    <img src={asset(characterImages[i].src)} alt={c.name} className="w-full h-full object-cover" style={{ objectPosition: characterImages[i].pos }} loading="lazy" />
-                  </div>
+                  <button type="button" onClick={() => setOpen(i)} className="gallery-card block w-full aspect-[1283/1600] mb-5 cursor-zoom-in">
+                    <img src={sheetSrc(i, lang)} alt={c.name} className="w-full h-full object-cover" loading="lazy" />
+                  </button>
                   <figcaption>
                     <div className="text-[0.65rem] tracking-luxury uppercase text-gold/80 font-sans">{c.role}</div>
                     <div className="font-display text-2xl mt-2">{c.name}</div>
@@ -80,6 +92,20 @@ export default function AboutPage() {
           </article>
         </div>
       </div>
+      {open !== null && (
+        <div
+          className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 md:p-10 fade-in-slow"
+          onClick={() => setOpen(null)}
+        >
+          <button className="absolute top-5 right-6 text-gold text-3xl font-display" aria-label={t.gallery.close} onClick={() => setOpen(null)}>×</button>
+          <img
+            src={sheetSrc(open, lang)}
+            alt={a.characters[open].name}
+            className="max-h-[90vh] w-auto max-w-full shadow-[var(--shadow-elegant)]"
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
     </div>
   );
 }
