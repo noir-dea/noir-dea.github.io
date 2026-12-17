@@ -14,7 +14,8 @@ export default function BlogPage({ section = "blog" }: { section?: "blog" | "sto
   }, []);
   const [tagState, setTag] = useState<string | null>(saved.tag ?? null);
   const tag = stories ? null : tagState;
-  const [day, setDay] = useState<string | null>(saved.day ?? null);
+  const [dayState, setDay] = useState<string | null>(saved.day ?? null);
+  const day = stories ? null : dayState;
   const [open, setOpen] = useState<"tags" | "cal" | null>(saved.open ?? null);
   useEffect(() => {
     try { sessionStorage.setItem(`${section}Filter`, JSON.stringify({ tag: tagState, day, open })); } catch {}
@@ -43,7 +44,7 @@ export default function BlogPage({ section = "blog" }: { section?: "blog" | "sto
           <h1 className="font-display text-4xl md:text-6xl mt-6 leading-none">{b.title}</h1>
           <p className="font-serif italic text-xl text-foreground/70 mt-6 max-w-2xl">{b.subtitle}</p>
 
-          {items.length > 0 && (
+          {!stories && items.length > 0 && (
             <div className="mt-8">
               <div className="flex flex-wrap items-center gap-2">
                 {!stories && tags.length > 0 && (
