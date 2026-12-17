@@ -108,7 +108,7 @@ export default function AboutPage() {
                   <figcaption>
                     <div className="text-[0.65rem] tracking-luxury uppercase text-gold/80 font-sans">{c.role}</div>
                     <div className="font-display text-2xl mt-2">{c.name}</div>
-                    <p className="text-sm text-foreground/65 italic mt-2 leading-relaxed">{c.note}</p>
+                    <p className="font-serif text-base md:text-lg text-foreground/75 italic mt-2 leading-relaxed">{c.note}</p>
                   </figcaption>
                 </figure>
               ))}
