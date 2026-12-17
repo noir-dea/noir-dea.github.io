@@ -78,14 +78,8 @@ const en = {
       world: "The World of Dea",
       characters: "Main Characters",
     },
-    authorP: [
-      "Noir Dea is the work of an illustrator who prefers to remain in the wings — a private hand guided by black ink, antique photographs, and the literature of small, haunted towns.",
-      "Each plate is rendered in patient layers: pencil, then ink wash, then a single touch of gold for whatever still refuses the dark.",
-    ],
-    comicP: [
-      "Noir Dea is a paranormal noir detective comic told in serialized chapters. It follows an unnamed investigator returning to a city he once swore never to enter again, drawn back by a wave of disappearances tied to rituals older than any official record.",
-      "The series is conceived as twelve chapters — a season of fog — published as the work allows, never as the calendar demands.",
-    ],
+    authorP: ["I'm Aleu, and I sign my work as aleoo.w. I'm a nomadic artist and graphic designer: for over ten years I've created logos and artwork for bands, audiobook covers, merchandise and animation, and I teach vector illustration at an online school. I've loved detective stories and the uncanny since childhood, along with noir, sci-fi, horror, video games and D&D, and I adore making up stories."],
+    comicP: ["Noir Dea is a black-and-white webtoon about a detective and a medium who investigate a string of ritual crimes in the old city of Dea, by deduction and by less orthodox means, while trying to get along with each other. New chapters appear on Webtoon in English, with the Russian edition on Telegram and VK."],
     worldP: [
       "Dea is a port city that does not appear on contemporary maps. Its streets curve as if drawn from memory; its cathedral stands taller than its tallest hill. The river that runs through it has six known names and at least one that is forbidden.",
       "Beneath the city, an older Dea endures — vaults, archives, and chambers whose original purposes have been carefully forgotten. Most of what occurs in the comic happens above them. Most.",
