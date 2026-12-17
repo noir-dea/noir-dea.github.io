@@ -48,11 +48,16 @@ export default function AboutPage() {
         </aside>
 
         <div className="md:col-span-9 space-y-14 md:space-y-20">
-          <article id="author" className="scroll-mt-32">
-            <h2 className="font-display text-4xl md:text-5xl">{a.sections.author}</h2>
-            <div className="gold-rule w-24 mt-4 mb-6" />
-            <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
-              {a.authorP.map((p) => <p key={p}>{p}</p>)}
+          <article id="author" className="scroll-mt-32 relative">
+            <div aria-hidden className="author-photo relative -mx-6 h-[400px] sm:h-[460px] md:absolute md:mx-0 md:right-0 md:-top-6 md:h-[calc(100%+3rem)] md:w-[48%]">
+              <img src={asset("about/author.jpg")} alt="" className="w-full h-full object-cover object-[50%_22%] opacity-85" loading="lazy" />
+            </div>
+            <div className="relative -mt-24 md:mt-0 md:max-w-[54%] md:min-h-[420px]">
+              <h2 className="font-display text-4xl md:text-5xl">{a.sections.author}</h2>
+              <div className="gold-rule w-24 mt-4 mb-6" />
+              <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
+                {a.authorP.map((p) => <p key={p}>{p}</p>)}
+              </div>
             </div>
           </article>
 
