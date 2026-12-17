@@ -3,7 +3,6 @@
 export type Artwork = { id: string; file: string; year: string };
 
 export const artworks: Artwork[] = [
-  { id: "eye-to-eye", file: "blog/2026-12-04-nd203-1.jpg", year: "2026" },
   { id: "j-veux", file: "gallery/j-veux.jpg", year: "2026" },
   { id: "birthday-2026", file: "blog/2026-09-10-1834-1.jpg", year: "2026" },
   { id: "not-that-girl", file: "gallery/not-that-girl.jpg", year: "2026" },
@@ -30,12 +29,10 @@ export const artworks: Artwork[] = [
   { id: "red-thread", file: "blog/2024-12-22-795-1.jpg", year: "2024" },
   { id: "kessa-character", file: "blog/2024-11-08-730-1.jpg", year: "2024" },
   { id: "fell-in-love", file: "blog/2024-03-05-416-1.jpg", year: "2024" },
-  { id: "friday", file: "blog/2023-12-01-277-1.jpg", year: "2023" },
   { id: "ghosts-of-the-past", file: "blog/2023-11-24-252-1.jpg", year: "2023" },
   { id: "lessentiel", file: "blog/2023-11-22-249-1.jpg", year: "2023" },
   { id: "longtemps", file: "blog/2023-11-20-247-1.jpg", year: "2023" },
   { id: "rainy", file: "blog/2023-11-19-244-1.jpg", year: "2023" },
-  { id: "little-things", file: "blog/2023-11-17-241-1.jpg", year: "2023" },
   { id: "stoyali-zveri", file: "blog/2023-10-17-119-1.jpg", year: "2023" },
   { id: "friday-13", file: "blog/2023-10-13-104-1.jpg", year: "2023" },
   { id: "breakwaters", file: "blog/2023-09-28-43-1.jpg", year: "2023" },

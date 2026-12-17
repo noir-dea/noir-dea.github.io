@@ -34,9 +34,9 @@
   --color-burgundy: var(--burgundy);
   --color-ivory: var(--ivory);
   --color-charcoal: var(--charcoal);
-  --font-display: 'Times New Roman', 'Tinos', Times, serif;
-  --font-serif: 'Times New Roman', 'Tinos', Times, serif;
-  --font-sans: Arial, 'Arimo', Helvetica, sans-serif;
+  --font-display: 'Forum', 'Times New Roman', serif;
+  --font-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-sans: 'Inter', Arial, sans-serif;
 }
 
 :root {
@@ -348,3 +348,8 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
 p, li, blockquote, figcaption { text-wrap: pretty; }
 h1, h2, h3 { text-wrap: balance; }
 
+
+/* Cormorant Garamond has small lowercase letters: read it ~12% larger.
+   Headings (Forum) and small caps (Inter) keep their own sizes. */
+body, .font-serif, .prose-noir { font-size-adjust: 0.45; }
+h1, h2, h3, h4, .font-display, .font-sans, .btn-noir { font-size-adjust: none; }
