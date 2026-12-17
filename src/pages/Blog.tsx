@@ -47,8 +47,8 @@ export default function BlogPage() {
           ) : (
             <ul>
               {visible.map(({ p, v, fallback }) => (
-                <li key={p.slug} id={`post-${p.slug}`} className="scroll-mt-28 border-t border-border last:border-b">
-                  <Link to={to(`/blog/${p.slug}`)} className="group grid md:grid-cols-12 gap-6 md:gap-10 py-8">
+                <li key={p.slug} id={`post-${p.slug}`} className="scroll-mt-28 max-md:mb-5 max-md:border max-md:border-gold/15 max-md:bg-white/[0.035] md:border-t md:border-border md:last:border-b">
+                  <Link to={to(`/blog/${p.slug}`)} className="group grid md:grid-cols-12 gap-4 md:gap-10 p-4 md:px-0 md:py-8">
                     {v.cover && (
                       <div className="md:col-span-4 gallery-card aspect-[4/3]">
                         <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover" loading="lazy" />
@@ -60,8 +60,8 @@ export default function BlogPage() {
                         {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
                         {fallback && <span className="border border-gold/40 text-gold px-2 py-0.5">{b.onlyIn}</span>}
                       </div>
-                      <h2 className="font-display text-3xl md:text-4xl mt-3 group-hover:text-gold transition-colors">{v.title}</h2>
-                      <p className="font-serif text-lg text-foreground/70 mt-3 leading-relaxed">{v.excerpt}</p>
+                      <h2 className="font-display text-2xl md:text-4xl mt-3 group-hover:text-gold transition-colors">{v.title}</h2>
+                      <p className="font-serif text-lg text-foreground/70 mt-3 leading-relaxed max-md:line-clamp-3">{v.excerpt}</p>
                       <span className="inline-block mt-4 text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.readMore}</span>
                     </div>
                   </Link>
