@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import heroImg from "@/assets/hero-noir.jpg";
 import { useLang, useTitle } from "@/i18n";
@@ -14,6 +15,8 @@ function scrollToStory() {
 
 export default function HomePage() {
   const { t, to, lang } = useLang();
+  // six random artworks, picked once per page load
+  const [randomArts] = useState(() => [...artworks].sort(() => Math.random() - 0.5).slice(0, 6));
   const latestStories = posts.map((p) => ({ p, ...pick(p, lang) })).filter((x) => x.v.tags.some((tg) => tg.toLowerCase() === "stories")).slice(0, 3);
   const h = t.home;
   useTitle(t.meta.siteTitle);
@@ -87,7 +90,7 @@ export default function HomePage() {
           {/* 3×2 grid fading into the dark */}
           <div className="relative">
             <div className="grid grid-cols-3 gap-1.5 md:gap-4">
-              {artworks.slice(0, 6).map((a) => (
+              {randomArts.map((a) => (
                 <Link key={a.id} to={to("/gallery")} className="block aspect-square overflow-hidden">
                   <img src={asset(a.file)} alt={t.galleryTitles[a.id] ?? ""} className="w-full h-full object-cover" loading="lazy" />
                 </Link>
