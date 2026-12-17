@@ -17,15 +17,14 @@ function scrollToStory() {
   const target = el.getBoundingClientRect().top + start - 64;
   const dist = target - start;
   const dur = 650;
-  let t0: number | null = null;
+  const t0 = performance.now();
   const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-  const step = (ts: number) => {
-    if (t0 === null) t0 = ts;
-    const p = Math.min((ts - t0) / dur, 1);
+  const step = () => {
+    const p = Math.min((performance.now() - t0) / dur, 1);
     window.scrollTo({ top: start + dist * ease(p), behavior: "instant" as ScrollBehavior });
-    if (p < 1) requestAnimationFrame(step);
+    if (p < 1) setTimeout(step, 16);
   };
-  requestAnimationFrame(step);
+  step();
 }
 
 export default function HomePage() {
