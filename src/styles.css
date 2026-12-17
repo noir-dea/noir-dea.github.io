@@ -267,3 +267,9 @@
 .prose-noir ol { list-style: decimal; padding-left: 1.4em; }
 .prose-noir img { width: 100%; height: auto; margin: 2em 0; }
 .prose-noir hr { border: 0; height: 1px; background: linear-gradient(to right, transparent, var(--gold) 50%, transparent); margin: 3em auto; width: 40%; }
+
+/* Scroll-down cue on the hero */
+@keyframes scroll-cue { 0%, 100% { transform: translateY(0); opacity: .55; } 50% { transform: translateY(8px); opacity: 1; } }
+.scroll-cue { animation: scroll-cue 1.8s ease-in-out infinite; }
+.scroll-cue path:last-child { animation: scroll-cue 1.8s ease-in-out .15s infinite; }
+@media (prefers-reduced-motion: reduce) { .scroll-cue, .scroll-cue path { animation: none; } }

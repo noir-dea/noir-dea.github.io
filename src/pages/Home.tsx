@@ -43,13 +43,22 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 text-gold/60 text-[0.65rem] tracking-luxury font-sans fade-in-slow uppercase" style={{ animationDelay: "1.2s" }}>
-          {h.scroll}
-        </div>
+        <button
+          type="button"
+          aria-label={h.scroll}
+          onClick={() => document.getElementById("story")?.scrollIntoView({ behavior: "smooth" })}
+          className="absolute bottom-8 left-1/2 -translate-x-1/2 text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
+          style={{ animationDelay: "1.2s" }}
+        >
+          <svg className="scroll-cue" width="28" height="30" viewBox="0 0 28 30" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M5 4 L14 12 L23 4" />
+            <path d="M5 16 L14 24 L23 16" />
+          </svg>
+        </button>
       </section>
 
       {/* STORY */}
-      <section className="py-16 md:py-24 px-6 md:px-12">
+      <section id="story" className="scroll-mt-16 py-16 md:py-24 px-6 md:px-12">
         <div className="max-w-[1100px] mx-auto grid md:grid-cols-12 gap-6 md:gap-12 items-start">
           <div className="md:col-span-4">
             <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storyEyebrow}</span>
