@@ -49,18 +49,18 @@ export default function BlogPage() {
               {visible.map(({ p, v, fallback }) => (
                 <li key={p.slug} id={`post-${p.slug}`} className="scroll-mt-28 mb-5 md:mb-6 border border-gold/15 bg-white/[0.035]">
                   <Link to={to(`/blog/${p.slug}`)} className="group grid md:grid-cols-12 gap-4 md:gap-8 p-4 md:p-6">
+                    <div className="md:col-span-12 -mb-1 md:-mb-4 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
+                      <span>{formatDate(v.date, lang)}</span>
+                      {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
+                      {fallback && <span className="border border-gold/40 text-gold px-2 py-0.5">{b.onlyIn}</span>}
+                    </div>
                     {v.cover && (
                       <div className="md:col-span-4 gallery-card aspect-[4/3]">
                         <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover" loading="lazy" />
                       </div>
                     )}
                     <div className={v.cover ? "md:col-span-8" : "md:col-span-12"}>
-                      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
-                        <span>{formatDate(v.date, lang)}</span>
-                        {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
-                        {fallback && <span className="border border-gold/40 text-gold px-2 py-0.5">{b.onlyIn}</span>}
-                      </div>
-                      <h2 className="font-display text-2xl md:text-4xl mt-3 group-hover:text-gold transition-colors">{v.title}</h2>
+                      <h2 className="font-display text-2xl md:text-4xl group-hover:text-gold transition-colors">{v.title}</h2>
                       <p className="font-serif text-lg text-foreground/70 mt-3 leading-relaxed max-md:line-clamp-3">{v.excerpt}</p>
                       <span className="inline-block mt-4 text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.readMore}</span>
                     </div>
