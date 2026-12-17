@@ -77,8 +77,8 @@ export default function HomePage() {
       </section>
 
       {/* STORY */}
-      <section id="story" className="scroll-mt-16 py-16 md:py-24 px-6 md:px-12">
-        <div className="max-w-[1100px] mx-auto grid md:grid-cols-12 gap-6 md:gap-12 items-start">
+      <section id="story" className="scroll-mt-16 py-16 md:py-24">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 items-start">
           <div className="md:col-span-4">
             <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storyEyebrow}</span>
             <h2 className="font-display text-5xl md:text-6xl leading-tight mt-6">
@@ -95,8 +95,8 @@ export default function HomePage() {
       </section>
 
       {/* GALLERY PREVIEW */}
-      <section className="py-14 md:py-20 px-6 md:px-12 border-t border-border">
-        <div className="max-w-[1400px] mx-auto">
+      <section className="py-14 md:py-20 border-t border-border">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <div className="flex items-end justify-between mb-8 md:mb-12">
             <div>
               <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</span>

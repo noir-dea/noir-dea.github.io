@@ -12,16 +12,16 @@ export default function ComicPage() {
   return (
     <div className="pt-28 pb-4">
       <section className="pb-8 md:pb-12 border-b border-border">
-        <div className="max-w-[1100px] mx-auto px-6 md:px-[5.5rem]">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{c.eyebrow}</span>
           <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{c.title}</h1>
           <p className="font-serif italic text-xl text-foreground/70 mt-6 max-w-2xl">{c.subtitle}</p>
         </div>
       </section>
 
-      <div className="max-w-[1100px] mx-auto px-6 md:px-12 py-10 md:py-14">
+      <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-10 md:py-14">
         <div
-          className="chapter-card group relative block overflow-hidden border-y border-border -mx-6 md:mx-0"
+          className="chapter-card group relative block overflow-hidden border-y border-border -mx-6 md:-mx-10"
         >
           {/* Cover art behind the whole card, fading out at top and bottom */}
           <img

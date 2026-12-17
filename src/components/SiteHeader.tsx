@@ -57,7 +57,7 @@ export function SiteHeader() {
         scrolled || open ? "bg-background/90 backdrop-blur-md border-b border-border" : "bg-transparent"
       }`}
     >
-      <div className="max-w-[1400px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between gap-6">
+      <div className="max-w-[1200px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between gap-6">
         <Link to={to("/")} aria-label="Noir Dea" className="group shrink-0 text-foreground hover:text-gold transition-colors">
           <Logo name="nd" className="h-[34px] md:h-[42px] aspect-[391.53/203.78]" />
         </Link>

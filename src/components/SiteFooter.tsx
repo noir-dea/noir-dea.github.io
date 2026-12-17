@@ -6,7 +6,7 @@ export function SiteFooter() {
   const { t, to } = useLang();
   return (
     <footer className="border-t border-border mt-12 md:mt-16">
-      <div className="max-w-[1400px] mx-auto px-6 md:px-12 py-10 md:py-14 grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-8">
+      <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-10 md:py-14 grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-8">
         <div className="col-span-2 md:col-span-1">
           <div className="font-display text-3xl tracking-refined">Noir Dea</div>
           <p className="mt-4 text-sm text-muted-foreground italic max-w-xs">{t.footer.blurb}</p>
@@ -30,7 +30,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-border">
-        <div className="max-w-[1400px] mx-auto px-6 md:px-12 py-6 flex justify-between items-center text-xs text-muted-foreground font-sans tracking-refined">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-6 flex justify-between items-center text-xs text-muted-foreground font-sans tracking-refined">
           <span>© {new Date().getFullYear()} Noir Dea · {t.footer.by}</span>
           <span className="text-gold/70">— Vol. I —</span>
         </div>

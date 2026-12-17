@@ -16,8 +16,8 @@ export default function BlogPage() {
 
   return (
     <div className="pt-28">
-      <section className="px-6 md:px-12 pb-8 md:pb-12 border-b border-border">
-        <div className="max-w-[1100px] mx-auto">
+      <section className="pb-8 md:pb-12 border-b border-border">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{b.eyebrow}</span>
           <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{b.title}</h1>
           <p className="font-serif italic text-xl text-foreground/70 mt-6 max-w-2xl">{b.subtitle}</p>
@@ -40,8 +40,8 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <section className="px-6 md:px-12 py-8 md:py-12">
-        <div className="max-w-[1100px] mx-auto">
+      <section className="py-8 md:py-12">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           {visible.length === 0 ? (
             <p className="py-14 text-center font-serif italic text-xl text-foreground/60">{b.empty}</p>
           ) : (

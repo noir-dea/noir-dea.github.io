@@ -23,16 +23,16 @@ export default function GalleryPage() {
 
   return (
     <div className="pt-28">
-      <section className="px-6 md:px-12 pb-8 md:pb-12 border-b border-border">
-        <div className="max-w-[1400px] mx-auto">
+      <section className="pb-8 md:pb-12 border-b border-border">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{g.eyebrow}</span>
           <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{g.title}</h1>
           <p className="font-serif italic text-xl text-foreground/70 mt-6 max-w-2xl">{g.subtitle}</p>
         </div>
       </section>
 
-      <section className="px-6 md:px-12 py-8 md:py-12">
-        <div className="max-w-[1400px] mx-auto columns-1 sm:columns-2 lg:columns-3 gap-6">
+      <section className="py-8 md:py-12">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12 columns-1 sm:columns-2 lg:columns-3 gap-6">
           {artworks.map((item, i) => (
             <figure key={item.id} className="gallery-card mb-6 break-inside-avoid cursor-zoom-in" onClick={() => setIndex(i)}>
               <img src={asset(item.file)} alt={t.galleryTitles[item.id]} className="w-full h-auto block" loading="lazy" />
