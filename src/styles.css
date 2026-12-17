@@ -372,5 +372,5 @@ h1, h2, h3, h4, .font-display, .font-sans, .btn-noir { font-size-adjust: none; }
           mask-image: radial-gradient(ellipse 30% 42% at 50% 60%, #000 45%, transparent 100%);
 }
 @media (min-width: 768px) {
-  .story-bg { height: 215%; left: 31%; top: 50%; }
+  .story-bg { height: 195%; left: 31%; top: 49%; }
 }
