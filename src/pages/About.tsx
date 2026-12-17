@@ -70,15 +70,29 @@ export default function AboutPage() {
           </article>
 
           <article id="world" className="scroll-mt-32">
-            <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
-            <div className="gold-rule w-24 mt-4 mb-6" />
-            <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
-              {a.worldP.map((p) => <p key={p}>{p}</p>)}
-            </div>
-            <div className="grid sm:grid-cols-2 gap-8 mt-8">
-              <button type="button" onClick={() => setOpen(-1)} className="gallery-card block w-full aspect-[1283/1600] cursor-zoom-in">
-                <img src={asset("about/map.jpg")} alt={a.mapAlt} className="w-full h-full object-cover" loading="lazy" />
-              </button>
+            <div className="relative overflow-hidden border-y border-border -mx-6 md:-mx-10">
+              <img
+                aria-hidden
+                src={asset("about/map.jpg")}
+                alt=""
+                className="chapter-cover absolute inset-0 w-full h-full object-cover object-[50%_45%] opacity-60"
+                loading="lazy"
+              />
+              <div className="relative px-6 md:px-10 py-8 md:py-14">
+                <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
+                <div className="gold-rule w-24 mt-4 mb-6" />
+                <div className="space-y-4 text-lg text-foreground/85 leading-relaxed max-w-md">
+                  {a.worldP.map((p) => <p key={p}>{p}</p>)}
+                </div>
+                <div className="h-40 md:h-56" />
+                <button
+                  type="button"
+                  onClick={() => setOpen(-1)}
+                  className="flex w-full items-center justify-between gap-4 py-3 border-b border-gold/40 hover:border-gold transition-colors max-w-md group/link text-left"
+                >
+                  <span className="font-serif text-lg text-gold group-hover/link:text-foreground transition-colors">{a.mapOpen} →</span>
+                </button>
+              </div>
             </div>
           </article>
 

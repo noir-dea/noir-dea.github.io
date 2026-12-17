@@ -82,6 +82,7 @@ const en = {
     comicP: ["I came up with and draw Noir Dea, a black-and-white webtoon about a detective and a medium who use deductive (and mystical) methods to investigate a series of ritual crimes, while trying to get along with each other."],
     worldP: ["Dea is a composite of old European and English towns with their characteristic architecture and infrastructure, only on a much larger scale. Geographically, Dea lies roughly where Scotland is, with access to the sea."],
     mapAlt: "Map of the Tenfold alliance and where Dea lies",
+    mapOpen: "View the map",
     characters: [
       { name: "Kassandra McCoy", role: "Medium · Police Consultant", note: "Kind and fearless. She sees what others can't." },
       { name: "Vincente Franco", role: "Detective Chief Inspector", note: "A sceptic with steady nerves. He doesn't believe in the supernatural." },

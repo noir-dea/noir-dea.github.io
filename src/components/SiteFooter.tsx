@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useLang } from "@/i18n";
 import { SOCIALS } from "@/config";
+import { SocialIcon } from "@/components/SocialIcon";
 
 export function SiteFooter() {
   const { t, to } = useLang();
@@ -21,8 +22,9 @@ export function SiteFooter() {
         <div className="flex flex-col gap-3">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{t.footer.follow}</span>
           {SOCIALS.map((s) => (
-            <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="link-elegant text-foreground/80 text-sm w-fit">
-              {s.label}
+            <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2.5 text-foreground/80 hover:text-gold transition-colors text-sm w-fit">
+              <SocialIcon name={s.label} className="w-[18px] h-[18px] text-gold/80 group-hover:text-gold shrink-0" />
+              <span>{s.label}</span>
             </a>
           ))}
         </div>
