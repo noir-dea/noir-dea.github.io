@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLang, useTitle, type Lang } from "@/i18n";
 import { asset } from "@/config";
+import { Link } from "react-router-dom";
 
 function Bullets({ items }: { items: string[] }) {
   return (
@@ -30,7 +31,7 @@ const sheetSrc = (i: number, lang: Lang) =>
   asset(`characters/${characterSheets[i].langs.includes(lang) ? lang : "ru"}/${characterSheets[i].file}`);
 
 export default function AboutPage() {
-  const { t, lang } = useLang();
+  const { t, lang, to } = useLang();
   const a = t.about;
   useTitle(t.meta.about);
   const [open, setOpen] = useState<number | null>(null);
@@ -75,7 +76,7 @@ export default function AboutPage() {
               <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
                 {a.authorP.map((p) => <p key={p}>{p}</p>)}
               </div>
-              <div className="text-base md:text-lg text-foreground/80 leading-relaxed"><Bullets items={a.authorList} /></div>
+              <div className="text-base md:text-lg text-foreground/60 leading-relaxed"><Bullets items={a.authorList} /></div>
             </div>
           </article>
 
@@ -85,7 +86,7 @@ export default function AboutPage() {
             <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
               {a.comicP.map((p) => <p key={p}>{p}</p>)}
             </div>
-            <div className="text-base md:text-lg text-foreground/80 leading-relaxed"><Bullets items={a.comicList} /></div>
+            <div className="text-base md:text-lg text-foreground/60 leading-relaxed"><Bullets items={a.comicList} /></div>
           </article>
 
           <article id="world" className="scroll-mt-32">
@@ -103,7 +104,7 @@ export default function AboutPage() {
                 <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed max-w-md">
                   {a.worldP.map((p) => <p key={p}>{p}</p>)}
                 </div>
-                <div className="text-base md:text-lg text-foreground/80 leading-relaxed max-w-md"><Bullets items={a.worldList} /></div>
+                <div className="text-base md:text-lg text-foreground/60 leading-relaxed max-w-md"><Bullets items={a.worldList} /></div>
                 <div className="h-8" />
                 <button
                   type="button"
@@ -141,6 +142,7 @@ export default function AboutPage() {
             <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
               {a.caseP.map((p) => <p key={p}>{p}</p>)}
             </div>
+            <Link to={to("/read")} className="btn-noir mt-10">{t.home.cta}</Link>
           </article>
         </div>
       </div>
