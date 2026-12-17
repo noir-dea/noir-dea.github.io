@@ -37,7 +37,7 @@ const en = {
   },
   comic: {
     eyebrow: "— The Comic",
-    title: "Chapters",
+    title: "Noir Dea",
     subtitle: "The case is open. Start with the prologue.",
     prologueNumber: "0",
     prologueTitle: "Prologue",

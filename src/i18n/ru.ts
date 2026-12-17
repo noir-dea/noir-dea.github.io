@@ -39,7 +39,7 @@ const ru: Dict = {
   },
   comic: {
     eyebrow: "— Комикс",
-    title: "Главы",
+    title: "Noir Dea",
     subtitle: "Дело открыто. Начните с пролога.",
     prologueNumber: "0",
     prologueTitle: "Пролог",
