@@ -24,7 +24,7 @@ export default function BlogPage({ section = "blog" }: { section?: "blog" | "sto
   };
 
   const items = useMemo(
-    () => posts.map((p) => ({ p, ...pick(p, lang) })).filter((i) => !stories || i.v.tags.some((tg) => tg.toLowerCase() === "stories")),
+    () => posts.map((p) => ({ p, ...pick(p, lang) })).filter((i) => i.v.tags.some((tg) => tg.toLowerCase() === "stories") === stories),
     [lang, stories],
   );
   const tags = useMemo(() => [...new Set(items.flatMap((i) => i.v.tags))], [items]);
