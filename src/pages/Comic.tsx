@@ -21,13 +21,25 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
   return (
     <div className="chapter-card group relative block overflow-hidden border-b border-border -mx-6 md:-mx-10">
       {chapter.coverSide ? (
-        <img
-          aria-hidden
-          src={asset(chapter.cover)}
-          alt=""
-          className="cover-side relative block w-full h-44 object-cover object-[70%_60%] opacity-75 md:absolute md:right-0 md:top-0 md:h-full md:w-[42%] md:object-[60%_55%]"
-          loading="lazy"
-        />
+        <>
+          {/* mobile: strip on top */}
+          <img
+            aria-hidden
+            src={asset(chapter.cover)}
+            alt=""
+            className="cover-side md:hidden relative block w-full h-44 object-cover object-[70%_60%] opacity-75"
+            loading="lazy"
+          />
+          {/* desktop: full-width background, flower on the right, clear of the text */}
+          <img
+            aria-hidden
+            src={asset(chapter.cover.replace(".jpg", "-wide.jpg"))}
+            alt=""
+            className="chapter-cover hidden md:block absolute inset-0 w-full h-full object-cover object-right opacity-70"
+            loading="lazy"
+          />
+          <div aria-hidden className="hidden md:block absolute inset-0 bg-gradient-to-r from-background/70 via-background/20 to-transparent" />
+        </>
       ) : (
         <img
           aria-hidden
