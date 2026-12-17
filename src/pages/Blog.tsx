@@ -47,8 +47,8 @@ export default function BlogPage() {
           ) : (
             <ul>
               {visible.map(({ p, v, fallback }) => (
-                <li key={p.slug} id={`post-${p.slug}`} className="scroll-mt-28 max-md:mb-5 max-md:border max-md:border-gold/15 max-md:bg-white/[0.035] md:border-t md:border-border md:last:border-b">
-                  <Link to={to(`/blog/${p.slug}`)} className="group grid md:grid-cols-12 gap-4 md:gap-10 p-4 md:px-0 md:py-8">
+                <li key={p.slug} id={`post-${p.slug}`} className="scroll-mt-28 mb-5 md:mb-6 border border-gold/15 bg-white/[0.035]">
+                  <Link to={to(`/blog/${p.slug}`)} className="group grid md:grid-cols-12 gap-4 md:gap-8 p-4 md:p-6">
                     {v.cover && (
                       <div className="md:col-span-4 gallery-card aspect-[4/3]">
                         <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover" loading="lazy" />
