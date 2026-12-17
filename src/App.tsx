@@ -66,7 +66,8 @@ export default function App() {
         <Route path="/:lang" element={<LangLayout />}>
           <Route index element={<HomePage />} />
           <Route path="read" element={<ComicPage />} />
-          <Route path="read/prologue" element={<ReaderPage />} />
+          <Route path="read/:chapterId" element={<ReaderPage />} />
+          <Route path="read/:chapterId/:partId" element={<ReaderPage />} />
           <Route path="blog" element={<BlogPage />} />
           <Route path="blog/:slug" element={<PostPage />} />
           <Route path="gallery" element={<GalleryPage />} />

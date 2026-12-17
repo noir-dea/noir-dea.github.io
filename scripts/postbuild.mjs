@@ -2,7 +2,7 @@
 import { readdirSync, existsSync, mkdirSync, copyFileSync } from "node:fs";
 import { join } from "node:path";
 
-const routes = ["", "read", "read/prologue", "blog", "gallery", "about"];
+const routes = ["", "read", "read/prologue", ...[1,2,3,4,5,6].map((n) => `read/chapter-1/part-${n}`), "blog", "gallery", "about"];
 const blogDir = "src/content/blog";
 const slugs = existsSync(blogDir) ? readdirSync(blogDir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => `blog/${d.name}`) : [];
 

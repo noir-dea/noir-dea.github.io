@@ -48,15 +48,22 @@ export default function AboutPage() {
         </aside>
 
         <div className="md:col-span-9 space-y-14 md:space-y-20">
-          <article id="author" className="scroll-mt-32 relative">
-            <div aria-hidden className="author-photo relative -mx-6 h-[400px] sm:h-[460px] md:absolute md:mx-0 md:right-0 md:-top-6 md:h-[calc(100%+3rem)] md:w-[48%]">
-              <img src={asset("about/author.jpg")} alt="" className="w-full h-full object-cover object-[50%_22%] opacity-85 saturate-[.7] contrast-[1.05]" loading="lazy" />
-            </div>
-            <div className="relative -mt-24 md:mt-0 md:max-w-[54%] md:min-h-[420px]">
-              <h2 className="font-display text-4xl md:text-5xl">{a.sections.author}</h2>
-              <div className="gold-rule w-24 mt-4 mb-6" />
-              <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
-                {a.authorP.map((p) => <p key={p}>{p}</p>)}
+          <article id="author" className="scroll-mt-32">
+            <div className="relative overflow-hidden border-y border-border -mx-6 md:-mx-10">
+              <img
+                aria-hidden
+                src={asset("about/author.jpg")}
+                alt=""
+                className="map-fade absolute right-0 top-0 h-full w-auto max-w-[75%] md:max-w-[60%] object-cover object-top opacity-60 saturate-[.7]"
+                style={{ aspectRatio: "969 / 1400" }}
+                loading="lazy"
+              />
+              <div className="relative px-6 md:px-10 py-8 md:py-12">
+                <h2 className="font-display text-4xl md:text-5xl">{a.sections.author}</h2>
+                <div className="gold-rule w-24 mt-4 mb-6" />
+                <div className="space-y-4 text-lg text-foreground/85 leading-relaxed max-w-md">
+                  {a.authorP.map((p) => <p key={p}>{p}</p>)}
+                </div>
               </div>
             </div>
           </article>
@@ -78,7 +85,7 @@ export default function AboutPage() {
                 className="map-fade absolute right-0 top-0 h-full w-auto max-w-[75%] md:max-w-[60%] object-cover object-left opacity-55"
                 loading="lazy"
               />
-              <div className="relative px-6 md:px-10 py-8 md:py-14">
+              <div className="relative px-6 md:px-10 py-8 md:py-12">
                 <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
                 <div className="gold-rule w-24 mt-4 mb-6" />
                 <div className="space-y-4 text-lg text-foreground/85 leading-relaxed max-w-md">

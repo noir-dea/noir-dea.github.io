@@ -1,13 +1,66 @@
 import { Link } from "react-router-dom";
 import { useLang, useTitle } from "@/i18n";
-import { prologue, pageFiles } from "@/content/comic";
+import { chapters, units, pageCount, type Chapter } from "@/content/comic";
 import { WEBTOON_URL, asset } from "@/config";
 
-export default function ComicPage() {
+function ReadRow({ to, label, pages }: { to: string; label: string; pages: string }) {
+  return (
+    <Link to={to} className="flex items-center justify-between gap-4 py-3 border-b border-gold/40 hover:border-gold transition-colors group/link">
+      <span className="font-serif text-lg text-gold group-hover/link:text-foreground transition-colors">{label} →</span>
+      <span className="text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50 shrink-0">{pages}</span>
+    </Link>
+  );
+}
+
+function ChapterCard({ chapter }: { chapter: Chapter }) {
   const { t, to, lang } = useLang();
   const c = t.comic;
+  const txt = c.chapters[chapter.key];
+  const chapterUnits = units.filter((u) => u.chapter.id === chapter.id);
+
+  return (
+    <div className="chapter-card group relative block overflow-hidden border-b border-border -mx-6 md:-mx-10">
+      <img
+        aria-hidden
+        src={asset(chapter.cover)}
+        alt=""
+        className="chapter-cover absolute inset-0 w-full h-full object-cover object-[50%_70%] opacity-60 transition-transform duration-[1.2s] ease-out group-hover:scale-[1.03]"
+        loading="lazy"
+      />
+      <div className="relative px-6 md:px-10 py-7 md:py-10">
+        <div className="flex items-start gap-5 md:gap-8">
+          <span className="font-display text-7xl md:text-8xl leading-[0.8] text-gold">{chapter.number}</span>
+          <span className="pt-1">
+            <span className="block font-display text-3xl md:text-4xl leading-tight">{txt.title}</span>
+            <span className="block text-[0.7rem] tracking-luxury uppercase text-gold font-sans mt-2">{txt.meta}</span>
+          </span>
+        </div>
+        <p className="font-serif italic text-lg md:text-xl leading-relaxed text-foreground/85 mt-5 max-w-md">{txt.synopsis}</p>
+        <div className="h-10 md:h-12" />
+
+        {chapter.parts ? (
+          <div className="max-w-2xl">
+            <div className="grid md:grid-cols-2 gap-x-10">
+              {chapterUnits.map((u) => (
+                <ReadRow key={u.path} to={to(u.path)} label={`${c.part} ${u.partIndex! + 1}`} pages={`${pageCount(u.pages, lang)} ${c.pages}`} />
+              ))}
+            </div>
+            {chapter.ongoing && <p className="mt-4 font-serif italic text-foreground/55">{c.ongoing}</p>}
+          </div>
+        ) : (
+          <div className="max-w-md">
+            <ReadRow to={to(chapterUnits[0].path)} label={txt.read} pages={`${pageCount(chapterUnits[0].pages, lang)} ${c.pages}`} />
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export default function ComicPage() {
+  const { t } = useLang();
+  const c = t.comic;
   useTitle(t.meta.read);
-  const count = pageFiles(prologue, lang).files.length;
 
   return (
     <div className="pt-28 pb-4">
@@ -20,39 +73,10 @@ export default function ComicPage() {
       </section>
 
       <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-10 md:py-14">
-        <div
-          className="chapter-card group relative block overflow-hidden border-y border-border -mx-6 md:-mx-10"
-        >
-          {/* Cover art behind the whole card, fading out at top and bottom */}
-          <img
-            aria-hidden
-            src={asset("comic/prologue/cover.jpg")}
-            alt=""
-            className="chapter-cover absolute inset-0 w-full h-full object-cover object-[50%_70%] opacity-60 transition-transform duration-[1.2s] ease-out group-hover:scale-[1.03]"
-            loading="lazy"
-          />
-
-          <div className="relative px-6 md:px-10 py-8 md:py-14">
-            <div className="flex items-start gap-5 md:gap-8">
-              <span className="font-display text-7xl md:text-8xl leading-[0.8] text-gold">{c.prologueNumber}</span>
-              <span className="pt-1">
-                <span className="block font-display text-3xl md:text-4xl leading-tight">{c.prologueTitle}</span>
-                <span className="block text-[0.7rem] tracking-luxury uppercase text-gold font-sans mt-2">{c.prologueMeta}</span>
-              </span>
-            </div>
-            <p className="font-serif italic text-lg md:text-xl leading-relaxed text-foreground/85 mt-6 max-w-md">{c.prologueSynopsis}</p>
-            <div className="h-40 md:h-48" />
-            <Link
-              to={to("/read/prologue")}
-              className="flex items-center justify-between gap-4 py-3 border-b border-gold/40 hover:border-gold transition-colors max-w-md group/link"
-            >
-              <span className="font-serif text-lg text-gold group-hover/link:text-foreground transition-colors">{c.readPrologue} →</span>
-              {count > 0 && (
-                <span className="text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">{count} {c.pages}</span>
-              )}
-            </Link>
-          </div>
-        </div>
+        <div className="border-t border-border -mx-6 md:-mx-10" />
+        {chapters.map((ch) => (
+          <ChapterCard key={ch.id} chapter={ch} />
+        ))}
 
         <div className="mt-12 text-center">
           <p className="font-serif italic text-lg text-foreground/75">{c.webtoonText}</p>
