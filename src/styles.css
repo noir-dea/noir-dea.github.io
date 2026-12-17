@@ -194,6 +194,7 @@
     cursor: pointer;
     position: relative;
     overflow: hidden;
+    isolation: isolate; /* keep the hover fill inside the button, above any overlay */
     transition: color 0.5s var(--transition-elegant);
   }
   .btn-noir::before {
