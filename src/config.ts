@@ -1,6 +1,9 @@
 // Site-wide links. Edit here.
 export const WEBTOON_URL = "https://www.webtoons.com/en/canvas/noir-dea/list?title_no=880651";
 
+export const PATREON_URL = "https://www.patreon.com/cw/aleoow";
+export const TRIBUTE_URL = "https://t.me/tribute/app?startapp=sMtw";
+
 export const SOCIALS = [
   { label: "Webtoon", href: WEBTOON_URL },
   { label: "Instagram", href: "https://www.instagram.com/aleoo.art/" },

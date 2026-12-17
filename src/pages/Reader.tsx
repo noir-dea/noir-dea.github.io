@@ -1,3 +1,4 @@
+import ReadCtas from "@/components/ReadCtas";
 import { Link, useParams } from "react-router-dom";
 import { useLang, useTitle } from "@/i18n";
 import { units, pageFiles } from "@/content/comic";
@@ -84,7 +85,7 @@ export default function ReaderPage() {
               <Link to={to(prev.path)} className="link-elegant text-[0.64rem] md:text-[0.72rem] tracking-[0.2em] md:tracking-luxury uppercase font-sans text-foreground/70">{r.prevPart}</Link>
             )}
             <p className="text-foreground/50 italic font-serif text-lg mt-6">{r.end}</p>
-            <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-8">{r.next}</a>
+            <ReadCtas className="mt-8" />
           </div>
         )}
       </div>

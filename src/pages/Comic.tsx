@@ -1,4 +1,5 @@
 import { Link, useNavigate } from "react-router-dom";
+import ReadCtas from "@/components/ReadCtas";
 import { useLang, useTitle } from "@/i18n";
 import { chapters, units, pageCount, type Chapter } from "@/content/comic";
 import { WEBTOON_URL, asset } from "@/config";
@@ -110,7 +111,7 @@ export default function ComicPage() {
 
         <div className="mt-12 text-center">
           <p className="font-serif italic text-lg text-foreground/75">{c.webtoonText}</p>
-          <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-8">{c.webtoonCta}</a>
+          <ReadCtas className="mt-8" />
         </div>
       </div>
     </div>
