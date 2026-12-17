@@ -65,7 +65,12 @@ export default function HomePage() {
       </section>
 
       {/* STORY */}
-      <section id="story" className="scroll-mt-16 py-16 md:py-24">
+      <section id="story" className="scroll-mt-16 relative overflow-hidden py-20 md:py-32">
+        {/* backdrop illustration, like the chapter cards */}
+        <img aria-hidden src={asset("home/story-bg.jpg")} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover opacity-35 pointer-events-none select-none" />
+        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-background via-background/40 to-background" />
+        <div aria-hidden className="absolute inset-0 bg-background/35" />
+        <div className="relative">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 items-start">
           <div className="md:col-span-4">
             <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storyEyebrow}</span>
@@ -80,12 +85,6 @@ export default function HomePage() {
             <p className="text-foreground/60 italic">{h.synopsisCoda}</p>
           </div>
         </div>
-
-        {/* comic panels — just a look, not clickable */}
-        <div className="max-w-[1200px] mx-auto px-6 md:px-12 mt-12 md:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4">
-          {["comic-p68", "comic-p33", "comic-p78"].map((f) => (
-            <img key={f} src={asset(`home/${f}.jpg`)} alt="" loading="lazy" draggable={false} className="w-full aspect-square object-cover select-none" />
-          ))}
         </div>
       </section>
 
