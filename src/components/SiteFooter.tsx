@@ -1,16 +1,16 @@
 import { Link } from "react-router-dom";
 import { useLang } from "@/i18n";
-import { SOCIALS } from "@/config";
+import { SOCIALS, asset } from "@/config";
 import { SocialIcon } from "@/components/SocialIcon";
 
 export function SiteFooter() {
   const { t, to } = useLang();
   return (
-    <footer className="border-t border-border mt-12 md:mt-16">
+    <footer className="border-t border-border mt-6 md:mt-10">
       <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-10 md:py-14 grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-8">
         <div className="col-span-2 md:col-span-1">
-          <div className="font-display text-3xl tracking-refined">Noir Dea</div>
-          <p className="mt-4 text-base text-muted-foreground italic max-w-xs">{t.footer.blurb}</p>
+          <Link to={to("/")} aria-label="Noir Dea" className="block w-52 md:w-60 aspect-[854/234] bg-foreground/90 hover:bg-gold transition-colors"
+            style={{ WebkitMask: `url(${asset("brand/logo-dea-horizontal.svg")}) center / contain no-repeat`, mask: `url(${asset("brand/logo-dea-horizontal.svg")}) center / contain no-repeat` }} />
         </div>
         <div className="flex flex-col gap-3">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{t.footer.explore}</span>
