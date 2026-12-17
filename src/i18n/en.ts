@@ -1,0 +1,137 @@
+// English texts for the whole site. Edit freely — keep the keys the same as in ru.ts.
+const en = {
+  meta: {
+    siteTitle: "Noir Dea — A Paranormal Noir Detective Comic",
+    read: "Read — Noir Dea",
+    prologue: "Prologue — Noir Dea",
+    gallery: "Gallery — Noir Dea",
+    about: "About — Noir Dea",
+    blog: "Blog — Noir Dea",
+  },
+  nav: {
+    read: "Read",
+    blog: "Blog",
+    gallery: "Gallery",
+    about: "About",
+    webtoon: "Webtoon",
+    menu: "Menu",
+  },
+  home: {
+    volume: "·  Vol. I  ·",
+    tagline: "A paranormal noir detective comic.",
+    cta: "Read the Comic",
+    scroll: "Scroll",
+    storyEyebrow: "— The Story",
+    storyTitleA: "A city",
+    storyTitleB: "that",
+    storyTitleEm: "remembers",
+    synopsis:
+      "Dea is a mysterious city where strangers vanish, crime fills the night and the ancient streets feel alive. After a series of ritual-like murders, a skeptical detective and a woman who speaks with the dead take on the case.",
+    synopsisCoda: "Secrets, crimes, ghosts — and a slow, dangerous attraction between two opposite personalities.",
+    platesEyebrow: "— Plates",
+    platesTitle: "From the Archive",
+    fullGallery: "Full Gallery →",
+    quote: "“In Dea, every shadow keeps a name. Few are willing to listen for it.”",
+    quoteSource: "— Excerpt, Chapter I",
+    quoteCta: "Read the Prologue",
+  },
+  comic: {
+    eyebrow: "— The Comic",
+    title: "Chapters",
+    subtitle: "Read at the pace of fog.",
+    prologueNumber: "0",
+    prologueTitle: "Prologue",
+    prologueMeta: "Read on this site · EN / RU",
+    prologueSynopsis:
+      "The third murder in Dea and the arrival of a new employee — a medium. Not everyone is ready to immediately accept a colleague with supernatural abilities.",
+    readPrologue: "Read the Prologue",
+    pages: "pp.",
+    webtoonText: "New episodes are published on Webtoon Canvas.",
+    webtoonCta: "Continue on Webtoon ↗",
+    footnote: "Further chapters appear as the work permits.",
+  },
+  reader: {
+    back: "← All Chapters",
+    eyebrow: "Noir Dea",
+    title: "Prologue",
+    page: "Page",
+    empty: "The pages are being prepared. Please check back soon.",
+    fallback: "This chapter is not yet available in English — showing the Russian version.",
+    end: "— to be continued —",
+    next: "Continue on Webtoon ↗",
+  },
+  gallery: {
+    eyebrow: "— The Gallery",
+    title: "Plates",
+    subtitle: "An evolving archive — artworks and the faces that haunt Dea.",
+    close: "Close",
+  },
+  about: {
+    eyebrow: "— The Archive",
+    title: "About",
+    subtitle: "Notes from the margins — on the city, the comic, and the hand that draws them both.",
+    index: "Index",
+    sections: {
+      author: "About the Author",
+      comic: "About the Comic",
+      world: "The World of Dea",
+      characters: "Main Characters",
+    },
+    authorP: [
+      "Noir Dea is the work of an illustrator who prefers to remain in the wings — a private hand guided by black ink, antique photographs, and the literature of small, haunted towns.",
+      "Each plate is rendered in patient layers: pencil, then ink wash, then a single touch of gold for whatever still refuses the dark.",
+    ],
+    comicP: [
+      "Noir Dea is a paranormal noir detective comic told in serialized chapters. It follows an unnamed investigator returning to a city he once swore never to enter again, drawn back by a wave of disappearances tied to rituals older than any official record.",
+      "The series is conceived as twelve chapters — a season of fog — published as the work allows, never as the calendar demands.",
+    ],
+    worldP: [
+      "Dea is a port city that does not appear on contemporary maps. Its streets curve as if drawn from memory; its cathedral stands taller than its tallest hill. The river that runs through it has six known names and at least one that is forbidden.",
+      "Beneath the city, an older Dea endures — vaults, archives, and chambers whose original purposes have been carefully forgotten. Most of what occurs in the comic happens above them. Most.",
+    ],
+    characters: [
+      { name: "Cassandra McCoy", role: "She speaks with the dead", note: "Some doors open only for her." },
+      { name: "Vincente Franco", role: "He sees through lies", note: "A detective who trusts only evidence." },
+    ],
+  },
+  blog: {
+    eyebrow: "— The Journal",
+    title: "Case Files",
+    subtitle: "Notes, concepts and fragments of Dea — gathered from across the author's socials.",
+    all: "All",
+    empty: "The first entries are on their way.",
+    back: "← All entries",
+    onlyIn: "Available in Russian only",
+    notTranslated: "This entry has not been translated into English yet — showing the original.",
+    readMore: "Read →",
+  },
+  footer: {
+    blurb: "A paranormal noir detective comic. Whispered from the fog of an old, restless city.",
+    explore: "Explore",
+    follow: "Follow",
+    readComic: "Read the Comic",
+    place: "Dea, somewhere east of memory.",
+    by: "by Aleoo.w",
+  },
+  notFound: {
+    title: "Page not found",
+    text: "The page you're looking for doesn't exist or has been moved.",
+    home: "Go home",
+  },
+  galleryTitles: {} as Record<string, string>,
+};
+
+en.galleryTitles = {
+  birthday: "Happy Birthday",
+  "know-my-name": "Know My Name",
+  halloween: "Halloween",
+  christmas: "Christmas",
+  "accidental-coffee": "Accidental Coffee",
+  "do-not-cross": "Do Not Cross",
+  "are-you-listening": "Are You Listening?",
+  "j-veux": "J'veux",
+  "not-that-girl": "Not That Girl",
+};
+
+export default en;
+export type Dict = typeof en;

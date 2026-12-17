@@ -1,0 +1,115 @@
+import { Link } from "react-router-dom";
+import heroImg from "@/assets/hero-noir.jpg";
+import { useLang, useTitle } from "@/i18n";
+import { asset } from "@/config";
+
+const preview = [
+  { id: "birthday", cls: "col-span-12 md:col-span-7 aspect-[4/3]", pos: "50% 55%" },
+  { id: "do-not-cross", cls: "col-span-6 md:col-span-5 aspect-[3/4]", pos: "50% 30%" },
+  { id: "accidental-coffee", cls: "col-span-6 md:col-span-4 aspect-[4/5]", pos: "30% 20%" },
+  { id: "christmas", cls: "col-span-12 md:col-span-8 aspect-[16/10]", pos: "50% 20%" },
+];
+
+export default function HomePage() {
+  const { t, to } = useLang();
+  const h = t.home;
+  useTitle(t.meta.siteTitle);
+
+  return (
+    <>
+      {/* HERO */}
+      <section className="relative h-[100vh] min-h-[720px] w-full overflow-hidden vignette">
+        <div className="absolute inset-0 drift">
+          <img src={heroImg} alt="" className="w-full h-[110%] object-cover" width={1920} height={1080} />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/30 to-background" />
+
+        <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6">
+          <div className="fade-in-slow">
+            <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.volume}</span>
+          </div>
+          <h1 className="fade-up font-display text-[18vw] md:text-[12rem] leading-[0.9] tracking-tight mt-6 text-balance">
+            Noir <span className="italic text-gold">Dea</span>
+          </h1>
+          <div className="gold-rule w-40 mt-10 fade-in-slow" />
+          <p className="fade-up font-serif italic text-lg md:text-2xl text-foreground/80 mt-8 max-w-xl text-balance" style={{ animationDelay: "0.3s" }}>
+            {h.tagline}
+          </p>
+          <div className="mt-14 fade-up" style={{ animationDelay: "0.6s" }}>
+            <Link to={to("/read")} className="btn-noir">
+              {h.cta}
+              <span aria-hidden>→</span>
+            </Link>
+          </div>
+        </div>
+
+        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 text-gold/60 text-[0.65rem] tracking-luxury font-sans fade-in-slow uppercase" style={{ animationDelay: "1.2s" }}>
+          {h.scroll}
+        </div>
+      </section>
+
+      {/* STORY */}
+      <section className="py-32 md:py-44 px-6 md:px-12">
+        <div className="max-w-[1100px] mx-auto grid md:grid-cols-12 gap-12 items-start">
+          <div className="md:col-span-4">
+            <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storyEyebrow}</span>
+            <h2 className="font-display text-5xl md:text-6xl leading-tight mt-6">
+              {h.storyTitleA} <br /> {h.storyTitleB} <em className="text-gold not-italic font-display">{h.storyTitleEm}</em>.
+            </h2>
+          </div>
+          <div className="md:col-span-7 md:col-start-6 space-y-6 text-lg leading-relaxed text-foreground/85 font-serif">
+            <p className="first-letter:font-display first-letter:text-7xl first-letter:float-left first-letter:mr-3 first-letter:leading-none first-letter:text-gold">
+              {h.synopsis}
+            </p>
+            <p className="text-foreground/60 italic">{h.synopsisCoda}</p>
+          </div>
+        </div>
+      </section>
+
+      {/* GALLERY PREVIEW */}
+      <section className="py-24 px-6 md:px-12 border-t border-border">
+        <div className="max-w-[1400px] mx-auto">
+          <div className="flex items-end justify-between mb-16">
+            <div>
+              <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</span>
+              <h2 className="font-display text-5xl md:text-6xl mt-4">{h.platesTitle}</h2>
+            </div>
+            <Link to={to("/gallery")} className="link-elegant text-[0.72rem] tracking-luxury uppercase font-sans hidden md:inline">
+              {h.fullGallery}
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-12 gap-4 md:gap-6">
+            {preview.map((p) => (
+              <Link key={p.id} to={to("/gallery")} className={`gallery-card ${p.cls}`}>
+                <img
+                  src={asset(`gallery/${p.id}.jpg`)}
+                  alt={t.galleryTitles[p.id]}
+                  className="w-full h-full object-cover"
+                  style={{ objectPosition: p.pos }}
+                  loading="lazy"
+                />
+              </Link>
+            ))}
+          </div>
+
+          <div className="mt-12 md:hidden">
+            <Link to={to("/gallery")} className="btn-noir">{h.fullGallery}</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* QUOTE / CTA */}
+      <section className="py-40 px-6 md:px-12 text-center">
+        <div className="max-w-3xl mx-auto">
+          <p className="font-display text-3xl md:text-5xl italic leading-snug text-foreground/90 text-balance">{h.quote}</p>
+          <div className="gold-rule w-24 mx-auto mt-10" />
+          <p className="text-[0.7rem] tracking-luxury uppercase text-gold/80 font-sans mt-6">{h.quoteSource}</p>
+          <div className="mt-14">
+            <Link to={to("/read/prologue")} className="btn-noir">{h.quoteCta}</Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
