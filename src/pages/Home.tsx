@@ -128,23 +128,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ABOUT TEASER */}
-      <section className="py-14 md:py-20 border-t border-border">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-12">
-          <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans mb-6 md:mb-8">{h.aboutEyebrow}</h2>
-          <div className="relative max-w-3xl">
-            <div className="max-h-56 md:max-h-64 overflow-hidden font-serif text-base md:text-xl leading-relaxed text-foreground/85 space-y-4">
-              {t.about.authorP.map((x, i) => <p key={i}>{x}</p>)}
-              {t.about.comicP.map((x, i) => <p key={"c" + i}>{x}</p>)}
-            </div>
-            <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-b from-transparent to-background" />
-          </div>
-          <div className="-mt-4 relative text-center md:text-left">
-            <Link to={to("/about")} className="btn-noir">{h.readMoreAbout}</Link>
-          </div>
-        </div>
-      </section>
-
       {/* STORIES TEASER */}
       {latestStories.length > 0 && (
         <section className="py-14 md:py-20 border-t border-border">
