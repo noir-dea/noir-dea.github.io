@@ -41,7 +41,7 @@ const en = {
     subtitle: "Read at the pace of fog.",
     prologueNumber: "0",
     prologueTitle: "Prologue",
-    prologueMeta: "Read on the site →",
+    prologueMeta: "The Wormhole",
     prologueSynopsis:
       "The third murder in Dea and the arrival of a new employee — a medium. Not everyone is ready to immediately accept a colleague with supernatural abilities.",
     readPrologue: "Read the Prologue",
