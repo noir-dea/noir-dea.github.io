@@ -268,7 +268,9 @@
 .prose-noir ul { list-style: none; padding-left: 0; }
 .prose-noir ul li::before { content: "— "; color: var(--gold); }
 .prose-noir ol { list-style: decimal; padding-left: 1.4em; }
-.prose-noir img, .post-cover { display: block; max-width: 100%; width: auto; height: auto; margin: 2em auto; }
+.prose-noir img, .post-cover { display: block; max-width: 100%; width: auto; height: auto; margin: 0 auto; }
+.post-cover { margin-top: 2rem; }
+.prose-noir > :last-child, .prose-noir > :last-child img, .prose-noir > :last-child video { margin-bottom: 0; }
 .prose-noir img.zoomable, .post-cover.zoomable { cursor: zoom-in; }
 .prose-noir hr { border: 0; height: 1px; background: linear-gradient(to right, transparent, var(--gold) 50%, transparent); margin: 3em auto; width: 40%; }
 
@@ -335,5 +337,5 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
     mask-composite: intersect;
   }
 }
-.prose-noir video { width: 100%; height: auto; margin: 2em 0; background: #000; }
+.prose-noir video { width: 100%; height: auto; margin: 0; background: #000; }
 .prose-noir p { white-space: pre-line; }

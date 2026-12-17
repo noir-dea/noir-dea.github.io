@@ -70,7 +70,7 @@ export default function PostPage() {
         {v.cover && (
           <img src={asset(`blog/${v.cover}`)} alt="" className="post-cover mt-10" />
         )}
-        <div className="prose-noir mt-8" dangerouslySetInnerHTML={{ __html: html }} />
+        <div className="prose-noir mt-6" dangerouslySetInnerHTML={{ __html: html }} />
       </article>
       {zoom && (
         <div className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 md:p-10 lightbox-in cursor-zoom-out" onClick={() => setZoom(null)}>
