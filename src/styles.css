@@ -360,11 +360,12 @@ h1, h2, h3, h4, .font-display, .font-sans, .btn-noir { font-size-adjust: none; }
 .story-bg {
   position: absolute;
   max-width: none;
-  width: auto;
-  height: 165%;
-  left: 70%;
-  top: 42%;
-  transform: translate(-50%, -63%);
+  /* mobile: sized by width, figures on the right behind the title */
+  width: 190vw;
+  height: auto;
+  left: 66%;
+  top: -40px;
+  transform: translateX(-50%);
   opacity: 0.8;
   pointer-events: none;
   user-select: none;
@@ -372,5 +373,5 @@ h1, h2, h3, h4, .font-display, .font-sans, .btn-noir { font-size-adjust: none; }
           mask-image: radial-gradient(ellipse 30% 42% at 50% 60%, #000 45%, transparent 100%);
 }
 @media (min-width: 768px) {
-  .story-bg { height: 195%; left: 31%; top: 49%; }
+  .story-bg { width: auto; height: 195%; left: 31%; top: 49%; transform: translate(-50%, -63%); }
 }
