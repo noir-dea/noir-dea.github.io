@@ -1,7 +1,7 @@
 # Noir Dea
 
 Official website of *Noir Dea*, a gothic noir mystery webcomic by Aleoo.w.
-Live: https://aleoow.github.io/noir-dea/
+Live: https://noir-dea.github.io/
 
 Every push to `main` rebuilds and publishes the site automatically (GitHub Actions → Pages).
 
