@@ -68,7 +68,7 @@ export function SiteHeader() {
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `link-elegant font-sans text-[0.72rem] tracking-luxury uppercase ${isActive ? "text-gold" : "text-foreground/80"}`
+                `link-elegant font-sans text-[0.72rem] tracking-luxury uppercase before:content-[''] before:absolute before:-inset-x-4 before:-inset-y-4 ${isActive ? "text-gold" : "text-foreground/80"}`
               }
             >
               {item.label}
