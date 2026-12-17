@@ -52,20 +52,20 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-8 md:gap-12 py-10 md:py-16">
+      <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 py-8 md:py-16">
         <aside className="md:col-span-3">
-          <div className="md:sticky md:top-32 space-y-3">
-            <span className="text-[0.65rem] tracking-luxury uppercase text-gold/80 font-sans">{a.index}</span>
+          <div className="md:sticky md:top-32 space-y-2 md:space-y-3">
+            <span className="block mb-3 md:mb-4 text-[0.65rem] tracking-luxury uppercase text-gold/80 font-sans">{a.index}</span>
             {sectionIds.map((id, i) => (
               <a key={id} href={`#${id}`} className="block link-elegant font-serif text-base text-foreground/80">
-                <span className="text-gold/60 mr-3 font-sans text-xs">0{i + 1}</span>
+                <span className="inline-block w-7 text-gold/60 font-sans text-xs">0{i + 1}</span>
                 {a.sections[id]}
               </a>
             ))}
           </div>
         </aside>
 
-        <div className="md:col-span-9 space-y-14 md:space-y-20">
+        <div className="md:col-span-9 space-y-10 md:space-y-20">
 <article id="author" className="scroll-mt-32 relative">
             <div aria-hidden className="author-photo relative -mx-6 h-[400px] sm:h-[460px] md:absolute md:mx-0 md:right-0 md:-top-6 md:h-[calc(100%+3rem)] md:w-[48%]">
               <img src={asset("about/author.jpg")} alt="" className="w-full h-full object-cover object-[50%_22%] opacity-85 saturate-[.7] contrast-[1.05]" loading="lazy" />
