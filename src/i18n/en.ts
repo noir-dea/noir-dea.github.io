@@ -70,7 +70,7 @@ const en = {
   about: {
     eyebrow: "— Dossier",
     title: "About",
-    subtitle: "A bit about me, the comic, and where on earth Dea actually is.",
+    subtitle: "Let's get acquainted!",
     index: "Index",
     sections: {
       author: "About the Author",
@@ -78,12 +78,12 @@ const en = {
       world: "The World of Dea",
       characters: "Main Characters",
     },
-    authorP: ["Hi! I'm Aleu, aleoo.w online: a nomadic artist, graphic designer and part-time teacher of vector illustration. I've been hooked on detective stories and the uncanny since I was a kid (plus noir, horror, sci-fi, video games and D&D), and I'm always making up stories. One of them eventually grew so big that I had no choice but to draw it."],
-    comicP: ["Noir Dea is my black-and-white webtoon about a sceptical detective and a medium investigating a string of ritual crimes: he relies on deduction, she simply asks the dead. They have to work together; getting along is another matter. I draw every page myself, so chapters take their time. You'll find it in English on Webtoon, and in Russian on Telegram and VK."],
-    worldP: ["Dea is a patchwork of old European and English towns, blown up to the size of a capital. It sits roughly where Scotland would be, right by the sea: rain, wind, the whole package. Most of the story takes place in the nineties, though it reaches from the thirties to the noughties. After the Second World War, ten countries formed the Tenfold alliance, with Britain holding it together economically and France ideologically. Fun fact: Dea originally stood in the French Alps, but I moved it to Scotland, which is rainier and windier, and Britain is, after all, the home of spiritualism and the gothic."],
+    authorP: ["Hi! My name is Aleu. I'm a nomadic artist and designer, and I go by aleoo.w. I've been into detective stories and the mystical since childhood, and I love making up stories. I also love noir, sci-fi, fantasy, video games, D&D, books, horror, weird humour, all things cute, and koalas. I teach vector illustration at an online school."],
+    comicP: ["I came up with and draw Noir Dea, a black-and-white webtoon about a detective and a medium who use deductive (and mystical) methods to investigate a series of ritual crimes, while trying to get along with each other. You can read it on Webtoon in English, and in Russian on Telegram and VK."],
+    worldP: ["The main events of the comic take place in the 1990s, but the story spans the 1930s to the 2000s. Dea is a composite of old European and English towns with their characteristic architecture and infrastructure, only on a much larger scale. Geographically, Dea lies roughly where Scotland is, with access to the sea. After the Second World War, several countries united into Tenfold, an alliance of ten states led by Britain and France: the first economically, the second ideologically. Fun fact: in the original version of the script, the story took place in the French Alps, but I later moved Dea to Scotland, because a rainy, windy climate is typical of that kind of place. Plus, Britain is the home of spiritualism and the gothic."],
     characters: [
-      { name: "Kassandra McCoy", role: "Medium · Police Consultant", note: "Kind, fearless and led by intuition. She sees what others can't, and never takes off her gloves." },
-      { name: "Vincente Franco", role: "Detective Chief Inspector", note: "A sharp-eyed sceptic with steady nerves and a dry sense of humour. Doesn't believe in the supernatural — until it looks him in the eye." },
+      { name: "Kassandra McCoy", role: "Medium · Police Consultant", note: "Kind, fearless and guided by intuition, Kassandra sees what others cannot." },
+      { name: "Vincente Franco", role: "Detective Chief Inspector", note: "A perceptive sceptic with steady nerves and a dry sense of humour. He refuses to believe in the supernatural until he meets it face to face." },
     ],
   },
   blog: {
