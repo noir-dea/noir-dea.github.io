@@ -10,7 +10,6 @@ export function SiteFooter() {
         <div className="col-span-2 md:col-span-1">
           <div className="font-display text-3xl tracking-refined">Noir Dea</div>
           <p className="mt-4 text-sm text-muted-foreground italic max-w-xs">{t.footer.blurb}</p>
-          <p className="mt-3 text-sm text-foreground/50 italic">{t.footer.place}</p>
         </div>
         <div className="flex flex-col gap-3">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{t.footer.explore}</span>

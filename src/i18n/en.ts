@@ -99,7 +99,7 @@ const en = {
     readMore: "Read →",
   },
   footer: {
-    blurb: "A paranormal detective comic. Whispered from the fog of an old, restless city.",
+    blurb: "A paranormal detective comic",
     explore: "Explore",
     follow: "Follow",
     readComic: "Read the Comic",
