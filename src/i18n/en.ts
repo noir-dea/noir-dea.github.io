@@ -90,7 +90,7 @@ const en = {
       "Beneath the city, an older Dea endures — vaults, archives, and chambers whose original purposes have been carefully forgotten. Most of what occurs in the comic happens above them. Most.",
     ],
     characters: [
-      { name: "Cassandra McCoy", role: "She speaks with the dead", note: "Some doors open only for her." },
+      { name: "Kassandra McCoy", role: "She speaks with the dead", note: "Some doors open only for her." },
       { name: "Vincente Franco", role: "He sees through lies", note: "A detective who trusts only evidence." },
     ],
   },
