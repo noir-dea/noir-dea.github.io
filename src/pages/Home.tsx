@@ -80,6 +80,13 @@ export default function HomePage() {
             <p className="text-foreground/60 italic">{h.synopsisCoda}</p>
           </div>
         </div>
+
+        {/* comic panels — just a look, not clickable */}
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12 mt-12 md:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4">
+          {["comic-p68", "comic-p33", "comic-p78"].map((f) => (
+            <img key={f} src={asset(`home/${f}.jpg`)} alt="" loading="lazy" draggable={false} className="w-full aspect-square object-cover select-none" />
+          ))}
+        </div>
       </section>
 
       {/* GALLERY PREVIEW */}
