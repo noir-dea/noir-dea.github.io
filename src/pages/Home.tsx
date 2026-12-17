@@ -70,7 +70,7 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 items-start">
           <div className="md:col-span-4">
             <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storyEyebrow}</span>
-            <h2 className="font-display text-5xl md:text-6xl leading-[1.05] mt-6">
+            <h2 className="font-display text-4xl md:text-5xl leading-[1.05] mt-6">
               {h.storyTitleA} <br /> {h.storyTitleB} <em className="text-gold not-italic font-display">{h.storyTitleEm}</em>.
             </h2>
           </div>

@@ -29,7 +29,7 @@ export default function AboutPage() {
       <section className="pb-8 md:pb-12 border-b border-border">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{a.eyebrow}</span>
-          <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{a.title}</h1>
+          <h1 className="font-display text-4xl md:text-6xl mt-6 leading-none">{a.title}</h1>
           <p className="font-serif italic text-xl text-foreground/70 mt-6 max-w-2xl">{a.subtitle}</p>
         </div>
       </section>
@@ -53,7 +53,7 @@ export default function AboutPage() {
               <img src={asset("about/author.jpg")} alt="" className="w-full h-full object-cover object-[50%_22%] opacity-85 saturate-[.7] contrast-[1.05]" loading="lazy" />
             </div>
             <div className="relative -mt-24 md:mt-0 md:max-w-[54%] md:min-h-[420px]">
-              <h2 className="font-display text-4xl md:text-5xl">{a.sections.author}</h2>
+              <h2 className="font-display text-3xl md:text-4xl">{a.sections.author}</h2>
               <div className="gold-rule w-24 mt-4 mb-6" />
               <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
                 {a.authorP.map((p) => <p key={p}>{p}</p>)}
@@ -62,7 +62,7 @@ export default function AboutPage() {
           </article>
 
           <article id="comic" className="scroll-mt-32">
-            <h2 className="font-display text-4xl md:text-5xl">{a.sections.comic}</h2>
+            <h2 className="font-display text-3xl md:text-4xl">{a.sections.comic}</h2>
             <div className="gold-rule w-24 mt-4 mb-6" />
             <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
               {a.comicP.map((p) => <p key={p}>{p}</p>)}
@@ -79,7 +79,7 @@ export default function AboutPage() {
                 loading="lazy"
               />
               <div className="relative px-6 md:px-10 py-8 md:py-12">
-                <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
+                <h2 className="font-display text-3xl md:text-4xl">{a.sections.world}</h2>
                 <div className="gold-rule w-24 mt-4 mb-6" />
                 <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed max-w-md">
                   {a.worldP.map((p) => <p key={p}>{p}</p>)}
@@ -97,7 +97,7 @@ export default function AboutPage() {
           </article>
 
           <article id="characters" className="scroll-mt-32">
-            <h2 className="font-display text-4xl md:text-5xl">{a.sections.characters}</h2>
+            <h2 className="font-display text-3xl md:text-4xl">{a.sections.characters}</h2>
             <div className="gold-rule w-24 mt-4 mb-6" />
             <div className="grid sm:grid-cols-2 gap-8 mt-8">
               {a.characters.map((c, i) => (

@@ -40,7 +40,7 @@ export default function ReaderPage() {
         </Link>
         <div className="mt-8 text-center">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold/80 font-sans">{txt.meta}</span>
-          <h1 className="font-display text-5xl md:text-7xl mt-4 leading-[1.05]">{txt.title}</h1>
+          <h1 className="font-display text-4xl md:text-6xl mt-4 leading-[1.05]">{txt.title}</h1>
           {partLabel && <p className="font-display text-2xl md:text-3xl text-gold mt-2">{partLabel}</p>}
           <div className="gold-rule w-24 mt-6 mx-auto" />
           {(!unit.part || unit.partIndex === 0) && (

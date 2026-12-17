@@ -97,7 +97,7 @@ export default function ComicPage() {
       <section className="pb-8 md:pb-12 border-b border-border">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{c.eyebrow}</span>
-          <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{c.title}</h1>
+          <h1 className="font-display text-4xl md:text-6xl mt-6 leading-none">{c.title}</h1>
           <p className="font-serif italic text-xl text-foreground/70 mt-6 max-w-2xl">{c.subtitle}</p>
         </div>
       </section>

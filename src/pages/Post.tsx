@@ -64,7 +64,7 @@ export default function PostPage() {
           <span>{formatDate(v.date, lang)}</span>
           {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
         </div>
-        <h1 className="font-display text-5xl md:text-6xl mt-4 leading-[1.05]">{v.title}</h1>
+        <h1 className="font-display text-4xl md:text-5xl mt-4 leading-[1.05]">{v.title}</h1>
         <div className="gold-rule w-24 mt-6" />
         {fallback && <p className="mt-8 text-sm font-sans text-gold/80 border border-gold/30 px-4 py-3">{b.notTranslated}</p>}
         {v.cover && (
