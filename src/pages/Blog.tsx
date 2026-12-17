@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useLang, useTitle } from "@/i18n";
 import { posts, pick, formatDate } from "@/content/blog";
 import { asset } from "@/config";
@@ -8,9 +8,18 @@ export default function BlogPage() {
   const { t, to, lang } = useLang();
   const b = t.blog;
   useTitle(t.meta.blog);
-  const [tag, setTag] = useState<string | null>(null);
-  const [day, setDay] = useState<string | null>(null);
-  const [open, setOpen] = useState<"tags" | "cal" | null>(null);
+  const saved = useMemo(() => {
+    try { return JSON.parse(sessionStorage.getItem("blogFilter") || "{}"); } catch { return {}; }
+  }, []);
+  const [tag, setTag] = useState<string | null>(saved.tag ?? null);
+  const [day, setDay] = useState<string | null>(saved.day ?? null);
+  const [open, setOpen] = useState<"tags" | "cal" | null>(saved.open ?? null);
+  useEffect(() => {
+    try { sessionStorage.setItem("blogFilter", JSON.stringify({ tag, day, open })); } catch {}
+  }, [tag, day, open]);
+  const rememberScroll = () => {
+    try { sessionStorage.setItem("blogScroll", String(window.scrollY)); } catch {}
+  };
 
   const items = useMemo(() => posts.map((p) => ({ p, ...pick(p, lang) })), [lang]);
   const tags = useMemo(() => [...new Set(items.flatMap((i) => i.v.tags))], [items]);
@@ -90,7 +99,7 @@ export default function BlogPage() {
             <ul>
               {visible.map(({ p, v, fallback }) => (
                 <li key={p.slug} id={`post-${p.slug}`} className="scroll-mt-28 mb-5 md:mb-6 border border-gold/15 bg-white/[0.035]">
-                  <Link to={to(`/blog/${p.slug}`)} className="group grid md:grid-cols-12 gap-4 md:gap-8 p-4 md:p-6">
+                  <Link to={to(`/blog/${p.slug}`)} onClick={rememberScroll} className="group grid md:grid-cols-12 gap-4 md:gap-8 p-4 md:p-6">
                     <div className="md:hidden -mb-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
                       <span>{formatDate(v.date, lang)}</span>
                       {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}

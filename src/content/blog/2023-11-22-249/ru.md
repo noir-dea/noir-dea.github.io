@@ -8,4 +8,3 @@ cover: 2023-11-22-249-1.jpg
 Dans ce carrousel*
 
 🎙Amir feat. Indila - Carrousel
-🍁Spotify 🍂 ЯндексМузыка

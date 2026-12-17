@@ -8,4 +8,3 @@ cover: 2023-11-17-241-1.jpg
 That make the world* 🖤
 
 🎙Poets of the Fall - Stay
-▶️Spotify 🆙 ЯндексМузыка

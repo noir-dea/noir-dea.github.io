@@ -1,4 +1,4 @@
-import { Routes, Route, Link, Navigate, Outlet, useLocation, useParams } from "react-router-dom";
+import { Routes, Route, Link, Navigate, Outlet, useLocation, useNavigationType, useParams } from "react-router-dom";
 import { useEffect } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
@@ -13,7 +13,19 @@ import PostPage from "@/pages/Post";
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
+  const navType = useNavigationType();
   useEffect(() => {
+    // Returning to the blog from a post: restore the exact spot in the list.
+    if (/\/blog\/?$/.test(pathname) && (navType === "POP" || hash.startsWith("#post-"))) {
+      let saved: string | null = null;
+      try { saved = sessionStorage.getItem("blogScroll"); } catch {}
+      if (saved !== null) {
+        const y = +saved;
+        window.scrollTo(0, y);
+        requestAnimationFrame(() => window.scrollTo(0, y));
+        return;
+      }
+    }
     if (hash) {
       document.querySelector(hash)?.scrollIntoView();
     } else {
