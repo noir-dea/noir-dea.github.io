@@ -2,6 +2,22 @@ import { useEffect, useState } from "react";
 import { useLang, useTitle, type Lang } from "@/i18n";
 import { asset } from "@/config";
 
+function Bullets({ items }: { items: string[] }) {
+  return (
+    <ul className="space-y-3 mt-6">
+      {items.map((it) => {
+        const m = it.match(/^([^\s.:]{2,20})\. (.*)$/);
+        return (
+          <li key={it} className="flex gap-3">
+            <span aria-hidden className="text-gold mt-[0.15em] shrink-0">✦</span>
+            <span>{m ? <><span className="text-gold">{m[1]}.</span> {m[2]}</> : it}</span>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
 const sectionIds = ["author", "comic", "world", "characters"] as const;
 // Character sheets live in public/characters/<lang>/<file>.jpg.
 // Add a language to `langs` once its sheet is uploaded; others fall back to Russian.
@@ -58,6 +74,7 @@ export default function AboutPage() {
               <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
                 {a.authorP.map((p) => <p key={p}>{p}</p>)}
               </div>
+              <div className="text-base md:text-lg text-foreground/80 leading-relaxed"><Bullets items={a.authorList} /></div>
             </div>
           </article>
 
@@ -67,6 +84,7 @@ export default function AboutPage() {
             <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
               {a.comicP.map((p) => <p key={p}>{p}</p>)}
             </div>
+            <div className="text-base md:text-lg text-foreground/80 leading-relaxed"><Bullets items={a.comicList} /></div>
           </article>
 
           <article id="world" className="scroll-mt-32">
@@ -84,6 +102,7 @@ export default function AboutPage() {
                 <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed max-w-md">
                   {a.worldP.map((p) => <p key={p}>{p}</p>)}
                 </div>
+                <div className="text-base md:text-lg text-foreground/80 leading-relaxed max-w-lg"><Bullets items={a.worldList} /></div>
                 <div className="h-8" />
                 <button
                   type="button"
