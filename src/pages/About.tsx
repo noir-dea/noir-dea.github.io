@@ -72,8 +72,13 @@ export default function AboutPage() {
           <article id="world" className="scroll-mt-32">
             <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
             <div className="gold-rule w-24 mt-4 mb-6" />
-            <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
-              {a.worldP.map((p) => <p key={p}>{p}</p>)}
+            <div className="grid md:grid-cols-[1fr_minmax(0,300px)] gap-8 items-start">
+              <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
+                {a.worldP.map((p) => <p key={p}>{p}</p>)}
+              </div>
+              <button type="button" onClick={() => setOpen(-1)} className="gallery-card block w-full max-w-[360px] cursor-zoom-in">
+                <img src={asset("about/map.jpg")} alt={a.mapAlt} className="w-full h-auto block" loading="lazy" />
+              </button>
             </div>
           </article>
 
@@ -104,8 +109,8 @@ export default function AboutPage() {
         >
           <button className="absolute top-5 right-6 text-gold text-3xl font-display" aria-label={t.gallery.close} onClick={() => setOpen(null)}>×</button>
           <img
-            src={sheetSrc(open, lang)}
-            alt={a.characters[open].name}
+            src={open === -1 ? asset("about/map.jpg") : sheetSrc(open, lang)}
+            alt={open === -1 ? a.mapAlt : a.characters[open].name}
             className="max-h-[90vh] w-auto max-w-full shadow-[var(--shadow-elegant)]"
             onClick={(e) => e.stopPropagation()}
           />
