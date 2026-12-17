@@ -66,10 +66,10 @@ export default function HomePage() {
 
       {/* STORY */}
       <section id="story" className="scroll-mt-16 relative overflow-hidden py-20 md:py-32">
-        {/* backdrop illustration: the pair stands between the title and the text (desktop), behind the title on mobile */}
-        <img aria-hidden src={asset("home/story-pair.jpg")} alt="" loading="lazy" className="story-bg" />
         <div className="relative">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 items-start">
+        <div className="relative isolate max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 items-start">
+          {/* backdrop illustration, placed against the text exactly as in Aleoo's mockups */}
+          <img aria-hidden src={asset("home/story-pair.jpg")} alt="" loading="lazy" className="story-bg" />
           <div className="md:col-span-4">
             <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storyEyebrow}</span>
             <h2 className="font-display text-4xl md:text-5xl leading-[1.05] mt-6">
