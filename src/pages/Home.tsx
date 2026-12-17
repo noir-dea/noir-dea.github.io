@@ -28,7 +28,7 @@ export default function HomePage() {
           <div className="fade-in-slow">
             <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.volume}</span>
           </div>
-          <h1 className="fade-up mt-6">
+          <h1 className="fade-up mt-4">
             <span className="sr-only">Noir Dea</span>
             <span
               aria-hidden
@@ -36,8 +36,8 @@ export default function HomePage() {
               style={{ ["--logo" as string]: `url(${asset("brand/logo-dea.svg")})` }}
             />
           </h1>
-          <div className="gold-rule w-40 mt-8 fade-in-slow" />
-          <p className="fade-up font-serif italic text-lg md:text-2xl text-foreground/80 mt-8 max-w-xl text-balance" style={{ animationDelay: "0.3s" }}>
+          <div className="gold-rule w-40 mt-5 fade-in-slow" />
+          <p className="fade-up font-serif italic text-lg md:text-2xl text-foreground/80 mt-4 max-w-xl text-balance" style={{ animationDelay: "0.3s" }}>
             {h.tagline}
           </p>
           <div className="mt-14 fade-up" style={{ animationDelay: "0.6s" }}>

@@ -17,8 +17,8 @@ const en = {
     menu: "Menu",
   },
   home: {
-    volume: "·  Vol. I  ·",
-    tagline: "A paranormal detective comic.",
+    volume: "·  Comic  ·",
+    tagline: "Paranormal detective",
     cta: "Read the Comic",
     scroll: "Scroll",
     storyEyebrow: "— The Story",
