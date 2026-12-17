@@ -106,7 +106,7 @@ const en = {
     calendar: "Calendar",
     eyebrow: "— The Journal",
     title: "Case Files",
-    subtitle: "Notes, concepts and fragments of Dea.",
+    subtitle: "Notes, concepts and excerpts of Dea.",
     all: "All",
     empty: "The first entries are on their way.",
     back: "← All entries",
