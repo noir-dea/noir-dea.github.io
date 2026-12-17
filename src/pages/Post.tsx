@@ -21,7 +21,7 @@ export default function PostPage() {
   }
   const { v, fallback } = picked;
   // Resolve relative image paths in posts to /public/blog/
-  const html = v.html.replace(/src="(?!https?:|\/)([^"]+)"/g, (_, f) => `src="${asset(`blog/${f}`)}"`);
+  const html = v.html.replace(/(src|poster)="(?!https?:|\/)([^"]+)"/g, (_, a, f) => `${a}="${asset(`blog/${f}`)}"`);
 
   return (
     <div className="pt-28 pb-4">

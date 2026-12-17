@@ -331,3 +331,5 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
     mask-composite: intersect;
   }
 }
+.prose-noir video { width: 100%; height: auto; margin: 2em 0; background: #000; }
+.prose-noir p { white-space: pre-line; }

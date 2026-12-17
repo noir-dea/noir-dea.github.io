@@ -5,7 +5,7 @@ export const SOCIALS = [
   { label: "Webtoon", href: WEBTOON_URL },
   { label: "Instagram", href: "https://www.instagram.com/aleoo.art/" },
   { label: "Telegram", href: "https://t.me/noirdea" },
-  { label: "VK", href: "https://vk.ru/aleooart" },
+  { label: "Patreon", href: "https://www.patreon.com/cw/aleoow" },
 ];
 
 /** Path to a file in /public, respecting the site base path. */

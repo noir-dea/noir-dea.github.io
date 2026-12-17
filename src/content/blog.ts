@@ -26,7 +26,7 @@ function parse(raw: string): PostVersion {
       if (i > 0) head[line.slice(0, i).trim()] = line.slice(i + 1).trim();
     }
   }
-  const plain = body.replace(/[#>*_`\[\]!]/g, "").replace(/\(.*?\)/g, "").replace(/\s+/g, " ").trim();
+  const plain = body.replace(/<[^>]+>/g, " ").replace(/[#>*_`\[\]!]/g, "").replace(/\(.*?\)/g, "").replace(/\s+/g, " ").trim();
   return {
     title: head.title || "Untitled",
     date: head.date || "",
