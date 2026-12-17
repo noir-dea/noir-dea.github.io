@@ -55,7 +55,7 @@ export default function AboutPage() {
             <div className="relative -mt-24 md:mt-0 md:max-w-[54%] md:min-h-[420px]">
               <h2 className="font-display text-4xl md:text-5xl">{a.sections.author}</h2>
               <div className="gold-rule w-24 mt-4 mb-6" />
-              <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
+              <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
                 {a.authorP.map((p) => <p key={p}>{p}</p>)}
               </div>
             </div>
@@ -64,7 +64,7 @@ export default function AboutPage() {
           <article id="comic" className="scroll-mt-32">
             <h2 className="font-display text-4xl md:text-5xl">{a.sections.comic}</h2>
             <div className="gold-rule w-24 mt-4 mb-6" />
-            <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
+            <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
               {a.comicP.map((p) => <p key={p}>{p}</p>)}
             </div>
           </article>
@@ -81,7 +81,7 @@ export default function AboutPage() {
               <div className="relative px-6 md:px-10 py-8 md:py-12">
                 <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
                 <div className="gold-rule w-24 mt-4 mb-6" />
-                <div className="space-y-4 text-lg text-foreground/85 leading-relaxed max-w-md">
+                <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed max-w-md">
                   {a.worldP.map((p) => <p key={p}>{p}</p>)}
                 </div>
                 <div className="h-8" />

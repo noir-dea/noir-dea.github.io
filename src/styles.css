@@ -4,6 +4,7 @@
 
 @custom-variant dark (&:is(.dark *));
 
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&family=Italiana&family=Forum&display=swap');
 
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
@@ -348,7 +349,3 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
 p, li, blockquote, figcaption { text-wrap: pretty; }
 h1, h2, h3 { text-wrap: balance; }
 
-/* Cormorant has a small x-height: make serif text read a little larger,
-   leave display headings and the sans small caps as they are. */
-body, .font-serif, .prose-noir { font-size-adjust: 0.44; }
-h1, h2, h3, h4, .font-display, .font-sans, .btn-noir, .prose-noir h2, .prose-noir h3 { font-size-adjust: none; }
