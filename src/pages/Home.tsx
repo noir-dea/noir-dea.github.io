@@ -22,7 +22,7 @@ function scrollToStory() {
   const step = (ts: number) => {
     if (t0 === null) t0 = ts;
     const p = Math.min((ts - t0) / dur, 1);
-    window.scrollTo(0, start + dist * ease(p));
+    window.scrollTo({ top: start + dist * ease(p), behavior: "instant" as ScrollBehavior });
     if (p < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
