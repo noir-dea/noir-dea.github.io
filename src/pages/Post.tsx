@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useLang, useTitle } from "@/i18n";
 import { posts, pick, formatDate } from "@/content/blog";
@@ -10,6 +11,38 @@ export default function PostPage() {
   const post = posts.find((p) => p.slug === slug);
   const picked = post ? pick(post, lang) : null;
   useTitle(picked ? `${picked.v.title} — Noir Dea` : t.meta.blog);
+  const articleRef = useRef<HTMLElement>(null);
+  const [zoom, setZoom] = useState<string | null>(null);
+
+  // Images keep their own size. Ones shrunk to fit the column can be opened full size by click.
+  useEffect(() => {
+    const root = articleRef.current;
+    if (!root) return;
+    const mark = () =>
+      root.querySelectorAll<HTMLImageElement>("img.post-cover, .prose-noir img").forEach((img) => {
+        if (img.complete && img.naturalWidth) img.classList.toggle("zoomable", img.naturalWidth > img.clientWidth + 1);
+      });
+    const imgs = root.querySelectorAll<HTMLImageElement>("img");
+    imgs.forEach((img) => img.addEventListener("load", mark));
+    window.addEventListener("resize", mark);
+    mark();
+    return () => {
+      imgs.forEach((img) => img.removeEventListener("load", mark));
+      window.removeEventListener("resize", mark);
+    };
+  }, [slug, lang]);
+
+  useEffect(() => {
+    if (!zoom) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setZoom(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [zoom]);
+
+  const onArticleClick = (e: React.MouseEvent) => {
+    const el = e.target as HTMLElement;
+    if (el instanceof HTMLImageElement && el.classList.contains("zoomable")) setZoom(el.currentSrc || el.src);
+  };
 
   if (!post || !picked) {
     return (
@@ -25,7 +58,7 @@ export default function PostPage() {
 
   return (
     <div className="pt-28 pb-4">
-      <article className="max-w-[760px] mx-auto px-6">
+      <article ref={articleRef} onClick={onArticleClick} className="max-w-[760px] mx-auto px-6">
         <Link to={to("/blog")} className="link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.back}</Link>
         <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
           <span>{formatDate(v.date, lang)}</span>
@@ -35,12 +68,16 @@ export default function PostPage() {
         <div className="gold-rule w-24 mt-6" />
         {fallback && <p className="mt-8 text-sm font-sans text-gold/80 border border-gold/30 px-4 py-3">{b.notTranslated}</p>}
         {v.cover && (
-          <div className="gallery-card mt-10">
-            <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-auto block" />
-          </div>
+          <img src={asset(`blog/${v.cover}`)} alt="" className="post-cover mt-10" />
         )}
         <div className="prose-noir mt-8" dangerouslySetInnerHTML={{ __html: html }} />
       </article>
+      {zoom && (
+        <div className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 md:p-10 fade-in-slow cursor-zoom-out" onClick={() => setZoom(null)}>
+          <button className="absolute top-6 right-6 text-gold text-3xl font-display" aria-label="Close" onClick={() => setZoom(null)}>×</button>
+          <img src={zoom} alt="" className="max-w-full max-h-full w-auto h-auto shadow-[var(--shadow-elegant)]" />
+        </div>
+      )}
     </div>
   );
 }
