@@ -114,7 +114,7 @@ export default function HomePage() {
       </section>
 
       {/* QUOTE / CTA */}
-      <section className="py-16 md:py-24 px-6 md:px-12 text-center">
+      <section className="pt-4 md:pt-6 pb-16 md:pb-24 px-6 md:px-12 text-center">
         <div className="max-w-3xl mx-auto">
           <p className="font-display text-2xl md:text-4xl italic leading-snug text-foreground/90 text-balance">{h.quote}</p>
           <div className="gold-rule w-24 mx-auto mt-8" />
