@@ -47,12 +47,12 @@ export default function HomePage() {
           type="button"
           aria-label={h.scroll}
           onClick={() => document.getElementById("story")?.scrollIntoView({ behavior: "smooth" })}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
+          className="absolute bottom-6 left-1/2 -translate-x-1/2 text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
           style={{ animationDelay: "1.2s" }}
         >
-          <svg className="scroll-cue" width="28" height="30" viewBox="0 0 28 30" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+          <svg className="scroll-cue block overflow-visible" width="28" height="40" viewBox="0 0 28 40" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
             <path d="M5 4 L14 12 L23 4" />
-            <path d="M5 16 L14 24 L23 16" />
+            <path d="M5 15 L14 23 L23 15" />
           </svg>
         </button>
       </section>
