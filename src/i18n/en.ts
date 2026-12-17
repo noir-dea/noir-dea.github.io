@@ -135,6 +135,7 @@ en.galleryTitles = {
   "are-you-listening": "Are You Listening?",
   "j-veux": "J'veux",
   "not-that-girl": "Not That Girl",
+  "coffee": "Coffee",
   "birthday-2026": "Birthday",
   "night-shift": "Night Shift",
   "but-its-true": "But It's True",

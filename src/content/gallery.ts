@@ -9,6 +9,7 @@ export const artworks: Artwork[] = [
   { id: "are-you-listening", file: "gallery/are-you-listening.jpg", year: "2026" },
   { id: "night-shift", file: "blog/2026-03-17-1552-1.jpg", year: "2026" },
   { id: "but-its-true", file: "blog/2026-02-14-1505-1.jpg", year: "2026" },
+  { id: "coffee", file: "gallery/coffee.jpg", year: "2025" },
   { id: "christmas", file: "gallery/christmas.jpg", year: "2025" },
   { id: "storm", file: "blog/2025-11-28-1357-1.jpg", year: "2025" },
   { id: "portrait", file: "blog/2025-11-26-1354-1.jpg", year: "2025" },

@@ -134,6 +134,7 @@ const ru: Dict = {
     "are-you-listening": "Are You Listening?",
     "j-veux": "J'veux",
     "not-that-girl": "Not That Girl",
+    "coffee": "Кофе",
     "birthday-2026": "День рождения",
     "night-shift": "Ночная смена",
     "but-its-true": "Но это правда",
