@@ -74,7 +74,7 @@ export default function HomePage() {
               {h.storyTitleA} <br /> {h.storyTitleB} <em className="text-gold not-italic font-display">{h.storyTitleEm}</em>.
             </h2>
           </div>
-          <div className="md:col-span-7 md:col-start-6 space-y-4 text-lg md:text-xl leading-relaxed text-foreground/85 font-serif">
+          <div className="md:col-span-7 md:col-start-6 space-y-4 text-base md:text-xl leading-relaxed text-foreground/85 font-serif">
             <p className="first-letter:font-display first-letter:text-7xl first-letter:float-left first-letter:mr-3 first-letter:leading-none first-letter:text-gold">
               {h.synopsis}
             </p>

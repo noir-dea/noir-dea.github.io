@@ -123,7 +123,7 @@ export default function BlogPage({ section = "blog" }: { section?: "blog" | "sto
                         {fallback && <span className="border border-gold/40 text-gold px-2 py-0.5">{b.onlyIn}</span>}
                       </div>
                       <h2 className="font-display text-2xl md:text-4xl group-hover:text-gold transition-colors">{v.title}</h2>
-                      <p className="font-serif text-lg text-foreground/70 mt-3 leading-relaxed max-md:line-clamp-3">{v.excerpt}</p>
+                      <p className="font-serif text-base md:text-lg text-foreground/70 mt-3 leading-relaxed max-md:line-clamp-3">{v.excerpt}</p>
                       <span className="inline-block mt-4 text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.readMore}</span>
                     </div>
                   </Link>
