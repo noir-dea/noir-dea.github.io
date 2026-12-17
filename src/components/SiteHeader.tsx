@@ -60,8 +60,8 @@ export function SiteHeader() {
         <Link to={to("/")} aria-label="Noir Dea" className="group shrink-0 text-foreground hover:text-gold transition-colors">
           <span
             aria-hidden
-            className="logo-mask block h-[22px] md:h-[26px] aspect-[854/234]"
-            style={{ ["--logo" as string]: `url(${asset("brand/logo-dea-horizontal.svg")})` }}
+            className="logo-mask block h-[34px] md:h-[42px] aspect-[391.53/203.78]"
+            style={{ ["--logo" as string]: `url(${asset("brand/logo-nd.svg")})` }}
           />
         </Link>
 
