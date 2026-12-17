@@ -88,7 +88,7 @@ const en = {
       world: "The World of Dea",
       characters: "Main Characters",
     },
-    authorP: ["Hi! My name is Aleu. I'm a nomadic artist and designer, and I go by aleoo.w. I've been into detective stories and the mystical since childhood, and I love making up stories. I also love noir, sci-fi, fantasy, video games, D&D, books, horror, weird humour, all things cute, and koalas. I teach vector illustration at an online school."],
+    authorP: ["Hi! My name is Aleoo. I'm a nomadic artist and designer, and I go by aleoo.w. I've been into detective stories and the mystical since childhood, and I love making up stories. I also love noir, sci-fi, fantasy, video games, D&D, books, horror, weird humour, all things cute, and koalas. I teach vector illustration at an online school."],
     comicP: ["I came up with and draw Noir Dea, a black-and-white webtoon about a detective and a medium who use deductive (and mystical) methods to investigate a series of ritual crimes, while trying to get along with each other."],
     worldP: ["Dea is a composite of old European and English towns with their characteristic architecture and infrastructure, only on a much larger scale. Geographically, Dea lies roughly where Scotland is, with access to the sea."],
     mapAlt: "Map of the Tenfold alliance and where Dea lies",
