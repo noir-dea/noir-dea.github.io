@@ -72,12 +72,12 @@ export default function AboutPage() {
           <article id="world" className="scroll-mt-32">
             <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
             <div className="gold-rule w-24 mt-4 mb-6" />
-            <div className="grid md:grid-cols-[1fr_minmax(0,300px)] gap-8 items-start">
-              <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
-                {a.worldP.map((p) => <p key={p}>{p}</p>)}
-              </div>
-              <button type="button" onClick={() => setOpen(-1)} className="gallery-card block w-full max-w-[360px] cursor-zoom-in">
-                <img src={asset("about/map.jpg")} alt={a.mapAlt} className="w-full h-auto block" loading="lazy" />
+            <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
+              {a.worldP.map((p) => <p key={p}>{p}</p>)}
+            </div>
+            <div className="grid sm:grid-cols-2 gap-8 mt-8">
+              <button type="button" onClick={() => setOpen(-1)} className="gallery-card block w-full aspect-[1283/1600] cursor-zoom-in">
+                <img src={asset("about/map.jpg")} alt={a.mapAlt} className="w-full h-full object-cover" loading="lazy" />
               </button>
             </div>
           </article>
