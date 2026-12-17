@@ -27,12 +27,12 @@ export const chapters: Chapter[] = [
     coverSide: true,
     ongoing: true,
     parts: [
-      { id: "part-1", pages: { en: 0, ru: 15 } },
-      { id: "part-2", pages: { en: 0, ru: 15 } },
-      { id: "part-3", pages: { en: 0, ru: 15 } },
-      { id: "part-4", pages: { en: 0, ru: 15 } },
-      { id: "part-5", pages: { en: 0, ru: 18 } },
-      { id: "part-6", pages: { en: 0, ru: 7 } },
+      { id: "part-1", pages: { en: 15, ru: 15 } },
+      { id: "part-2", pages: { en: 15, ru: 15 } },
+      { id: "part-3", pages: { en: 15, ru: 15 } },
+      { id: "part-4", pages: { en: 15, ru: 15 } },
+      { id: "part-5", pages: { en: 18, ru: 18 } },
+      { id: "part-6", pages: { en: 7, ru: 7 } },
     ],
   },
 ];

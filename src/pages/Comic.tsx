@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useLang, useTitle } from "@/i18n";
 import { chapters, units, pageCount, type Chapter } from "@/content/comic";
 import { WEBTOON_URL, asset } from "@/config";
@@ -17,9 +17,15 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
   const c = t.comic;
   const txt = c.chapters[chapter.key];
   const chapterUnits = units.filter((u) => u.chapter.id === chapter.id);
+  const navigate = useNavigate();
+  // Single-part chapters (prologue): the whole card opens the reader. Multi-part chapters: only the part links.
+  const whole = !chapter.parts;
 
   return (
-    <div className="chapter-card group relative block overflow-hidden border-b border-border -mx-6 md:-mx-10">
+    <div
+      className={`chapter-card group relative block overflow-hidden border-b border-border -mx-6 md:-mx-10 ${whole ? "cursor-pointer" : ""}`}
+      onClick={whole ? (e) => { if (!(e.target as HTMLElement).closest("a")) navigate(to(chapterUnits[0].path)); } : undefined}
+    >
       {chapter.coverSide ? (
         <>
           {/* desktop: full-width background, flower on the right, clear of the text */}
