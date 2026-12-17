@@ -93,7 +93,7 @@ export function SiteHeader() {
 
         <div className="md:hidden flex items-center gap-6">
           <LangSwitch />
-          <button aria-label={t.nav.menu} className="text-gold" onClick={() => setOpen(!open)}>
+          <button aria-label={t.nav.menu} className="text-gold p-1 -m-1 outline-none focus-visible:ring-1 focus-visible:ring-gold/60" onClick={() => setOpen(!open)}>
             <div className="w-6 flex flex-col gap-1.5">
               <span className={`h-px bg-current transition-transform ${open ? "translate-y-[7px] rotate-45" : ""}`} />
               <span className={`h-px bg-current transition-opacity ${open ? "opacity-0" : ""}`} />
@@ -105,20 +105,20 @@ export function SiteHeader() {
 
     </header>
       {open && (
-        <div className="md:hidden fixed inset-0 top-20 z-40 bg-background overflow-y-auto fade-in-slow" onClick={() => setOpen(false)}>
-          <nav className="flex flex-col px-8 py-10 gap-7 w-fit" onClick={(e) => e.stopPropagation()}>
+        <div className="md:hidden fixed inset-0 top-20 z-40 bg-background/95 backdrop-blur-md overflow-y-auto menu-in" onClick={() => setOpen(false)}>
+          <nav className="flex flex-col px-6 pt-4 pb-8 w-full max-w-xs" onClick={(e) => e.stopPropagation()}>
             {nav.map((item, i) => (
               <Link
                 key={item.to}
                 to={item.to}
                 onClick={() => setOpen(false)}
-                className="flex items-baseline gap-4 font-display text-4xl text-foreground hover:text-gold transition-colors border-b border-border pb-5"
+                className="flex items-baseline gap-4 font-display text-2xl text-foreground hover:text-gold transition-colors border-b border-border py-4"
               >
                 <span className="text-gold/60 font-sans text-xs tracking-luxury w-6 shrink-0">0{i + 1}</span>
                 {item.label}
               </Link>
             ))}
-            <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-4 self-start">
+            <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-6 self-start">
               {t.nav.webtoon} ↗
             </a>
           </nav>
