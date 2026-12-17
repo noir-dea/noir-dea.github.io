@@ -3,7 +3,7 @@ import type { Dict } from "./en";
 
 const ru: Dict = {
   meta: {
-    siteTitle: "Noir Dea — паранормальный нуарный детектив-комикс",
+    siteTitle: "Noir Dea — комикс в жанре паранормальный детектив",
     read: "Читать — Noir Dea",
     prologue: "Пролог — Noir Dea",
     gallery: "Галерея — Noir Dea",
@@ -108,7 +108,7 @@ const ru: Dict = {
     readMore: "Читать →",
   },
   footer: {
-    blurb: "Паранормальный нуарный детектив-комикс. Шёпот из тумана старого, неспокойного города.",
+    blurb: "Комикс в жанре паранормальный детектив. Шёпот из тумана старого, неспокойного города.",
     explore: "Разделы",
     follow: "Соцсети",
     readComic: "Читать комикс",

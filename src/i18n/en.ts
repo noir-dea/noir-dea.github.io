@@ -1,7 +1,7 @@
 // English texts for the whole site. Edit freely — keep the keys the same as in ru.ts.
 const en = {
   meta: {
-    siteTitle: "Noir Dea — A Paranormal Noir Detective Comic",
+    siteTitle: "Noir Dea — A Paranormal Detective Comic",
     read: "Read — Noir Dea",
     prologue: "Prologue — Noir Dea",
     gallery: "Gallery — Noir Dea",
@@ -106,7 +106,7 @@ const en = {
     readMore: "Read →",
   },
   footer: {
-    blurb: "A paranormal noir detective comic. Whispered from the fog of an old, restless city.",
+    blurb: "A paranormal detective comic. Whispered from the fog of an old, restless city.",
     explore: "Explore",
     follow: "Follow",
     readComic: "Read the Comic",
