@@ -22,14 +22,6 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
     <div className="chapter-card group relative block overflow-hidden border-b border-border -mx-6 md:-mx-10">
       {chapter.coverSide ? (
         <>
-          {/* mobile: strip on top */}
-          <img
-            aria-hidden
-            src={asset(chapter.cover)}
-            alt=""
-            className="cover-side md:hidden relative block w-full h-44 object-cover object-[70%_60%] opacity-75"
-            loading="lazy"
-          />
           {/* desktop: full-width background, flower on the right, clear of the text */}
           <img
             aria-hidden
@@ -49,7 +41,7 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
           loading="lazy"
         />
       )}
-      <div className={`relative px-6 md:px-10 py-7 md:py-10 ${chapter.coverSide ? "-mt-10 md:mt-0" : ""}`}>
+      <div className="relative px-6 md:px-10 py-7 md:py-10">
         <div className="flex items-start gap-5 md:gap-8">
           <span className="font-display text-7xl md:text-8xl leading-[0.8] text-gold">{chapter.number}</span>
           <span className="pt-1">
@@ -75,6 +67,16 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
           </div>
         )}
       </div>
+      {chapter.coverSide && (
+        /* mobile: cover strip under the text, so the title stays at the top of the block */
+        <img
+          aria-hidden
+          src={asset(chapter.cover)}
+          alt=""
+          className="cover-side md:hidden relative block w-full h-44 -mt-6 object-cover object-[70%_60%] opacity-75"
+          loading="lazy"
+        />
+      )}
     </div>
   );
 }
