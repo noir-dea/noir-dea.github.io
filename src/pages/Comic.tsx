@@ -51,7 +51,7 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
         <div className="flex items-start gap-5 md:gap-8">
           <span className="font-display text-7xl md:text-8xl leading-[0.8] text-gold">{chapter.number}</span>
           <span className="pt-1">
-            <span className="block font-display text-3xl md:text-4xl leading-tight">{txt.title}</span>
+            <span className="block font-display text-3xl md:text-4xl leading-[1.05]">{txt.title}</span>
             <span className="block text-[0.7rem] tracking-luxury uppercase text-gold font-sans mt-2">{txt.meta}</span>
           </span>
         </div>
