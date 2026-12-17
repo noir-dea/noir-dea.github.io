@@ -59,7 +59,7 @@ export default function PostPage() {
   return (
     <div className="pt-28 pb-4">
       <article ref={articleRef} onClick={onArticleClick} className="max-w-[760px] mx-auto px-6">
-        <Link to={to("/blog")} className="link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.back}</Link>
+        <Link to={`${to("/blog")}#post-${slug}`} className="link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.back}</Link>
         <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
           <span>{formatDate(v.date, lang)}</span>
           {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
