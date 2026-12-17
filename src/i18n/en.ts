@@ -58,6 +58,7 @@ const en = {
     empty: "The pages are being prepared. Please check back soon.",
     fallback: "This chapter is not yet available in English — showing the Russian version.",
     end: "— to be continued —",
+    toTop: "To the top",
     next: "Continue on Webtoon ↗",
   },
   gallery: {

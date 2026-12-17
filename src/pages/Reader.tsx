@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { useLang, useTitle } from "@/i18n";
 import { prologue, pageFiles } from "@/content/comic";
 import { WEBTOON_URL, asset } from "@/config";
+import { BackToTop } from "@/components/BackToTop";
 
 export default function ReaderPage() {
   const { t, to, lang } = useLang();
@@ -48,6 +49,7 @@ export default function ReaderPage() {
         <p className="text-foreground/50 italic font-serif text-lg">{r.end}</p>
         <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-8">{r.next}</a>
       </div>
+      <BackToTop label={r.toTop} />
     </div>
   );
 }

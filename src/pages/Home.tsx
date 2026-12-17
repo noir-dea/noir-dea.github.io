@@ -3,29 +3,18 @@ import heroImg from "@/assets/hero-noir.jpg";
 import { useLang, useTitle } from "@/i18n";
 import { asset } from "@/config";
 import { Logo } from "@/components/Logo";
+import { animateScrollTo } from "@/lib/scroll";
 
 const preview = [
-  { id: "birthday", cls: "col-span-12 md:col-span-7 aspect-[4/3]", pos: "50% 55%" },
-  { id: "do-not-cross", cls: "col-span-6 md:col-span-5 aspect-[3/4]", pos: "50% 30%" },
-  { id: "accidental-coffee", cls: "col-span-6 md:col-span-4 aspect-[4/5]", pos: "30% 20%" },
-  { id: "christmas", cls: "col-span-12 md:col-span-8 aspect-[16/10]", pos: "50% 20%" },
+  { id: "birthday", cls: "col-span-12 md:col-span-7 aspect-[4/3] md:aspect-auto md:h-[440px]", pos: "50% 55%" },
+  { id: "do-not-cross", cls: "col-span-6 md:col-span-5 aspect-[3/4] md:aspect-auto md:h-[440px]", pos: "50% 30%" },
+  { id: "accidental-coffee", cls: "col-span-6 md:col-span-4 aspect-[4/5] md:aspect-auto md:h-[380px]", pos: "30% 20%" },
+  { id: "christmas", cls: "col-span-12 md:col-span-8 aspect-[16/10] md:aspect-auto md:h-[380px]", pos: "50% 20%" },
 ];
 
 function scrollToStory() {
   const el = document.getElementById("story");
-  if (!el) return;
-  const start = window.scrollY;
-  const target = el.getBoundingClientRect().top + start - 64;
-  const dist = target - start;
-  const dur = 650;
-  const t0 = performance.now();
-  const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-  const step = () => {
-    const p = Math.min((performance.now() - t0) / dur, 1);
-    window.scrollTo({ top: start + dist * ease(p), behavior: "instant" as ScrollBehavior });
-    if (p < 1) setTimeout(step, 16);
-  };
-  step();
+  if (el) animateScrollTo(el.getBoundingClientRect().top + window.scrollY - 64);
 }
 
 export default function HomePage() {
