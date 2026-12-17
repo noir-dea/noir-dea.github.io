@@ -22,9 +22,9 @@ const en = {
     cta: "Read the Comic",
     scroll: "Scroll",
     storyEyebrow: "— The Story",
-    storyTitleA: "A city",
-    storyTitleB: "that",
-    storyTitleEm: "remembers",
+    storyTitleA: "The sceptic",
+    storyTitleB: "and the",
+    storyTitleEm: "medium",
     synopsis:
       "Dea is a mysterious city where strangers vanish, crime fills the night and the ancient streets feel alive. After a series of ritual-like murders, a skeptical detective and a woman who speaks with the dead take on the case.",
     synopsisCoda: "Secrets, crimes, ghosts — and a slow, dangerous attraction between two opposite personalities.",
@@ -38,7 +38,7 @@ const en = {
   comic: {
     eyebrow: "— The Comic",
     title: "Chapters",
-    subtitle: "Read at the pace of fog.",
+    subtitle: "The case is open. Start with the prologue.",
     prologueNumber: "0",
     prologueTitle: "Prologue",
     prologueMeta: "The Wormhole",
@@ -63,7 +63,7 @@ const en = {
   gallery: {
     eyebrow: "— The Gallery",
     title: "Plates",
-    subtitle: "An evolving archive — artworks and the faces that haunt Dea.",
+    subtitle: "Snapshots from the case file.",
     close: "Close",
   },
   about: {
