@@ -24,7 +24,7 @@ export const artworks: Artwork[] = [
   { id: "virgin-state-of-mind", file: "blog/2025-07-25-1166-1.jpg", year: "2025" },
   { id: "protecting", file: "gallery/protecting.jpg", year: "2025" },
   { id: "accidental-coffee", file: "gallery/accidental-coffee.jpg", year: "2025" },
-  { id: "noir-dea", file: "blog/2025-05-16-1041-1.jpg", year: "2025" },
+  { id: "noir-dea", file: "gallery/noir-dea-car.jpg", year: "2025" },
   { id: "wondrous", file: "blog/2025-04-30-1032-1.jpg", year: "2025" },
   { id: "speaks-with-the-dead", file: "blog/2025-04-23-1023-1.jpg", year: "2025" },
   { id: "detectives", file: "blog/2025-03-24-985-1.jpg", year: "2025" },
