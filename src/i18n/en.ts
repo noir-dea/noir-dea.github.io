@@ -50,7 +50,7 @@ const en = {
     pages: "pp.",
     chapters: {
       prologue: { title: "Prologue", meta: "The Wormhole", synopsis: "The third murder in Dea and the arrival of a new employee — a medium. Not everyone is ready to accept a colleague with supernatural abilities straight away.", read: "Read the Prologue" },
-      chapter1: { title: "Chapter 1", meta: "Loop", synopsis: "Kassandra comes to — but things are far from getting any easier.", read: "Read" },
+      chapter1: { title: "Chapter 1", meta: "Loop", synopsis: "Kassandra comes round — but things are far from getting any easier.", read: "Read" },
     },
     part: "Part",
     ongoing: "To be continued",
