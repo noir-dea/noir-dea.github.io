@@ -47,7 +47,7 @@ export default function GalleryPage() {
 
       {current && (
         <div
-          className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-6 md:p-12 fade-in-slow"
+          className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-6 md:p-12 lightbox-in"
           onClick={() => setIndex(null)}
         >
           <button className="absolute top-6 right-6 text-gold text-3xl font-display" aria-label={g.close} onClick={() => setIndex(null)}>

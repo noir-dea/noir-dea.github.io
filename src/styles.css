@@ -215,6 +215,9 @@
   .fade-in-slow {
     animation: fade-in 1.6s ease-out both;
   }
+  .lightbox-in {
+    animation: fade-in 0.18s ease-out both;
+  }
 
   @keyframes fade-up {
     from { opacity: 0; transform: translateY(30px); }

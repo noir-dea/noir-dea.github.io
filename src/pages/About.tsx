@@ -118,7 +118,7 @@ export default function AboutPage() {
       </div>
       {open !== null && (
         <div
-          className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 md:p-10 fade-in-slow"
+          className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 md:p-10 lightbox-in"
           onClick={() => setOpen(null)}
         >
           <button className="absolute top-5 right-6 text-gold text-3xl font-display" aria-label={t.gallery.close} onClick={() => setOpen(null)}>×</button>

@@ -73,7 +73,7 @@ export default function PostPage() {
         <div className="prose-noir mt-8" dangerouslySetInnerHTML={{ __html: html }} />
       </article>
       {zoom && (
-        <div className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 md:p-10 fade-in-slow cursor-zoom-out" onClick={() => setZoom(null)}>
+        <div className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 md:p-10 lightbox-in cursor-zoom-out" onClick={() => setZoom(null)}>
           <button className="absolute top-6 right-6 text-gold text-3xl font-display" aria-label="Close" onClick={() => setZoom(null)}>×</button>
           <img src={zoom} alt="" className="max-w-full max-h-full w-auto h-auto shadow-[var(--shadow-elegant)]" />
         </div>
