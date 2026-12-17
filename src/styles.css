@@ -288,3 +288,9 @@
 /* No focus outline on mouse/tap; subtle ring for keyboard */
 :focus:not(:focus-visible) { outline: none; }
 a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, var(--gold) 60%, transparent); outline-offset: 4px; }
+
+/* Chapter card cover: soft fade at top and bottom */
+.chapter-cover {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,.35) 22%, #000 55%, #000 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,.35) 22%, #000 55%, #000 72%, transparent 100%);
+}

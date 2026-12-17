@@ -24,19 +24,16 @@ export default function ComicPage() {
           to={to("/read/prologue")}
           className="chapter-card group relative block overflow-hidden border-y border-border"
         >
-          {/* Cover art, fading in from the dark */}
-          <div aria-hidden className="absolute inset-0">
-            <img
-              src={asset("comic/prologue/cover.jpg")}
-              alt=""
-              className="absolute inset-x-0 bottom-0 w-full h-[78%] md:h-full object-cover object-[50%_75%] opacity-55 transition-transform duration-[1.2s] ease-out group-hover:scale-[1.03] md:left-auto md:w-[62%]"
-              loading="lazy"
-            />
-            <div className="absolute inset-0 bg-gradient-to-b from-background via-background/40 to-background md:bg-gradient-to-r md:from-background md:via-background/70 md:to-background/10" />
-            <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-background to-transparent" />
-          </div>
+          {/* Cover art behind the whole card, fading out at top and bottom */}
+          <img
+            aria-hidden
+            src={asset("comic/prologue/cover.jpg")}
+            alt=""
+            className="chapter-cover absolute inset-0 w-full h-full object-cover object-[50%_70%] opacity-60 transition-transform duration-[1.2s] ease-out group-hover:scale-[1.03]"
+            loading="lazy"
+          />
 
-          <div className="relative px-1 md:px-10 py-8 md:py-14 md:max-w-[62%]">
+          <div className="relative px-1 md:px-10 py-8 md:py-14">
             <div className="flex items-start gap-5 md:gap-8">
               <span className="font-display text-7xl md:text-8xl leading-[0.8] text-gold">{c.prologueNumber}</span>
               <span className="pt-1">
@@ -45,7 +42,7 @@ export default function ComicPage() {
               </span>
             </div>
             <p className="font-serif italic text-lg md:text-xl leading-relaxed text-foreground/85 mt-6 max-w-md">{c.prologueSynopsis}</p>
-            <div className="h-28 md:h-20" />
+            <div className="h-40 md:h-48" />
             <div className="flex items-center justify-between gap-4 py-3 border-b border-gold/40 group-hover:border-gold transition-colors max-w-md">
               <span className="font-serif text-lg text-gold group-hover:text-foreground transition-colors">{c.readPrologue} →</span>
               {count > 0 && (
