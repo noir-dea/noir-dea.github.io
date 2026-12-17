@@ -4,6 +4,8 @@ import { useLang, useTitle } from "@/i18n";
 import { asset } from "@/config";
 import { Logo } from "@/components/Logo";
 import { animateScrollTo } from "@/lib/scroll";
+import { artworks } from "@/content/gallery";
+import { posts, pick } from "@/content/blog";
 
 const preview = [
   { id: "birthday", cls: "col-span-12 md:col-span-7 aspect-[4/3] md:aspect-auto md:h-[440px]", pos: "50% 55%" },
@@ -18,7 +20,8 @@ function scrollToStory() {
 }
 
 export default function HomePage() {
-  const { t, to } = useLang();
+  const { t, to, lang } = useLang();
+  const latestStories = posts.map((p) => ({ p, ...pick(p, lang) })).filter((x) => x.v.tags.some((tg) => tg.toLowerCase() === "stories")).slice(0, 3);
   const h = t.home;
   useTitle(t.meta.siteTitle);
 
@@ -93,7 +96,19 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-12 gap-4 md:gap-6">
+          {/* mobile: 3-column grid fading into the dark */}
+          <div className="md:hidden relative">
+            <div className="grid grid-cols-3 gap-1.5">
+              {artworks.slice(0, 12).map((a) => (
+                <Link key={a.id} to={to("/gallery")} className="block aspect-square overflow-hidden">
+                  <img src={asset(a.file)} alt={t.galleryTitles[a.id] ?? ""} className="w-full h-full object-cover" loading="lazy" />
+                </Link>
+              ))}
+            </div>
+            <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-background" />
+          </div>
+
+          <div className="hidden md:grid grid-cols-12 gap-4 md:gap-6">
             {preview.map((p) => (
               <Link key={p.id} to={to("/gallery")} className={`gallery-card ${p.cls}`}>
                 <img
@@ -107,11 +122,51 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="mt-8 md:hidden">
-            <Link to={to("/gallery")} className="btn-noir">{h.fullGallery}</Link>
+          <div className="-mt-6 relative text-center md:hidden">
+            <Link to={to("/gallery")} className="btn-noir">{h.seeAll}</Link>
           </div>
         </div>
       </section>
+
+      {/* ABOUT TEASER */}
+      <section className="py-14 md:py-20 border-t border-border">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12">
+          <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans mb-6 md:mb-8">{h.aboutEyebrow}</h2>
+          <div className="relative max-w-3xl">
+            <div className="max-h-56 md:max-h-64 overflow-hidden font-serif text-base md:text-xl leading-relaxed text-foreground/85 space-y-4">
+              {t.about.authorP.map((x, i) => <p key={i}>{x}</p>)}
+              {t.about.comicP.map((x, i) => <p key={"c" + i}>{x}</p>)}
+            </div>
+            <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-b from-transparent to-background" />
+          </div>
+          <div className="-mt-4 relative text-center md:text-left">
+            <Link to={to("/about")} className="btn-noir">{h.readMoreAbout}</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* STORIES TEASER */}
+      {latestStories.length > 0 && (
+        <section className="py-14 md:py-20 border-t border-border">
+          <div className="max-w-[1200px] mx-auto px-6 md:px-12">
+            <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans mb-6 md:mb-8">{h.storiesEyebrow}</h2>
+            <div className="relative">
+              <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-h-[34rem] md:max-h-none overflow-hidden">
+                {latestStories.map(({ p, v }) => (
+                  <Link key={p.slug} to={to(`/stories/${p.slug}`)} className="group block border border-gold/15 bg-white/[0.035] p-5 md:p-6">
+                    <h3 className="font-display text-xl md:text-2xl group-hover:text-gold transition-colors">{v.title}</h3>
+                    <p className="font-serif text-base text-foreground/70 mt-3 leading-relaxed line-clamp-4">{v.excerpt}</p>
+                  </Link>
+                ))}
+              </div>
+              <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-background" />
+            </div>
+            <div className="-mt-6 relative text-center">
+              <Link to={to("/stories")} className="btn-noir">{h.readAllStories}</Link>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* QUOTE / CTA */}
       <section className="pt-4 md:pt-6 pb-16 md:pb-24 px-6 md:px-12 text-center">
