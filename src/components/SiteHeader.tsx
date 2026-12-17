@@ -1,7 +1,7 @@
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { LANGS, useLang, useSwitchPath } from "@/i18n";
-import { WEBTOON_URL } from "@/config";
+import { WEBTOON_URL, asset } from "@/config";
 
 function LangSwitch({ className = "" }: { className?: string }) {
   const { lang } = useLang();
@@ -57,11 +57,12 @@ export function SiteHeader() {
       }`}
     >
       <div className="max-w-[1400px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between gap-6">
-        <Link to={to("/")} className="flex items-center gap-3 group shrink-0">
-          <span className="text-gold text-xs tracking-luxury font-sans">N · D</span>
-          <span className="hidden sm:block font-display text-xl tracking-refined transition-colors group-hover:text-gold">
-            Noir Dea
-          </span>
+        <Link to={to("/")} aria-label="Noir Dea" className="group shrink-0 text-foreground hover:text-gold transition-colors">
+          <span
+            aria-hidden
+            className="logo-mask block h-[22px] md:h-[26px] aspect-[854/234]"
+            style={{ ["--logo" as string]: `url(${asset("brand/logo-dea-horizontal.svg")})` }}
+          />
         </Link>
 
         <nav className="hidden md:flex items-center gap-10 lg:gap-12">

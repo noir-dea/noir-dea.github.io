@@ -273,3 +273,10 @@
 .scroll-cue { animation: scroll-cue 1.8s ease-in-out infinite; }
 .scroll-cue path:last-child { animation: scroll-cue 1.8s ease-in-out .15s infinite; }
 @media (prefers-reduced-motion: reduce) { .scroll-cue, .scroll-cue path { animation: none; } }
+
+/* Logos drawn as masks so they take the text colour */
+.logo-mask {
+  background-color: currentColor;
+  -webkit-mask: var(--logo) center / contain no-repeat;
+  mask: var(--logo) center / contain no-repeat;
+}

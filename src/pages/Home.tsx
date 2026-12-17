@@ -28,10 +28,15 @@ export default function HomePage() {
           <div className="fade-in-slow">
             <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.volume}</span>
           </div>
-          <h1 className="fade-up font-display text-[18vw] md:text-[12rem] leading-[0.9] tracking-tight mt-6 text-balance">
-            Noir <span className="italic text-gold">Dea</span>
+          <h1 className="fade-up mt-6">
+            <span className="sr-only">Noir Dea</span>
+            <span
+              aria-hidden
+              className="logo-mask block mx-auto text-ivory w-[68vw] max-w-[300px] md:max-w-[400px] aspect-[1080/920]"
+              style={{ ["--logo" as string]: `url(${asset("brand/logo-dea.svg")})` }}
+            />
           </h1>
-          <div className="gold-rule w-40 mt-10 fade-in-slow" />
+          <div className="gold-rule w-40 mt-8 fade-in-slow" />
           <p className="fade-up font-serif italic text-lg md:text-2xl text-foreground/80 mt-8 max-w-xl text-balance" style={{ animationDelay: "0.3s" }}>
             {h.tagline}
           </p>
