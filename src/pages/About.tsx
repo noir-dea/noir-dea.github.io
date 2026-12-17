@@ -7,10 +7,11 @@ function Bullets({ items }: { items: string[] }) {
     <ul className="space-y-3 mt-6">
       {items.map((it) => {
         const m = it.match(/^([^\s.:]{2,20})\. (.*)$/);
+        const d = !m ? it.match(/^(.{3,45}?) — (.*)$/) : null;
         return (
           <li key={it} className="flex gap-3">
             <span aria-hidden className="text-gold mt-[0.15em] shrink-0">✦</span>
-            <span>{m ? <><span className="text-gold">{m[1]}.</span> {m[2]}</> : it}</span>
+            <span>{m ? <><span className="text-gold">{m[1]}.</span> {m[2]}</> : d ? <><span className="text-gold">{d[1]}</span> — {d[2]}</> : it}</span>
           </li>
         );
       })}
