@@ -347,3 +347,8 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
 /* Avoid lone last words on a line */
 p, li, blockquote, figcaption { text-wrap: pretty; }
 h1, h2, h3 { text-wrap: balance; }
+
+/* Cormorant has a small x-height: make serif text read a little larger,
+   leave display headings and the sans small caps as they are. */
+body, .font-serif, .prose-noir { font-size-adjust: 0.44; }
+h1, h2, h3, h4, .font-display, .font-sans, .btn-noir, .prose-noir h2, .prose-noir h3 { font-size-adjust: none; }
