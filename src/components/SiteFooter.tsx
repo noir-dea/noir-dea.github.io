@@ -14,10 +14,10 @@ export function SiteFooter() {
         </div>
         <div className="flex flex-col gap-3">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{t.footer.explore}</span>
-          <Link to={to("/read")} className="link-elegant text-foreground/80 text-sm w-fit">{t.footer.readComic}</Link>
-          <Link to={to("/blog")} className="link-elegant text-foreground/80 text-sm w-fit">{t.nav.blog}</Link>
-          <Link to={to("/gallery")} className="link-elegant text-foreground/80 text-sm w-fit">{t.nav.gallery}</Link>
           <Link to={to("/about")} className="link-elegant text-foreground/80 text-sm w-fit">{t.nav.about}</Link>
+          <Link to={to("/read")} className="link-elegant text-foreground/80 text-sm w-fit">{t.footer.readComic}</Link>
+          <Link to={to("/gallery")} className="link-elegant text-foreground/80 text-sm w-fit">{t.nav.gallery}</Link>
+          <Link to={to("/blog")} className="link-elegant text-foreground/80 text-sm w-fit">{t.nav.blog}</Link>
         </div>
         <div className="flex flex-col gap-3">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{t.footer.follow}</span>

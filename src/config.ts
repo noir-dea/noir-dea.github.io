@@ -1,5 +1,5 @@
 // Site-wide links. Edit here.
-export const WEBTOON_URL = "https://www.webtoons.com/en/search?keyword=Noir%20Dea"; // TODO: replace with the series page link
+export const WEBTOON_URL = "https://www.webtoons.com/en/canvas/noir-dea/list?title_no=880651";
 
 export const SOCIALS = [
   { short: "Noir Dea", platform: "Webtoon", href: WEBTOON_URL },

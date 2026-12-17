@@ -284,3 +284,7 @@
 /* Mobile menu open */
 @keyframes menu-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 .menu-in { animation: menu-in .18s ease-out both; }
+
+/* No focus outline on mouse/tap; subtle ring for keyboard */
+:focus:not(:focus-visible) { outline: none; }
+a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, var(--gold) 60%, transparent); outline-offset: 4px; }
