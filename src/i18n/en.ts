@@ -99,6 +99,8 @@ const en = {
     ],
   },
   blog: {
+    tags: "Tags",
+    calendar: "Calendar",
     eyebrow: "— The Journal",
     title: "Case Files",
     subtitle: "Notes and concepts about the world of Dea, gathered from the author's socials.",
