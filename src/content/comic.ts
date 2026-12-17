@@ -7,7 +7,7 @@ export type Chapter = { id: string; pages: Record<Lang, number>; ext: string };
 
 export const prologue: Chapter = {
   id: "prologue",
-  pages: { en: 48, ru: 49 },
+  pages: { en: 48, ru: 48 },
   ext: "jpg",
 };
 
