@@ -101,7 +101,7 @@ const en = {
   blog: {
     eyebrow: "— The Journal",
     title: "Case Files",
-    subtitle: "Notes, concepts and fragments of Dea — gathered from across the author's socials.",
+    subtitle: "Notes and concepts about the world of Dea, gathered from the author's socials.",
     all: "All",
     empty: "The first entries are on their way.",
     back: "← All entries",
