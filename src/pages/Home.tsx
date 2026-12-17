@@ -10,6 +10,24 @@ const preview = [
   { id: "christmas", cls: "col-span-12 md:col-span-8 aspect-[16/10]", pos: "50% 20%" },
 ];
 
+function scrollToStory() {
+  const el = document.getElementById("story");
+  if (!el) return;
+  const start = window.scrollY;
+  const target = el.getBoundingClientRect().top + start - 64;
+  const dist = target - start;
+  const dur = 650;
+  let t0: number | null = null;
+  const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+  const step = (ts: number) => {
+    if (t0 === null) t0 = ts;
+    const p = Math.min((ts - t0) / dur, 1);
+    window.scrollTo(0, start + dist * ease(p));
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
 export default function HomePage() {
   const { t, to } = useLang();
   const h = t.home;
@@ -51,8 +69,8 @@ export default function HomePage() {
         <button
           type="button"
           aria-label={h.scroll}
-          onClick={() => document.getElementById("story")?.scrollIntoView({ behavior: "smooth" })}
-          className="absolute z-20 bottom-6 left-1/2 -translate-x-1/2 cursor-pointer text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
+          onClick={scrollToStory}
+          className="absolute z-20 bottom-6 left-1/2 -translate-x-1/2 cursor-pointer outline-none focus-visible:ring-1 focus-visible:ring-gold/60 text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
           style={{ animationDelay: "1.2s" }}
         >
           <svg className="scroll-cue block overflow-visible" width="28" height="40" viewBox="0 0 28 40" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
