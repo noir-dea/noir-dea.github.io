@@ -7,11 +7,13 @@ const en = {
     gallery: "Gallery — Noir Dea",
     about: "About — Noir Dea",
     blog: "Blog — Noir Dea",
+    stories: "Stories — Noir Dea",
   },
   nav: {
     read: "Comic",
     blog: "Blog",
     gallery: "Gallery",
+    stories: "Stories",
     about: "About",
     webtoon: "Webtoon",
     menu: "Menu",
@@ -102,6 +104,13 @@ const en = {
       { name: "Kassandra McCoy", role: "Medium · Police Consultant", note: "Kind and fearless. She sees what others can't." },
       { name: "Vincente Franco", role: "Detective Chief Inspector", note: "A sceptic with steady nerves. He doesn't believe in the supernatural." },
     ],
+  },
+  stories: {
+    eyebrow: "— Fiction",
+    title: "Stories",
+    subtitle: "Short written sketches from Dea",
+    empty: "The first stories are on their way.",
+    back: "← All stories",
   },
   blog: {
     tags: "Tags",

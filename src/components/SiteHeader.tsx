@@ -35,6 +35,7 @@ export function SiteHeader() {
     { to: to("/about"), label: t.nav.about },
     { to: to("/read"), label: t.nav.read },
     { to: to("/gallery"), label: t.nav.gallery },
+    { to: to("/stories"), label: t.nav.stories },
     { to: to("/blog"), label: t.nav.blog },
   ];
 

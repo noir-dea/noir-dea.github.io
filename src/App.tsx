@@ -16,9 +16,10 @@ function ScrollToTop() {
   const navType = useNavigationType();
   useEffect(() => {
     // Returning to the blog from a post: restore the exact spot in the list.
-    if (/\/blog\/?$/.test(pathname) && (navType === "POP" || hash.startsWith("#post-"))) {
+    const sec = pathname.match(/\/(blog|stories)\/?$/)?.[1];
+    if (sec && (navType === "POP" || hash.startsWith("#post-"))) {
       let saved: string | null = null;
-      try { saved = sessionStorage.getItem("blogScroll"); } catch {}
+      try { saved = sessionStorage.getItem(`${sec}Scroll`); } catch {}
       if (saved !== null) {
         const y = +saved;
         window.scrollTo(0, y);
@@ -83,6 +84,8 @@ export default function App() {
           <Route path="blog" element={<BlogPage />} />
           <Route path="blog/:slug" element={<PostPage />} />
           <Route path="gallery" element={<GalleryPage />} />
+          <Route path="stories" element={<BlogPage section="stories" />} />
+          <Route path="stories/:slug" element={<PostPage section="stories" />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="*" element={<NotFound />} />
         </Route>

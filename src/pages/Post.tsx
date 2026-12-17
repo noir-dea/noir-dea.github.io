@@ -4,10 +4,10 @@ import { useLang, useTitle } from "@/i18n";
 import { posts, pick, formatDate } from "@/content/blog";
 import { asset } from "@/config";
 
-export default function PostPage() {
+export default function PostPage({ section = "blog" }: { section?: "blog" | "stories" }) {
   const { slug } = useParams();
   const { t, to, lang } = useLang();
-  const b = t.blog;
+  const b = section === "stories" ? { ...t.blog, back: t.stories.back } : t.blog;
   const post = posts.find((p) => p.slug === slug);
   const picked = post ? pick(post, lang) : null;
   useTitle(picked ? `${picked.v.title} — Noir Dea` : t.meta.blog);
@@ -48,7 +48,7 @@ export default function PostPage() {
     return (
       <div className="pt-40 pb-24 text-center">
         <p className="font-serif italic text-xl text-foreground/60">{t.notFound.title}</p>
-        <Link to={to("/blog")} className="btn-noir mt-10">{b.back}</Link>
+        <Link to={to(`/${section}`)} className="btn-noir mt-10">{b.back}</Link>
       </div>
     );
   }
@@ -59,7 +59,7 @@ export default function PostPage() {
   return (
     <div className="pt-28 pb-4">
       <article ref={articleRef} onClick={onArticleClick} className="max-w-[760px] mx-auto px-6">
-        <Link to={`${to("/blog")}#post-${slug}`} className="link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.back}</Link>
+        <Link to={`${to(`/${section}`)}#post-${slug}`} className="link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.back}</Link>
         <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
           <span>{formatDate(v.date, lang)}</span>
           {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}

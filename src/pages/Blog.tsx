@@ -4,24 +4,28 @@ import { useLang, useTitle } from "@/i18n";
 import { posts, pick, formatDate } from "@/content/blog";
 import { asset } from "@/config";
 
-export default function BlogPage() {
+export default function BlogPage({ section = "blog" }: { section?: "blog" | "stories" }) {
   const { t, to, lang } = useLang();
-  const b = t.blog;
-  useTitle(t.meta.blog);
+  const stories = section === "stories";
+  const b = stories ? { ...t.blog, ...t.stories } : t.blog;
+  useTitle(stories ? t.meta.stories : t.meta.blog);
   const saved = useMemo(() => {
-    try { return JSON.parse(sessionStorage.getItem("blogFilter") || "{}"); } catch { return {}; }
+    try { return JSON.parse(sessionStorage.getItem(`${section}Filter`) || "{}"); } catch { return {}; }
   }, []);
   const [tag, setTag] = useState<string | null>(saved.tag ?? null);
   const [day, setDay] = useState<string | null>(saved.day ?? null);
   const [open, setOpen] = useState<"tags" | "cal" | null>(saved.open ?? null);
   useEffect(() => {
-    try { sessionStorage.setItem("blogFilter", JSON.stringify({ tag, day, open })); } catch {}
+    try { sessionStorage.setItem(`${section}Filter`, JSON.stringify({ tag, day, open })); } catch {}
   }, [tag, day, open]);
   const rememberScroll = () => {
-    try { sessionStorage.setItem("blogScroll", String(window.scrollY)); } catch {}
+    try { sessionStorage.setItem(`${section}Scroll`, String(window.scrollY)); } catch {}
   };
 
-  const items = useMemo(() => posts.map((p) => ({ p, ...pick(p, lang) })), [lang]);
+  const items = useMemo(
+    () => posts.map((p) => ({ p, ...pick(p, lang) })).filter((i) => !stories || i.v.tags.some((tg) => tg.toLowerCase() === "stories")),
+    [lang, stories],
+  );
   const tags = useMemo(() => [...new Set(items.flatMap((i) => i.v.tags))], [items]);
   const visible = items.filter((i) => (!tag || i.v.tags.includes(tag)) && (!day || i.v.date === day));
   const toggle = (k: "tags" | "cal") => setOpen((o) => (o === k ? null : k));
@@ -41,7 +45,7 @@ export default function BlogPage() {
           {items.length > 0 && (
             <div className="mt-8">
               <div className="flex flex-wrap items-center gap-2">
-                {tags.length > 0 && (
+                {!stories && tags.length > 0 && (
                   <button onClick={() => toggle("tags")} className={btn(open === "tags")} aria-expanded={open === "tags"}>
                     {b.tags} <span className={`inline-block transition-transform ${open === "tags" ? "rotate-180" : ""}`}>▾</span>
                   </button>
@@ -61,7 +65,7 @@ export default function BlogPage() {
                 )}
               </div>
 
-              {open === "tags" && (
+              {!stories && open === "tags" && (
                 <div className="mt-4 flex flex-wrap gap-2">
                   {[null, ...tags].map((tg) => (
                     <button
@@ -99,7 +103,7 @@ export default function BlogPage() {
             <ul>
               {visible.map(({ p, v, fallback }) => (
                 <li key={p.slug} id={`post-${p.slug}`} className="scroll-mt-28 mb-5 md:mb-6 border border-gold/15 bg-white/[0.035]">
-                  <Link to={to(`/blog/${p.slug}`)} onClick={rememberScroll} className="group grid md:grid-cols-12 gap-4 md:gap-8 p-4 md:p-6">
+                  <Link to={to(`/${section}/${p.slug}`)} onClick={rememberScroll} className="group grid md:grid-cols-12 gap-4 md:gap-8 p-4 md:p-6">
                     <div className="md:hidden -mb-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
                       <span>{formatDate(v.date, lang)}</span>
                       {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}

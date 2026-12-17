@@ -17,6 +17,7 @@ export function SiteFooter() {
           <Link to={to("/about")} className="link-elegant text-foreground/80 text-base w-fit">{t.nav.about}</Link>
           <Link to={to("/read")} className="link-elegant text-foreground/80 text-base w-fit">{t.footer.readComic}</Link>
           <Link to={to("/gallery")} className="link-elegant text-foreground/80 text-base w-fit">{t.nav.gallery}</Link>
+          <Link to={to("/stories")} className="link-elegant text-foreground/80 text-base w-fit">{t.nav.stories}</Link>
           <Link to={to("/blog")} className="link-elegant text-foreground/80 text-base w-fit">{t.nav.blog}</Link>
         </div>
         <div className="flex flex-col gap-3">
