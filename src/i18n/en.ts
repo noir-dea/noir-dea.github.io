@@ -38,8 +38,8 @@ const en = {
     readMoreAbout: "Read More",
     storiesEyebrow: "— Stories",
     readAllStories: "Read All",
-    quote: "‘In Dea, every shadow keeps a name. Few are willing to listen for it.’",
-    quoteSource: "— Excerpt, Chapter I",
+    quote: "‘Look, we’re in different areas, but we can still help each other.’",
+    quoteSource: "— Kassandra McCoy, Chapter I",
     quoteCta: "Read the Comic",
   },
   comic: {
