@@ -361,16 +361,16 @@ h1, h2, h3, h4, .font-display, .font-sans, .btn-noir { font-size-adjust: none; }
   position: absolute;
   max-width: none;
   /* mobile: sized by width, figures on the right behind the title */
-  width: 190vw;
+  width: 260vw;
   height: auto;
-  left: 66%;
-  top: -40px;
+  left: 60%;
+  top: -130px;
   transform: translateX(-50%);
   opacity: 0.8;
   pointer-events: none;
   user-select: none;
-  -webkit-mask-image: radial-gradient(ellipse 30% 42% at 50% 60%, #000 45%, transparent 100%);
-          mask-image: radial-gradient(ellipse 30% 42% at 50% 60%, #000 45%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 34% 46% at 50% 58%, #000 35%, transparent 100%);
+          mask-image: radial-gradient(ellipse 34% 46% at 50% 58%, #000 35%, transparent 100%);
 }
 @media (min-width: 768px) {
   .story-bg { width: auto; height: 195%; left: 31%; top: 49%; transform: translate(-50%, -63%); }
