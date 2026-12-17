@@ -19,7 +19,7 @@ function Bullets({ items }: { items: string[] }) {
   );
 }
 
-const sectionIds = ["author", "comic", "world", "characters"] as const;
+const sectionIds = ["author", "comic", "world", "characters", "case"] as const;
 // Character sheets live in public/characters/<lang>/<file>.jpg.
 // Add a language to `langs` once its sheet is uploaded; others fall back to Russian.
 const characterSheets = [
@@ -132,6 +132,14 @@ export default function AboutPage() {
                   </figcaption>
                 </figure>
               ))}
+            </div>
+          </article>
+
+          <article id="case" className="scroll-mt-32">
+            <h2 className="font-display text-3xl md:text-4xl">{a.sections.case}</h2>
+            <div className="gold-rule w-24 mt-4 mb-6" />
+            <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed">
+              {a.caseP.map((p) => <p key={p}>{p}</p>)}
             </div>
           </article>
         </div>

@@ -87,6 +87,7 @@ const en = {
       comic: "About the Comic",
       world: "The World of Dea",
       characters: "Main Characters",
+      case: "The Case",
     },
     authorP: ["Hi! My name is Jane. I'm a graphic designer and illustrator, and I go by aleoo.w. I've been into detective stories and the mystical since childhood, and I love making up stories. I love sci-fi and fantasy, video games, D&D, books, horror, weird humour and koalas."],
     comicP: ["Noir Dea is a black-and-white comic about a detective and a medium who use deductive (and mystical) methods to investigate a series of ritual crimes."],
@@ -94,6 +95,7 @@ const en = {
     authorList: ["I've been drawing my own characters and worlds since childhood.", "I've been working as a graphic designer for over ten years. In that time I've made logos and art for bands, book covers, creative merch, animated cartoons and more.", "I teach vector illustration at an online school."],
     comicList: ["Inside: a cosy noir atmosphere, an old gothic city, a pinch of English detective story, a slow burn between the characters, opposites attract… and lots of the paranormal!", "You'll love Noir Dea if you like: English detective stories, Supernatural and The X-Files, the games Alan Wake and Silent Hill, Lovecraft, and the mysterious antihero of The Shadow.", "The first prototype of Dea appeared in 2021 and has changed a lot since then, growing into a big, structured project with a finished script (now all that's left is to draw it)."],
     worldList: ["Timeline. The main events of the comic take place in the '90s, but the story spans the '30s to the 2000s.", "History. In the world of Dea, after the end of the Second World War, several countries joined together in a union. Tenfold is an alliance of ten states: Great Britain, France, Italy, Spain, Switzerland, the Netherlands, Belgium, Norway, Denmark and Luxembourg. Britain and France lead Tenfold.", "The Church of the Astral Plane (CAP) — a scientific-religious organisation that became one of the most influential in the world after the war. It studies the paranormal and promotes religion with a scientific basis. It employs mediums, seers, witches, druids and the like, as well as scientists."],
+    caseP: ["In Dea, one killing follows another, each suspiciously like a ritual. By the third case, the city police ask the Church for help: a consultant who can tell whether the crimes are truly religious in nature. Kassandra McCoy is a young medium who has long dreamed of breaking free from the Church's grip — and has finally got her chance. She is ready to prove to the whole world that ghosts exist, and to solve a case of any difficulty. Not even the strict, sceptical (and terribly attractive) Detective Vincente Franco, assigned as her handler, can stop her."],
     mapAlt: "Map of the Tenfold alliance and where Dea lies",
     mapOpen: "View the map",
     characters: [
