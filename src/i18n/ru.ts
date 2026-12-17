@@ -35,7 +35,7 @@ const ru: Dict = {
     fullGallery: "Вся галерея →",
     quote: "«В Дэе у каждой тени есть имя. Но мало кто готов его услышать».",
     quoteSource: "— Отрывок, глава I",
-    quoteCta: "Читать пролог",
+    quoteCta: "Читать комикс",
   },
   comic: {
     eyebrow: "— Комикс",

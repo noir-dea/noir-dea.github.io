@@ -123,7 +123,7 @@ export default function HomePage() {
           <div className="gold-rule w-24 mx-auto mt-8" />
           <p className="text-[0.7rem] tracking-luxury uppercase text-gold/80 font-sans mt-6">{h.quoteSource}</p>
           <div className="mt-10">
-            <Link to={to("/read/prologue")} className="btn-noir">{h.quoteCta}</Link>
+            <Link to={to("/read")} className="btn-noir">{h.quoteCta}</Link>
           </div>
         </div>
       </section>

@@ -33,7 +33,7 @@ const en = {
     fullGallery: "Full Gallery →",
     quote: "“In Dea, every shadow keeps a name. Few are willing to listen for it.”",
     quoteSource: "— Excerpt, Chapter I",
-    quoteCta: "Read the Prologue",
+    quoteCta: "Read the Comic",
   },
   comic: {
     eyebrow: "— The Comic",
