@@ -22,7 +22,7 @@ export default function ComicPage() {
       <div className="max-w-[1100px] mx-auto px-6 md:px-12 py-10 md:py-14">
         <Link
           to={to("/read/prologue")}
-          className="chapter-card group relative block overflow-hidden border-y border-border"
+          className="chapter-card group relative block overflow-hidden border-y border-border -mx-6 md:mx-0"
         >
           {/* Cover art behind the whole card, fading out at top and bottom */}
           <img
@@ -33,7 +33,7 @@ export default function ComicPage() {
             loading="lazy"
           />
 
-          <div className="relative px-1 md:px-10 py-8 md:py-14">
+          <div className="relative px-6 md:px-10 py-8 md:py-14">
             <div className="flex items-start gap-5 md:gap-8">
               <span className="font-display text-7xl md:text-8xl leading-[0.8] text-gold">{c.prologueNumber}</span>
               <span className="pt-1">
