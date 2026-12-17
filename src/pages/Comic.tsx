@@ -35,9 +35,9 @@ export default function ComicPage() {
                 <li>
                   <Link
                     to={to("/read/prologue")}
-                    className="flex items-center justify-between gap-4 py-3 border-b border-border/60 group hover:border-gold transition-colors"
+                    className="flex items-center justify-between gap-4 py-3 border-b border-gold/40 group hover:border-gold transition-colors"
                   >
-                    <span className="font-serif text-lg text-foreground/85 group-hover:text-gold transition-colors">{c.readPrologue} →</span>
+                    <span className="font-serif text-lg text-gold group-hover:text-foreground transition-colors">{c.readPrologue} →</span>
                     {count > 0 && (
                       <span className="text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/40">{count} {c.pages}</span>
                     )}
