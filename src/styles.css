@@ -317,3 +317,17 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
   mask-image: linear-gradient(to right, transparent 0%, #000 55%), linear-gradient(to bottom, transparent 0%, #000 18%, #000 78%, transparent 100%);
   mask-composite: intersect;
 }
+
+/* Chapter cover kept clear of the text: strip on top (mobile), right side (desktop) */
+.cover-side {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 25%, #000 60%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 25%, #000 60%, transparent 100%);
+}
+@media (min-width: 768px) {
+  .cover-side {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 35%), linear-gradient(to bottom, transparent 0%, #000 15%, #000 80%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, transparent 0%, #000 35%), linear-gradient(to bottom, transparent 0%, #000 15%, #000 80%, transparent 100%);
+    mask-composite: intersect;
+  }
+}

@@ -20,14 +20,24 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
 
   return (
     <div className="chapter-card group relative block overflow-hidden border-b border-border -mx-6 md:-mx-10">
-      <img
-        aria-hidden
-        src={asset(chapter.cover)}
-        alt=""
-        className="chapter-cover absolute inset-0 w-full h-full object-cover object-[50%_70%] opacity-60 transition-transform duration-[1.2s] ease-out group-hover:scale-[1.03]"
-        loading="lazy"
-      />
-      <div className="relative px-6 md:px-10 py-7 md:py-10">
+      {chapter.coverSide ? (
+        <img
+          aria-hidden
+          src={asset(chapter.cover)}
+          alt=""
+          className="cover-side relative block w-full h-44 object-cover object-[70%_60%] opacity-75 md:absolute md:right-0 md:top-0 md:h-full md:w-[42%] md:object-[60%_55%]"
+          loading="lazy"
+        />
+      ) : (
+        <img
+          aria-hidden
+          src={asset(chapter.cover)}
+          alt=""
+          className="chapter-cover absolute inset-0 w-full h-full object-cover object-[50%_70%] opacity-60 transition-transform duration-[1.2s] ease-out group-hover:scale-[1.03]"
+          loading="lazy"
+        />
+      )}
+      <div className={`relative px-6 md:px-10 py-7 md:py-10 ${chapter.coverSide ? "-mt-10 md:mt-0" : ""}`}>
         <div className="flex items-start gap-5 md:gap-8">
           <span className="font-display text-7xl md:text-8xl leading-[0.8] text-gold">{chapter.number}</span>
           <span className="pt-1">
@@ -39,7 +49,7 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
         <div className="h-10 md:h-12" />
 
         {chapter.parts ? (
-          <div className="max-w-2xl">
+          <div className="max-w-2xl md:max-w-[52%]">
             <div className="grid md:grid-cols-2 gap-x-10">
               {chapterUnits.map((u) => (
                 <ReadRow key={u.path} to={to(u.path)} label={`${c.part} ${u.partIndex! + 1}`} pages={`${pageCount(u.pages, lang)} ${c.pages}`} />

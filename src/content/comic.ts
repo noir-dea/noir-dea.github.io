@@ -11,6 +11,7 @@ export type Chapter = {
   key: "prologue" | "chapter1";
   number: string;
   cover: string;
+  coverSide?: boolean; // image sits to the right (desktop) / on top (mobile), never under the text
   pages?: Pages; // single-part chapters (prologue)
   parts?: Part[]; // multi-part chapters
   ongoing?: boolean;
@@ -23,6 +24,7 @@ export const chapters: Chapter[] = [
     key: "chapter1",
     number: "1",
     cover: "comic/chapter-1/cover.jpg",
+    coverSide: true,
     ongoing: true,
     parts: [
       { id: "part-1", pages: { en: 0, ru: 15 } },
