@@ -59,7 +59,7 @@ export function SiteHeader() {
     >
       <div className="max-w-[1200px] mx-auto px-6 md:px-12 h-20 flex items-center justify-between gap-6">
         <Link to={to("/")} aria-label="Noir Dea" className="group shrink-0 text-foreground hover:text-gold transition-colors">
-          <Logo name="nd" className="h-[34px] md:h-[42px] aspect-[391.53/203.78]" />
+          <Logo name="nd" className="h-[34px] md:h-[42px] aspect-[391.5/203.8]" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-10 lg:gap-12">
