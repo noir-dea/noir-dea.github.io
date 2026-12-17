@@ -160,7 +160,7 @@ en.galleryTitles = {
   "coffee": "Coffee",
   "birthday-2026": "Birthday",
   "night-shift": "Night Shift",
-  "but-its-true": "But It's True",
+  "but-its-true": "The Heather Field",
   "storm": "Vinnie",
   "portrait": "Portrait",
   "pov": "POV",

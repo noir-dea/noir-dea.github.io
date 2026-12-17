@@ -159,7 +159,7 @@ const ru: Dict = {
     "coffee": "Кофе",
     "birthday-2026": "День рождения",
     "night-shift": "Ночная смена",
-    "but-its-true": "Но это правда",
+    "but-its-true": "Вересковое Поле",
     "storm": "Винни",
     "portrait": "Портрет",
     "pov": "POV",

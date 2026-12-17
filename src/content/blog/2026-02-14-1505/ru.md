@@ -1,5 +1,5 @@
 ---
-title: Но это правда
+title: Вересковое Поле
 date: 2026-02-14
 tags: Art, Stories
 cover: 2026-02-14-1505-1.jpg

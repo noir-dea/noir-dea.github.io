@@ -134,17 +134,22 @@ export default function HomePage() {
           <div className="max-w-[1200px] mx-auto px-6 md:px-12">
             <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans mb-6 md:mb-8">{h.storiesEyebrow}</h2>
             <div className="relative">
-              <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-h-[34rem] md:max-h-none overflow-hidden">
+              <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-h-[40rem] md:max-h-none overflow-hidden">
                 {latestStories.map(({ p, v }) => (
-                  <Link key={p.slug} to={to(`/stories/${p.slug}`)} className="group block border border-gold/15 bg-white/[0.035] p-5 md:p-6">
+                  <Link key={p.slug} to={to(`/stories/${p.slug}`)} className="group flex flex-col border border-gold/15 bg-white/[0.035] p-5 md:p-6">
                     <h3 className="font-display text-xl md:text-2xl group-hover:text-gold transition-colors">{v.title}</h3>
-                    <p className="font-serif text-base text-foreground/70 mt-3 leading-relaxed line-clamp-4">{v.excerpt}</p>
+                    <p className="font-serif text-base text-foreground/70 mt-3 leading-relaxed line-clamp-3">{v.excerpt}</p>
+                    {v.cover && (
+                      <div className="mt-5 aspect-[4/3] overflow-hidden">
+                        <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" loading="lazy" />
+                      </div>
+                    )}
                   </Link>
                 ))}
               </div>
-              <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-background" />
+              <div aria-hidden className="md:hidden pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-background" />
             </div>
-            <div className="-mt-6 relative text-center">
+            <div className="-mt-6 md:mt-10 relative text-center">
               <Link to={to("/stories")} className="btn-noir">{h.readAllStories}</Link>
             </div>
           </div>
