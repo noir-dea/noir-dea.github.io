@@ -102,7 +102,7 @@ export default function AboutPage() {
                 <div className="space-y-4 text-lg md:text-xl text-foreground/85 leading-relaxed max-w-md">
                   {a.worldP.map((p) => <p key={p}>{p}</p>)}
                 </div>
-                <div className="text-base md:text-lg text-foreground/80 leading-relaxed max-w-lg"><Bullets items={a.worldList} /></div>
+                <div className="text-base md:text-lg text-foreground/80 leading-relaxed max-w-md"><Bullets items={a.worldList} /></div>
                 <div className="h-8" />
                 <button
                   type="button"
