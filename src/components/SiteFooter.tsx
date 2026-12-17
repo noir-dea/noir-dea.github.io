@@ -10,19 +10,19 @@ export function SiteFooter() {
       <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-10 md:py-14 grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-8">
         <div className="col-span-2 md:col-span-1">
           <div className="font-display text-3xl tracking-refined">Noir Dea</div>
-          <p className="mt-4 text-sm text-muted-foreground italic max-w-xs">{t.footer.blurb}</p>
+          <p className="mt-4 text-base text-muted-foreground italic max-w-xs">{t.footer.blurb}</p>
         </div>
         <div className="flex flex-col gap-3">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{t.footer.explore}</span>
-          <Link to={to("/about")} className="link-elegant text-foreground/80 text-sm w-fit">{t.nav.about}</Link>
-          <Link to={to("/read")} className="link-elegant text-foreground/80 text-sm w-fit">{t.footer.readComic}</Link>
-          <Link to={to("/gallery")} className="link-elegant text-foreground/80 text-sm w-fit">{t.nav.gallery}</Link>
-          <Link to={to("/blog")} className="link-elegant text-foreground/80 text-sm w-fit">{t.nav.blog}</Link>
+          <Link to={to("/about")} className="link-elegant text-foreground/80 text-base w-fit">{t.nav.about}</Link>
+          <Link to={to("/read")} className="link-elegant text-foreground/80 text-base w-fit">{t.footer.readComic}</Link>
+          <Link to={to("/gallery")} className="link-elegant text-foreground/80 text-base w-fit">{t.nav.gallery}</Link>
+          <Link to={to("/blog")} className="link-elegant text-foreground/80 text-base w-fit">{t.nav.blog}</Link>
         </div>
         <div className="flex flex-col gap-3">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{t.footer.follow}</span>
           {SOCIALS.map((s) => (
-            <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2.5 text-foreground/80 hover:text-gold transition-colors text-sm w-fit">
+            <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2.5 text-foreground/80 hover:text-gold transition-colors text-base w-fit">
               <SocialIcon name={s.label} className="w-[18px] h-[18px] text-gold/80 group-hover:text-gold shrink-0" />
               <span>{s.label}</span>
             </a>
