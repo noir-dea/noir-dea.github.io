@@ -3,6 +3,7 @@
 export type Artwork = { id: string; file: string; year: string };
 
 export const artworks: Artwork[] = [
+  { id: "eye-to-eye", file: "blog/2026-12-04-nd203-1.jpg", year: "2026" },
   { id: "j-veux", file: "gallery/j-veux.jpg", year: "2026" },
   { id: "birthday-2026", file: "blog/2026-09-10-1834-1.jpg", year: "2026" },
   { id: "not-that-girl", file: "gallery/not-that-girl.jpg", year: "2026" },
