@@ -3,11 +3,11 @@ import { useLang, useTitle } from "@/i18n";
 import { chapters, units, pageCount, type Chapter } from "@/content/comic";
 import { WEBTOON_URL, asset } from "@/config";
 
-function ReadRow({ to, label, pages }: { to: string; label: string; pages: string }) {
+function ReadRow({ to, label, pages }: { to: string; label: string; pages?: string }) {
   return (
     <Link to={to} className="flex items-center justify-between gap-4 py-3 border-b border-gold/40 hover:border-gold transition-colors group/link">
       <span className="font-serif text-lg text-gold group-hover/link:text-foreground transition-colors">{label} →</span>
-      <span className="text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50 shrink-0">{pages}</span>
+      {pages && <span className="text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50 shrink-0">{pages}</span>}
     </Link>
   );
 }
@@ -52,7 +52,7 @@ function ChapterCard({ chapter }: { chapter: Chapter }) {
           <div className="max-w-2xl md:max-w-[52%]">
             <div className="grid md:grid-cols-2 gap-x-10">
               {chapterUnits.map((u) => (
-                <ReadRow key={u.path} to={to(u.path)} label={`${c.part} ${u.partIndex! + 1}`} pages={`${pageCount(u.pages, lang)} ${c.pages}`} />
+                <ReadRow key={u.path} to={to(u.path)} label={`${c.part} ${u.partIndex! + 1}`} />
               ))}
             </div>
             {chapter.ongoing && <p className="mt-4 font-serif italic text-foreground/55">{c.ongoing}</p>}
