@@ -22,7 +22,7 @@ export const artworks: Artwork[] = [
   { id: "know-my-name", file: "gallery/know-my-name.jpg", year: "2025" },
   { id: "tangible-thing", file: "blog/2025-08-08-1180-1.jpg", year: "2025" },
   { id: "virgin-state-of-mind", file: "blog/2025-07-25-1166-1.jpg", year: "2025" },
-  { id: "protecting", file: "blog/2025-07-01-1125-1.jpg", year: "2025" },
+  { id: "protecting", file: "gallery/protecting.jpg", year: "2025" },
   { id: "accidental-coffee", file: "gallery/accidental-coffee.jpg", year: "2025" },
   { id: "noir-dea", file: "blog/2025-05-16-1041-1.jpg", year: "2025" },
   { id: "wondrous", file: "blog/2025-04-30-1032-1.jpg", year: "2025" },
