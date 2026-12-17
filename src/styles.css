@@ -344,3 +344,7 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
 }
 .prose-noir video { width: 100%; height: auto; margin: 0; background: #000; }
 .prose-noir p { white-space: pre-line; }
+
+/* Avoid lone last words on a line */
+p, li, blockquote, figcaption { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
