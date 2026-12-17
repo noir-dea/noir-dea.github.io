@@ -67,8 +67,8 @@ export default function AboutPage() {
           <article id="world" className="scroll-mt-32">
             <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
             <div className="gold-rule w-24 mt-4 mb-6" />
-            <div className="grid md:grid-cols-2 gap-8">
-              {a.worldP.map((p) => <p key={p} className="text-lg text-foreground/85 leading-relaxed">{p}</p>)}
+            <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
+              {a.worldP.map((p) => <p key={p}>{p}</p>)}
             </div>
           </article>
 

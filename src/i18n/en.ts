@@ -68,9 +68,9 @@ const en = {
     close: "Close",
   },
   about: {
-    eyebrow: "— The Archive",
+    eyebrow: "— Dossier",
     title: "About",
-    subtitle: "Notes from the margins — on the city, the comic, and the hand that draws them both.",
+    subtitle: "A bit about me, the comic, and where on earth Dea actually is.",
     index: "Index",
     sections: {
       author: "About the Author",
@@ -78,15 +78,12 @@ const en = {
       world: "The World of Dea",
       characters: "Main Characters",
     },
-    authorP: ["I'm Aleu, and I sign my work as aleoo.w. I'm a nomadic artist and graphic designer: for over ten years I've created logos and artwork for bands, audiobook covers, merchandise and animation, and I teach vector illustration at an online school. I've loved detective stories and the uncanny since childhood, along with noir, sci-fi, horror, video games and D&D, and I adore making up stories."],
-    comicP: ["Noir Dea is a black-and-white webtoon about a detective and a medium who investigate a string of ritual crimes in the old city of Dea, by deduction and by less orthodox means, while trying to get along with each other. New chapters appear on Webtoon in English, with the Russian edition on Telegram and VK."],
-    worldP: [
-      "Dea is a port city that does not appear on contemporary maps. Its streets curve as if drawn from memory; its cathedral stands taller than its tallest hill. The river that runs through it has six known names and at least one that is forbidden.",
-      "Beneath the city, an older Dea endures — vaults, archives, and chambers whose original purposes have been carefully forgotten. Most of what occurs in the comic happens above them. Most.",
-    ],
+    authorP: ["Hi! I'm Aleu, aleoo.w online: a nomadic artist, graphic designer and part-time teacher of vector illustration. I've been hooked on detective stories and the uncanny since I was a kid (plus noir, horror, sci-fi, video games and D&D), and I'm always making up stories. One of them eventually grew so big that I had no choice but to draw it."],
+    comicP: ["Noir Dea is my black-and-white webtoon about a sceptical detective and a medium investigating a string of ritual crimes: he relies on deduction, she simply asks the dead. They have to work together; getting along is another matter. I draw every page myself, so chapters take their time. You'll find it in English on Webtoon, and in Russian on Telegram and VK."],
+    worldP: ["Dea is a patchwork of old European and English towns, blown up to the size of a capital. It sits roughly where Scotland would be, right by the sea: rain, wind, the whole package. Most of the story takes place in the nineties, though it reaches from the thirties to the noughties. After the Second World War, ten countries formed the Tenfold alliance, with Britain holding it together economically and France ideologically. Fun fact: Dea originally stood in the French Alps, but I moved it to Scotland, which is rainier and windier, and Britain is, after all, the home of spiritualism and the gothic."],
     characters: [
-      { name: "Kassandra McCoy", role: "She speaks with the dead", note: "Some doors open only for her." },
-      { name: "Vincente Franco", role: "He sees through lies", note: "A detective who trusts only evidence." },
+      { name: "Kassandra McCoy", role: "Medium · Police Consultant", note: "Kind, fearless and led by intuition. She sees what others can't, and never takes off her gloves." },
+      { name: "Vincente Franco", role: "Detective Chief Inspector", note: "A sharp-eyed sceptic with steady nerves and a dry sense of humour. Doesn't believe in the supernatural — until it looks him in the eye." },
     ],
   },
   blog: {
