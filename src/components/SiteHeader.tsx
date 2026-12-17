@@ -50,6 +50,7 @@ export function SiteHeader() {
   }, [open]);
 
   return (
+    <>
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-700 ${
         scrolled || open ? "bg-background/90 backdrop-blur-md border-b border-border" : "bg-transparent"
@@ -101,27 +102,27 @@ export function SiteHeader() {
         </div>
       </div>
 
+    </header>
       {open && (
-        <div className="md:hidden fixed inset-x-0 top-20 bottom-0 bg-background/98 backdrop-blur-lg fade-in-slow">
-          <nav className="flex flex-col items-center justify-center h-full gap-8 px-6 pb-20">
+        <div className="md:hidden fixed inset-0 top-20 z-40 bg-background overflow-y-auto fade-in-slow">
+          <nav className="flex flex-col px-8 py-10 gap-7">
             {nav.map((item, i) => (
               <Link
                 key={item.to}
                 to={item.to}
                 onClick={() => setOpen(false)}
-                className="font-display text-5xl text-foreground hover:text-gold transition-colors"
+                className="flex items-baseline gap-4 font-display text-4xl text-foreground hover:text-gold transition-colors border-b border-border pb-5"
               >
-                <span className="text-gold/50 font-sans text-xs tracking-luxury align-top mr-3">0{i + 1}</span>
+                <span className="text-gold/60 font-sans text-xs tracking-luxury w-6 shrink-0">0{i + 1}</span>
                 {item.label}
               </Link>
             ))}
-            <div className="gold-rule w-24 my-4" />
-            <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir">
+            <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-4 self-start">
               {t.nav.webtoon} ↗
             </a>
           </nav>
         </div>
       )}
-    </header>
+    </>
   );
 }

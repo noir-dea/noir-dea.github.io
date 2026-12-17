@@ -51,7 +51,6 @@ export default function ComicPage() {
         <div className="mt-20 text-center">
           <p className="font-serif italic text-lg text-foreground/75">{c.webtoonText}</p>
           <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-8">{c.webtoonCta}</a>
-          <p className="font-serif italic text-foreground/50 mt-14">{c.footnote}</p>
         </div>
       </div>
     </div>
