@@ -104,8 +104,8 @@ export function SiteHeader() {
 
     </header>
       {open && (
-        <div className="md:hidden fixed inset-0 top-20 z-40 bg-background overflow-y-auto fade-in-slow">
-          <nav className="flex flex-col px-8 py-10 gap-7">
+        <div className="md:hidden fixed inset-0 top-20 z-40 bg-background overflow-y-auto fade-in-slow" onClick={() => setOpen(false)}>
+          <nav className="flex flex-col px-8 py-10 gap-7 w-fit" onClick={(e) => e.stopPropagation()}>
             {nav.map((item, i) => (
               <Link
                 key={item.to}
