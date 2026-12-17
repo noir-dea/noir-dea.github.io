@@ -15,15 +15,15 @@ export default function BlogPage() {
   const visible = tag ? items.filter((i) => i.v.tags.includes(tag)) : items;
 
   return (
-    <div className="pt-32">
-      <section className="px-6 md:px-12 pb-12 border-b border-border">
+    <div className="pt-28">
+      <section className="px-6 md:px-12 pb-8 md:pb-12 border-b border-border">
         <div className="max-w-[1100px] mx-auto">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{b.eyebrow}</span>
           <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{b.title}</h1>
           <p className="font-serif italic text-xl text-foreground/70 mt-6 max-w-2xl">{b.subtitle}</p>
 
           {tags.length > 0 && (
-            <div className="mt-12 flex flex-wrap gap-2">
+            <div className="mt-8 flex flex-wrap gap-2">
               {[null, ...tags].map((tg) => (
                 <button
                   key={tg ?? "all"}
@@ -40,15 +40,15 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <section className="px-6 md:px-12 py-16">
+      <section className="px-6 md:px-12 py-8 md:py-12">
         <div className="max-w-[1100px] mx-auto">
           {visible.length === 0 ? (
-            <p className="py-24 text-center font-serif italic text-xl text-foreground/60">{b.empty}</p>
+            <p className="py-14 text-center font-serif italic text-xl text-foreground/60">{b.empty}</p>
           ) : (
             <ul>
               {visible.map(({ p, v, fallback }) => (
                 <li key={p.slug} className="border-t border-border last:border-b">
-                  <Link to={to(`/blog/${p.slug}`)} className="group grid md:grid-cols-12 gap-6 md:gap-10 py-10">
+                  <Link to={to(`/blog/${p.slug}`)} className="group grid md:grid-cols-12 gap-6 md:gap-10 py-8">
                     {v.cover && (
                       <div className="md:col-span-4 gallery-card aspect-[4/3]">
                         <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover" loading="lazy" />

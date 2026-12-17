@@ -5,8 +5,8 @@ import { SOCIALS } from "@/config";
 export function SiteFooter() {
   const { t, to } = useLang();
   return (
-    <footer className="border-t border-border mt-32">
-      <div className="max-w-[1400px] mx-auto px-6 md:px-12 py-16 grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-12">
+    <footer className="border-t border-border mt-12 md:mt-16">
+      <div className="max-w-[1400px] mx-auto px-6 md:px-12 py-10 md:py-14 grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-8">
         <div className="col-span-2 md:col-span-1">
           <div className="font-display text-3xl tracking-refined">Noir Dea</div>
           <p className="mt-4 text-sm text-muted-foreground italic max-w-xs">{t.footer.blurb}</p>

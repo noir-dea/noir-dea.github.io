@@ -49,15 +49,15 @@ export default function HomePage() {
       </section>
 
       {/* STORY */}
-      <section className="py-32 md:py-44 px-6 md:px-12">
-        <div className="max-w-[1100px] mx-auto grid md:grid-cols-12 gap-12 items-start">
+      <section className="py-16 md:py-24 px-6 md:px-12">
+        <div className="max-w-[1100px] mx-auto grid md:grid-cols-12 gap-6 md:gap-12 items-start">
           <div className="md:col-span-4">
             <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storyEyebrow}</span>
             <h2 className="font-display text-5xl md:text-6xl leading-tight mt-6">
               {h.storyTitleA} <br /> {h.storyTitleB} <em className="text-gold not-italic font-display">{h.storyTitleEm}</em>.
             </h2>
           </div>
-          <div className="md:col-span-7 md:col-start-6 space-y-6 text-lg leading-relaxed text-foreground/85 font-serif">
+          <div className="md:col-span-7 md:col-start-6 space-y-4 text-lg leading-relaxed text-foreground/85 font-serif">
             <p className="first-letter:font-display first-letter:text-7xl first-letter:float-left first-letter:mr-3 first-letter:leading-none first-letter:text-gold">
               {h.synopsis}
             </p>
@@ -67,9 +67,9 @@ export default function HomePage() {
       </section>
 
       {/* GALLERY PREVIEW */}
-      <section className="py-24 px-6 md:px-12 border-t border-border">
+      <section className="py-14 md:py-20 px-6 md:px-12 border-t border-border">
         <div className="max-w-[1400px] mx-auto">
-          <div className="flex items-end justify-between mb-16">
+          <div className="flex items-end justify-between mb-8 md:mb-12">
             <div>
               <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</span>
               <h2 className="font-display text-5xl md:text-6xl mt-4">{h.platesTitle}</h2>
@@ -93,19 +93,19 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="mt-12 md:hidden">
+          <div className="mt-8 md:hidden">
             <Link to={to("/gallery")} className="btn-noir">{h.fullGallery}</Link>
           </div>
         </div>
       </section>
 
       {/* QUOTE / CTA */}
-      <section className="py-40 px-6 md:px-12 text-center">
+      <section className="py-16 md:py-24 px-6 md:px-12 text-center">
         <div className="max-w-3xl mx-auto">
           <p className="font-display text-3xl md:text-5xl italic leading-snug text-foreground/90 text-balance">{h.quote}</p>
-          <div className="gold-rule w-24 mx-auto mt-10" />
+          <div className="gold-rule w-24 mx-auto mt-8" />
           <p className="text-[0.7rem] tracking-luxury uppercase text-gold/80 font-sans mt-6">{h.quoteSource}</p>
-          <div className="mt-14">
+          <div className="mt-10">
             <Link to={to("/read/prologue")} className="btn-noir">{h.quoteCta}</Link>
           </div>
         </div>

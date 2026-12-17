@@ -24,10 +24,10 @@ export default function PostPage() {
   const html = v.html.replace(/src="(?!https?:|\/)([^"]+)"/g, (_, f) => `src="${asset(`blog/${f}`)}"`);
 
   return (
-    <div className="pt-32 pb-12">
+    <div className="pt-28 pb-4">
       <article className="max-w-[760px] mx-auto px-6">
         <Link to={to("/blog")} className="link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.back}</Link>
-        <div className="mt-10 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
+        <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
           <span>{formatDate(v.date, lang)}</span>
           {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
         </div>
@@ -39,7 +39,7 @@ export default function PostPage() {
             <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-auto block" />
           </div>
         )}
-        <div className="prose-noir mt-12" dangerouslySetInnerHTML={{ __html: html }} />
+        <div className="prose-noir mt-8" dangerouslySetInnerHTML={{ __html: html }} />
       </article>
     </div>
   );

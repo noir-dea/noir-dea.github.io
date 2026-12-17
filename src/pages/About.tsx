@@ -13,8 +13,8 @@ export default function AboutPage() {
   useTitle(t.meta.about);
 
   return (
-    <div className="pt-32">
-      <section className="px-6 md:px-12 pb-20 border-b border-border">
+    <div className="pt-28">
+      <section className="px-6 md:px-12 pb-8 md:pb-12 border-b border-border">
         <div className="max-w-[1200px] mx-auto">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{a.eyebrow}</span>
           <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{a.title}</h1>
@@ -22,7 +22,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-12 py-24">
+      <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-8 md:gap-12 py-10 md:py-16">
         <aside className="md:col-span-3">
           <div className="md:sticky md:top-32 space-y-3">
             <span className="text-[0.65rem] tracking-luxury uppercase text-gold/80 font-sans">{a.index}</span>
@@ -35,26 +35,26 @@ export default function AboutPage() {
           </div>
         </aside>
 
-        <div className="md:col-span-9 space-y-28">
+        <div className="md:col-span-9 space-y-14 md:space-y-20">
           <article id="author" className="scroll-mt-32">
             <h2 className="font-display text-4xl md:text-5xl">{a.sections.author}</h2>
-            <div className="gold-rule w-24 mt-4 mb-8" />
-            <div className="space-y-5 text-lg text-foreground/85 leading-relaxed">
+            <div className="gold-rule w-24 mt-4 mb-6" />
+            <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
               {a.authorP.map((p) => <p key={p}>{p}</p>)}
             </div>
           </article>
 
           <article id="comic" className="scroll-mt-32">
             <h2 className="font-display text-4xl md:text-5xl">{a.sections.comic}</h2>
-            <div className="gold-rule w-24 mt-4 mb-8" />
-            <div className="space-y-5 text-lg text-foreground/85 leading-relaxed">
+            <div className="gold-rule w-24 mt-4 mb-6" />
+            <div className="space-y-4 text-lg text-foreground/85 leading-relaxed">
               {a.comicP.map((p) => <p key={p}>{p}</p>)}
             </div>
           </article>
 
           <article id="world" className="scroll-mt-32">
             <h2 className="font-display text-4xl md:text-5xl">{a.sections.world}</h2>
-            <div className="gold-rule w-24 mt-4 mb-8" />
+            <div className="gold-rule w-24 mt-4 mb-6" />
             <div className="grid md:grid-cols-2 gap-8">
               {a.worldP.map((p) => <p key={p} className="text-lg text-foreground/85 leading-relaxed">{p}</p>)}
             </div>
@@ -62,8 +62,8 @@ export default function AboutPage() {
 
           <article id="characters" className="scroll-mt-32">
             <h2 className="font-display text-4xl md:text-5xl">{a.sections.characters}</h2>
-            <div className="gold-rule w-24 mt-4 mb-8" />
-            <div className="grid sm:grid-cols-2 gap-8 mt-12">
+            <div className="gold-rule w-24 mt-4 mb-6" />
+            <div className="grid sm:grid-cols-2 gap-8 mt-8">
               {a.characters.map((c, i) => (
                 <figure key={c.name} className="group">
                   <div className="gallery-card aspect-[3/4] mb-5">

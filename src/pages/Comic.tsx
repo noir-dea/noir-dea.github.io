@@ -10,8 +10,8 @@ export default function ComicPage() {
   const count = pageFiles(prologue, lang).files.length;
 
   return (
-    <div className="pt-32 pb-12">
-      <section className="px-6 md:px-12 pb-16 border-b border-border">
+    <div className="pt-28 pb-4">
+      <section className="px-6 md:px-12 pb-8 md:pb-12 border-b border-border">
         <div className="max-w-[1200px] mx-auto">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{c.eyebrow}</span>
           <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{c.title}</h1>
@@ -19,7 +19,7 @@ export default function ComicPage() {
         </div>
       </section>
 
-      <div className="max-w-[1100px] mx-auto px-6 md:px-12 py-20">
+      <div className="max-w-[1100px] mx-auto px-6 md:px-12 py-10 md:py-14">
         <ol>
           <li className="border-t border-b border-border">
             <div className="py-8 md:py-10 flex items-start gap-6 md:gap-12">
@@ -48,7 +48,7 @@ export default function ComicPage() {
           </li>
         </ol>
 
-        <div className="mt-20 text-center">
+        <div className="mt-12 text-center">
           <p className="font-serif italic text-lg text-foreground/75">{c.webtoonText}</p>
           <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-8">{c.webtoonCta}</a>
         </div>

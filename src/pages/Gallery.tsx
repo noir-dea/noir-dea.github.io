@@ -22,8 +22,8 @@ export default function GalleryPage() {
   }, [index]);
 
   return (
-    <div className="pt-32">
-      <section className="px-6 md:px-12 pb-12 border-b border-border">
+    <div className="pt-28">
+      <section className="px-6 md:px-12 pb-8 md:pb-12 border-b border-border">
         <div className="max-w-[1400px] mx-auto">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{g.eyebrow}</span>
           <h1 className="font-display text-6xl md:text-8xl mt-6 leading-none">{g.title}</h1>
@@ -31,7 +31,7 @@ export default function GalleryPage() {
         </div>
       </section>
 
-      <section className="px-6 md:px-12 py-16">
+      <section className="px-6 md:px-12 py-8 md:py-12">
         <div className="max-w-[1400px] mx-auto columns-1 sm:columns-2 lg:columns-3 gap-6">
           {artworks.map((item, i) => (
             <figure key={item.id} className="gallery-card mb-6 break-inside-avoid cursor-zoom-in" onClick={() => setIndex(i)}>
