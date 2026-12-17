@@ -308,3 +308,12 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
     mask-composite: intersect;
   }
 }
+
+/* Map in the World of Dea card: fades into the page on the left, top and bottom */
+.map-fade {
+  aspect-ratio: 705 / 882;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%), linear-gradient(to bottom, transparent 0%, #000 18%, #000 78%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent 0%, #000 55%), linear-gradient(to bottom, transparent 0%, #000 18%, #000 78%, transparent 100%);
+  mask-composite: intersect;
+}

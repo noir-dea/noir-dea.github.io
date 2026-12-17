@@ -75,7 +75,7 @@ export default function AboutPage() {
                 aria-hidden
                 src={asset("about/map.jpg")}
                 alt=""
-                className="chapter-cover absolute inset-0 w-full h-full object-cover object-[50%_45%] opacity-60"
+                className="map-fade absolute right-0 top-0 h-full w-auto max-w-[75%] md:max-w-[60%] object-cover object-left opacity-55"
                 loading="lazy"
               />
               <div className="relative px-6 md:px-10 py-8 md:py-14">
@@ -84,7 +84,7 @@ export default function AboutPage() {
                 <div className="space-y-4 text-lg text-foreground/85 leading-relaxed max-w-md">
                   {a.worldP.map((p) => <p key={p}>{p}</p>)}
                 </div>
-                <div className="h-40 md:h-56" />
+                <div className="h-8" />
                 <button
                   type="button"
                   onClick={() => setOpen(-1)}
