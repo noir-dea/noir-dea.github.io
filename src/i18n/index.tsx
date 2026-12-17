@@ -2,10 +2,11 @@ import { createContext, useContext, useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import en, { type Dict } from "./en";
 import ru from "./ru";
+import { deepTypo } from "@/lib/typo";
 
 export const LANGS = ["en", "ru"] as const;
 export type Lang = (typeof LANGS)[number];
-export const dicts: Record<Lang, Dict> = { en, ru };
+export const dicts: Record<Lang, Dict> = { en, ru: deepTypo(ru) };
 
 export const isLang = (v: unknown): v is Lang => LANGS.includes(v as Lang);
 

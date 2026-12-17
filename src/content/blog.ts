@@ -8,6 +8,7 @@
 // ---
 // Then the text in Markdown. A post may exist in one language only.
 import { marked } from "marked";
+import { ruTypo } from "@/lib/typo";
 import type { Lang } from "@/i18n";
 
 const files = import.meta.glob("./blog/*/*.md", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
@@ -26,9 +27,10 @@ function parse(raw: string): PostVersion {
       if (i > 0) head[line.slice(0, i).trim()] = line.slice(i + 1).trim();
     }
   }
+  body = ruTypo(body);
   const plain = body.replace(/^\s*([-*_])\1{2,}\s*$/gm, " ").replace(/<[^>]+>/g, " ").replace(/[#>*_`\[\]!]/g, "").replace(/\(.*?\)/g, "").replace(/\s+/g, " ").trim();
   return {
-    title: head.title || "Untitled",
+    title: ruTypo(head.title || "Untitled"),
     date: head.date || "",
     tags: head.tags ? head.tags.split(",").map((s) => s.trim()).filter(Boolean) : [],
     cover: head.cover || undefined,
