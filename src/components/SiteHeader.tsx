@@ -83,7 +83,7 @@ export function SiteHeader() {
             href={WEBTOON_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex font-sans text-[0.7rem] tracking-luxury uppercase text-gold border border-gold/40 px-5 py-2.5 hover:bg-gold hover:text-primary-foreground transition-all duration-500"
+            className="inline-flex whitespace-nowrap font-sans text-[0.7rem] tracking-luxury uppercase text-gold border border-gold/40 px-5 py-2.5 hover:bg-gold hover:text-primary-foreground transition-all duration-500"
           >
             {t.nav.webtoon} ↗
           </a>
