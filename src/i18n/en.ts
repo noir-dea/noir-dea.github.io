@@ -18,7 +18,7 @@ const en = {
   },
   home: {
     volume: "·  Vol. I  ·",
-    tagline: "A paranormal noir detective comic.",
+    tagline: "A paranormal detective comic.",
     cta: "Read the Comic",
     scroll: "Scroll",
     storyEyebrow: "— The Story",
