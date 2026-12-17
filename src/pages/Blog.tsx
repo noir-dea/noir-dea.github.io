@@ -12,12 +12,13 @@ export default function BlogPage({ section = "blog" }: { section?: "blog" | "sto
   const saved = useMemo(() => {
     try { return JSON.parse(sessionStorage.getItem(`${section}Filter`) || "{}"); } catch { return {}; }
   }, []);
-  const [tag, setTag] = useState<string | null>(saved.tag ?? null);
+  const [tagState, setTag] = useState<string | null>(saved.tag ?? null);
+  const tag = stories ? null : tagState;
   const [day, setDay] = useState<string | null>(saved.day ?? null);
   const [open, setOpen] = useState<"tags" | "cal" | null>(saved.open ?? null);
   useEffect(() => {
-    try { sessionStorage.setItem(`${section}Filter`, JSON.stringify({ tag, day, open })); } catch {}
-  }, [tag, day, open]);
+    try { sessionStorage.setItem(`${section}Filter`, JSON.stringify({ tag: tagState, day, open })); } catch {}
+  }, [tagState, day, open]);
   const rememberScroll = () => {
     try { sessionStorage.setItem(`${section}Scroll`, String(window.scrollY)); } catch {}
   };
@@ -106,7 +107,7 @@ export default function BlogPage({ section = "blog" }: { section?: "blog" | "sto
                   <Link to={to(`/${section}/${p.slug}`)} onClick={rememberScroll} className="group grid md:grid-cols-12 gap-4 md:gap-8 p-4 md:p-6">
                     <div className="md:hidden -mb-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
                       <span>{formatDate(v.date, lang)}</span>
-                      {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
+                      {!stories && v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
                       {fallback && <span className="border border-gold/40 text-gold px-2 py-0.5">{b.onlyIn}</span>}
                     </div>
                     {v.cover && (
@@ -117,7 +118,7 @@ export default function BlogPage({ section = "blog" }: { section?: "blog" | "sto
                     <div className={v.cover ? "md:col-span-8" : "md:col-span-12"}>
                       <div className="hidden md:flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50 mb-3">
                         <span>{formatDate(v.date, lang)}</span>
-                        {v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
+                        {!stories && v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
                         {fallback && <span className="border border-gold/40 text-gold px-2 py-0.5">{b.onlyIn}</span>}
                       </div>
                       <h2 className="font-display text-2xl md:text-4xl group-hover:text-gold transition-colors">{v.title}</h2>
