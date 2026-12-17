@@ -22,9 +22,8 @@ export function SiteFooter() {
         <div className="flex flex-col gap-3">
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{t.footer.follow}</span>
           {SOCIALS.map((s) => (
-            <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="group w-fit leading-tight">
-              <span className="block text-[0.6rem] tracking-luxury uppercase font-sans text-foreground/40">{s.platform}</span>
-              <span className="link-elegant text-foreground/80 text-sm">{s.short}</span>
+            <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" className="link-elegant text-foreground/80 text-sm w-fit">
+              {s.label}
             </a>
           ))}
         </div>
