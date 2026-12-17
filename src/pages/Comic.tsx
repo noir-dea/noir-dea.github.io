@@ -20,8 +20,7 @@ export default function ComicPage() {
       </section>
 
       <div className="max-w-[1100px] mx-auto px-6 md:px-12 py-10 md:py-14">
-        <Link
-          to={to("/read/prologue")}
+        <div
           className="chapter-card group relative block overflow-hidden border-y border-border -mx-6 md:mx-0"
         >
           {/* Cover art behind the whole card, fading out at top and bottom */}
@@ -43,14 +42,17 @@ export default function ComicPage() {
             </div>
             <p className="font-serif italic text-lg md:text-xl leading-relaxed text-foreground/85 mt-6 max-w-md">{c.prologueSynopsis}</p>
             <div className="h-40 md:h-48" />
-            <div className="flex items-center justify-between gap-4 py-3 border-b border-gold/40 group-hover:border-gold transition-colors max-w-md">
-              <span className="font-serif text-lg text-gold group-hover:text-foreground transition-colors">{c.readPrologue} →</span>
+            <Link
+              to={to("/read/prologue")}
+              className="flex items-center justify-between gap-4 py-3 border-b border-gold/40 hover:border-gold transition-colors max-w-md group/link"
+            >
+              <span className="font-serif text-lg text-gold group-hover/link:text-foreground transition-colors">{c.readPrologue} →</span>
               {count > 0 && (
                 <span className="text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">{count} {c.pages}</span>
               )}
-            </div>
+            </Link>
           </div>
-        </Link>
+        </div>
 
         <div className="mt-12 text-center">
           <p className="font-serif italic text-lg text-foreground/75">{c.webtoonText}</p>
