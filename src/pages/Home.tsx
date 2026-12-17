@@ -88,7 +88,7 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <div className="flex items-baseline justify-between mb-6 md:mb-8">
             <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</h2>
-            <Link to={to("/gallery")} className="link-elegant text-[0.72rem] tracking-luxury uppercase font-sans">
+            <Link to={to("/gallery")} className="link-elegant text-[0.72rem] tracking-luxury uppercase font-sans hidden md:inline">
               {h.fullGallery}
             </Link>
           </div>
