@@ -7,13 +7,6 @@ import { animateScrollTo } from "@/lib/scroll";
 import { artworks } from "@/content/gallery";
 import { posts, pick } from "@/content/blog";
 
-const preview = [
-  { id: "birthday", cls: "col-span-12 md:col-span-7 aspect-[4/3] md:aspect-auto md:h-[440px]", pos: "50% 55%" },
-  { id: "do-not-cross", cls: "col-span-6 md:col-span-5 aspect-[3/4] md:aspect-auto md:h-[440px]", pos: "50% 30%" },
-  { id: "accidental-coffee", cls: "col-span-6 md:col-span-4 aspect-[4/5] md:aspect-auto md:h-[380px]", pos: "30% 20%" },
-  { id: "christmas", cls: "col-span-12 md:col-span-8 aspect-[16/10] md:aspect-auto md:h-[380px]", pos: "50% 20%" },
-];
-
 function scrollToStory() {
   const el = document.getElementById("story");
   if (el) animateScrollTo(el.getBoundingClientRect().top + window.scrollY - 64);
@@ -89,40 +82,22 @@ export default function HomePage() {
       {/* GALLERY PREVIEW */}
       <section className="py-14 md:py-20 border-t border-border">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
-          <div className="flex items-baseline justify-between mb-6 md:mb-8">
-            <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</h2>
-            <Link to={to("/gallery")} className="link-elegant text-[0.72rem] tracking-luxury uppercase font-sans hidden md:inline">
-              {h.fullGallery}
-            </Link>
-          </div>
+          <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans mb-6 md:mb-8">{h.platesEyebrow}</h2>
 
-          {/* mobile: 3-column grid fading into the dark */}
-          <div className="md:hidden relative">
-            <div className="grid grid-cols-3 gap-1.5">
-              {artworks.slice(0, 12).map((a) => (
+          {/* 3×2 grid fading into the dark */}
+          <div className="relative">
+            <div className="grid grid-cols-3 gap-1.5 md:gap-4">
+              {artworks.slice(0, 6).map((a) => (
                 <Link key={a.id} to={to("/gallery")} className="block aspect-square overflow-hidden">
                   <img src={asset(a.file)} alt={t.galleryTitles[a.id] ?? ""} className="w-full h-full object-cover" loading="lazy" />
                 </Link>
               ))}
             </div>
-            <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-background" />
+            <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-b from-transparent to-background" />
           </div>
 
-          <div className="hidden md:grid grid-cols-12 gap-4 md:gap-6">
-            {preview.map((p) => (
-              <Link key={p.id} to={to("/gallery")} className={`gallery-card ${p.cls}`}>
-                <img
-                  src={asset(`gallery/${p.id}.jpg`)}
-                  alt={t.galleryTitles[p.id]}
-                  className="w-full h-full object-cover"
-                  style={{ objectPosition: p.pos }}
-                  loading="lazy"
-                />
-              </Link>
-            ))}
-          </div>
 
-          <div className="-mt-6 relative text-center md:hidden">
+          <div className="-mt-6 md:-mt-10 relative text-center">
             <Link to={to("/gallery")} className="btn-noir">{h.seeAll}</Link>
           </div>
         </div>
