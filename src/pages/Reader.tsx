@@ -74,14 +74,14 @@ export default function ReaderPage() {
         {next ? (
           <div className="flex items-center justify-between gap-4">
             {prevIsSameChapter ? (
-              <Link to={to(prev.path)} className="link-elegant text-[0.72rem] tracking-luxury uppercase font-sans text-foreground/70">{r.prevPart}</Link>
+              <Link to={to(prev.path)} className="link-elegant text-[0.64rem] md:text-[0.72rem] tracking-[0.2em] md:tracking-luxury uppercase font-sans text-foreground/70">{r.prevPart}</Link>
             ) : <span />}
             <Link to={to(next.path)} className="btn-noir">{nextIsNewChapter ? r.nextChapter : r.nextPart}</Link>
           </div>
         ) : (
           <div className="text-center">
             {prevIsSameChapter && (
-              <Link to={to(prev.path)} className="link-elegant text-[0.72rem] tracking-luxury uppercase font-sans text-foreground/70">{r.prevPart}</Link>
+              <Link to={to(prev.path)} className="link-elegant text-[0.64rem] md:text-[0.72rem] tracking-[0.2em] md:tracking-luxury uppercase font-sans text-foreground/70">{r.prevPart}</Link>
             )}
             <p className="text-foreground/50 italic font-serif text-lg mt-6">{r.end}</p>
             <a href={WEBTOON_URL} target="_blank" rel="noopener noreferrer" className="btn-noir mt-8">{r.next}</a>
