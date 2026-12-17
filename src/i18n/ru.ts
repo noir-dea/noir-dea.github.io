@@ -147,6 +147,7 @@ const ru: Dict = {
     "protecting": "Protecting What's His",
     "noir-dea": "Noir Dea",
     "wondrous": "Диковинное диво",
+    "wondrous-2": "Диковинное диво II",
     "speaks-with-the-dead": "Она говорит с мёртвыми",
     "detectives": "Детективы",
     "merry-christmas-2024": "С Рождеством",

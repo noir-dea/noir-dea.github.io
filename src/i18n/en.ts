@@ -28,7 +28,7 @@ const en = {
     synopsis:
       "Dea is a mysterious city where strangers vanish, crime fills the night and the ancient streets feel alive. After a series of ritual-like murders, a skeptical detective and a woman who speaks with the dead take on the case.",
     synopsisCoda: "Secrets, crimes, ghosts — and a slow, dangerous attraction between two opposite personalities.",
-    platesEyebrow: "— Plates",
+    platesEyebrow: "— Illustrations",
     platesTitle: "From the Archive",
     fullGallery: "Full Gallery →",
     quote: "“In Dea, every shadow keeps a name. Few are willing to listen for it.”",
@@ -73,7 +73,7 @@ const en = {
   },
   gallery: {
     eyebrow: "— The Gallery",
-    title: "Plates",
+    title: "Illustrations",
     subtitle: "Snapshots from the case file.",
     close: "Close",
   },
@@ -148,6 +148,7 @@ en.galleryTitles = {
   "protecting": "Protecting What's His",
   "noir-dea": "Noir Dea",
   "wondrous": "A Wondrous Marvel",
+  "wondrous-2": "A Wondrous Marvel II",
   "speaks-with-the-dead": "She Speaks with the Dead",
   "detectives": "Detectives",
   "merry-christmas-2024": "Merry Christmas",

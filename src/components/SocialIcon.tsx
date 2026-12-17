@@ -6,8 +6,12 @@ export function SocialIcon({ name, className = "w-[18px] h-[18px]" }: { name: st
   const icons: Record<string, ReactElement> = {
     Webtoon: (
       <>
-        <path {...P} d="M4 5.5h16a1 1 0 0 1 1 1v9.5a1 1 0 0 1-1 1h-9l-4.5 3.5V17H4a1 1 0 0 1-1-1V6.5a1 1 0 0 1 1-1z" />
-        <path {...P} d="M7 9.5l1.4 4 1.6-3.2 1.6 3.2 1.4-4M15 9.5h2.5M15 11.75h2M15 14h2.5" />
+        <mask id="wt-text">
+          <path fill="#fff" d="M2.2 2.4L21.6 1l-.8 8.2 2.6.8-1.5 11.3H13l-.7 2.1-2.1-2.1H2.8l.5-7.8-2.6-.9z" />
+          <text x="11.8" y="10.6" textAnchor="middle" fontFamily="Arial Black, Arial, sans-serif" fontWeight="900" fontSize="6.4" fill="#000">WEB</text>
+          <text x="11.8" y="17.8" textAnchor="middle" fontFamily="Arial Black, Arial, sans-serif" fontWeight="900" fontSize="6.4" fill="#000">TOON</text>
+        </mask>
+        <rect width="24" height="24" fill="currentColor" mask="url(#wt-text)" />
       </>
     ),
     Instagram: (
@@ -21,10 +25,11 @@ export function SocialIcon({ name, className = "w-[18px] h-[18px]" }: { name: st
       <path {...P} d="M21 4.5L2.8 11.4c-.6.2-.6 1.1 0 1.3l4.6 1.6 1.8 5.4c.2.6 1 .8 1.4.3l2.6-2.7 4.6 3.4c.5.4 1.2.1 1.4-.5L21.9 5.4c.2-.6-.4-1.1-.9-.9zM7.4 14.3L18 7.3l-7.6 7.5" />
     ),
     Patreon: (
-      <>
-        <circle {...P} cx="14.5" cy="9.5" r="6" />
-        <path {...P} d="M4 3.5v17" />
-      </>
+      <path
+        fill="currentColor"
+        fillRule="evenodd"
+        d="M7 2.5h10a4.5 4.5 0 0 1 4.5 4.5v10a4.5 4.5 0 0 1-4.5 4.5H7A4.5 4.5 0 0 1 2.5 17V7A4.5 4.5 0 0 1 7 2.5zM9.4 17.2c-.9-.2-1.1-2.3-1-4.7.2-2.8 1.1-4.7 4.1-5.1 2.8-.4 4.3 1 4.1 3.1-.2 1.7-1.4 2.4-2.7 2.6-1.3.2-2.1.7-2.6 2.4-.4 1.2-1 1.9-1.9 1.7z"
+      />
     ),
   };
   return (
