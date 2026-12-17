@@ -66,10 +66,8 @@ export default function HomePage() {
 
       {/* STORY */}
       <section id="story" className="scroll-mt-16 relative overflow-hidden py-20 md:py-32">
-        {/* backdrop illustration, like the chapter cards */}
-        <img aria-hidden src={asset("home/story-bg.jpg")} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover opacity-60 pointer-events-none select-none" />
-        <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background" />
-        <div aria-hidden className="absolute inset-0 bg-background/30" />
+        {/* backdrop illustration: the pair stands between the title and the text (desktop), behind the title on mobile */}
+        <img aria-hidden src={asset("home/story-bg.jpg")} alt="" loading="lazy" className="story-bg" />
         <div className="relative">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 items-start">
           <div className="md:col-span-4">
