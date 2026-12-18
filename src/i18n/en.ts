@@ -130,7 +130,7 @@ const en = {
     notTranslated: "This entry has not been translated into English yet — showing the original.",
     readMore: "Read →",
   },
-  ctas: { webtoon: "Read on Webtoon ↗", patreon: "Early access · Patreon ↗", tribute: "Early access · Tribute ↗" },
+  ctas: { webtoon: "Read on Webtoon", patreon: "Early access · Patreon", tribute: "Early access · Tribute" },
   footer: {
     blurb: "A paranormal detective comic",
     explore: "Explore",

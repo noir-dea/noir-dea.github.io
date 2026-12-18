@@ -132,7 +132,7 @@ const ru: Dict = {
     notTranslated: "Эта запись пока не переведена на русский — показан оригинал.",
     readMore: "Читать →",
   },
-  ctas: { webtoon: "Читать на Webtoon ↗", patreon: "Ранний доступ · Patreon ↗", tribute: "Ранний доступ · Tribute ↗" },
+  ctas: { webtoon: "Читать на Webtoon", patreon: "Ранний доступ · Patreon", tribute: "Ранний доступ · Tribute" },
   footer: {
     blurb: "Комикс в жанре паранормальный детектив",
     explore: "Разделы",
