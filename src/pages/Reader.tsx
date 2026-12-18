@@ -80,11 +80,14 @@ export default function ReaderPage() {
             <Link to={to(next.path)} className="btn-noir">{nextIsNewChapter ? r.nextChapter : r.nextPart}</Link>
           </div>
         ) : (
-          <div className="text-center">
-            {prevIsSameChapter && (
-              <Link to={to(prev.path)} className="link-elegant text-[0.64rem] md:text-[0.72rem] tracking-[0.2em] md:tracking-luxury uppercase font-sans text-foreground/70">{r.prevPart}</Link>
-            )}
-            <p className="text-foreground/50 italic font-serif text-lg mt-6">{r.end}</p>
+          <div>
+            {/* last part: "previous part" on the left, "to be continued" on the right, one line */}
+            <div className={`flex items-center gap-4 ${prevIsSameChapter ? "justify-between" : "justify-center"}`}>
+              {prevIsSameChapter && (
+                <Link to={to(prev.path)} className="link-elegant text-[0.64rem] md:text-[0.72rem] tracking-[0.2em] md:tracking-luxury uppercase font-sans text-foreground/70">{r.prevPart}</Link>
+              )}
+              <p className="text-foreground/50 italic font-serif text-lg">{r.end}</p>
+            </div>
             <ReadCtas className="mt-8" />
           </div>
         )}
