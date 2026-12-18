@@ -34,11 +34,11 @@ export function FogLogo({ className = "" }: { className?: string }) {
       <mask id="heroFog" maskUnits="userSpaceOnUse" x="0" y="80" width="1080" height="920">
         <rect x="0" y="80" width="1080" height="920" fill="#fff"/>
         <image href="${asset("home/logo-fog1.png")}" x="0" y="80" width="2700" height="2400" preserveAspectRatio="none">
-          <animateTransform attributeName="transform" type="translate" dur="70s" repeatCount="indefinite"
+          <animateTransform attributeName="transform" type="translate" dur="48s" repeatCount="indefinite"
             values="0 0;-1400 -300;-700 -1300;-1600 -1100;-200 -800;0 0" keyTimes="${KT}" calcMode="spline" keySplines="${SP}"/>
         </image>
         <image href="${asset("home/logo-fog2.png")}" x="0" y="80" width="2700" height="2400" preserveAspectRatio="none">
-          <animateTransform attributeName="transform" type="translate" dur="53s" repeatCount="indefinite"
+          <animateTransform attributeName="transform" type="translate" dur="36s" repeatCount="indefinite"
             values="-1600 -1400;-300 -1200;-1200 -200;-100 -500;-900 -1450;-1600 -1400" keyTimes="${KT}" calcMode="spline" keySplines="${SP}"/>
         </image>
       </mask>
