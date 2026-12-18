@@ -96,7 +96,7 @@ const en = {
       characters: "Main Characters",
       case: "The Case",
     },
-    authorP: ["Hi! My name is Jane, and I'm a graphic designer and illustrator known as aleoo.w. I've been fascinated by detective stories and the supernatural since childhood, and I absolutely love making up stories of my own. I'm into sci-fi and fantasy, video games, D&D, books, horror, weird humour, and koalas."],
+    authorP: ["Hi! My name is Jane, and I'm a graphic designer and illustrator known as aleoo.w", "I've been fascinated by detective stories and the supernatural since childhood, and I absolutely love making up stories of my own. I'm into sci-fi and fantasy, video games, D&D, books, horror, weird humour, and koalas."],
     comicP: ["Noir Dea is a black-and-white comic about a detective and a medium who use deductive (and supernatural) methods to investigate a series of ritualistic crimes."],
     worldP: ["Dea is a blend of historic European and British towns, drawing on their distinctive architecture and urban character. Geographically, it lies roughly where Scotland would be, with a coastline opening onto the sea."],
     authorList: ["Drawing original characters and creating fictional worlds have been part of my life since childhood.", "With over ten years of experience in graphic design, my work has included logos and artwork for bands, book covers, creative merchandise, animated cartoons, and much more.", "Currently teaching vector illustration at an online art school."],
