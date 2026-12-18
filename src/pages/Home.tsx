@@ -54,7 +54,7 @@ export default function HomePage() {
           type="button"
           aria-label={h.scroll}
           onClick={scrollToStory}
-          className="absolute z-20 bottom-12 md:bottom-6 left-1/2 -translate-x-1/2 cursor-pointer outline-none focus-visible:ring-1 focus-visible:ring-gold/60 text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
+          className="absolute z-20 bottom-8 md:bottom-6 left-1/2 -translate-x-1/2 cursor-pointer outline-none focus-visible:ring-1 focus-visible:ring-gold/60 text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
           style={{ animationDelay: "1.2s" }}
         >
           <svg className="scroll-cue block overflow-visible" width="28" height="40" viewBox="0 0 28 40" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -65,7 +65,7 @@ export default function HomePage() {
       </section>
 
       {/* STORY */}
-      <section id="story" className="scroll-mt-16 relative overflow-hidden py-20 md:py-32">
+      <section id="story" className="scroll-mt-16 relative overflow-hidden pt-16 pb-10 md:pt-28 md:pb-20">
         <div className="relative">
         <div className="relative isolate max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 items-start">
           {/* backdrop illustration, placed against the text exactly as in Aleoo's mockups */}
@@ -87,7 +87,7 @@ export default function HomePage() {
       </section>
 
       {/* GALLERY PREVIEW */}
-      <section className="py-14 md:py-20 border-t border-border">
+      <section className="py-10 md:py-16 border-t border-border">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
             <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</h2>
@@ -116,7 +116,7 @@ export default function HomePage() {
 
       {/* STORIES TEASER */}
       {latestStories.length > 0 && (
-        <section className="py-14 md:py-20 border-t border-border">
+        <section className="py-10 md:py-16 border-t border-border">
           <div className="max-w-[1200px] mx-auto px-6 md:px-12">
             <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
               <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storiesEyebrow}</h2>
