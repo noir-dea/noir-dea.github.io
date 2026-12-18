@@ -91,8 +91,8 @@ export default function HomePage() {
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
             <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</h2>
-            {/* mobile: the "see all" link sits on the heading line instead of a button below */}
-            <Link to={to("/gallery")} className="md:hidden link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-foreground/80">{h.seeAll} →</Link>
+            {/* the "see all" link sits on the heading line */}
+            <Link to={to("/gallery")} className="link-elegant text-[0.7rem] md:text-[0.72rem] tracking-luxury uppercase font-sans text-foreground/80">{h.seeAll} →</Link>
           </div>
 
           {/* 2×2 on mobile, 3×2 on desktop, fading into the dark */}
@@ -106,11 +106,6 @@ export default function HomePage() {
             </div>
             <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-b from-transparent to-background" />
           </div>
-
-
-          <div className="hidden md:block md:-mt-10 relative text-center">
-            <Link to={to("/gallery")} className="btn-noir">{h.seeAll}</Link>
-          </div>
         </div>
       </section>
 
@@ -120,8 +115,8 @@ export default function HomePage() {
           <div className="max-w-[1200px] mx-auto px-6 md:px-12">
             <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
               <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storiesEyebrow}</h2>
-              {/* mobile: the "see all" link sits on the heading line instead of a button below */}
-              <Link to={to("/stories")} className="md:hidden link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-foreground/80">{h.readAllStories} →</Link>
+              {/* the "see all" link sits on the heading line */}
+              <Link to={to("/stories")} className="link-elegant text-[0.7rem] md:text-[0.72rem] tracking-luxury uppercase font-sans text-foreground/80">{h.readAllStories} →</Link>
             </div>
             <div className="relative">
               <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-h-[40rem] md:max-h-none overflow-hidden">
@@ -138,9 +133,6 @@ export default function HomePage() {
                 ))}
               </div>
               <div aria-hidden className="md:hidden pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-background" />
-            </div>
-            <div className="hidden md:block md:mt-10 relative text-center">
-              <Link to={to("/stories")} className="btn-noir">{h.readAllStories}</Link>
             </div>
           </div>
         </section>
