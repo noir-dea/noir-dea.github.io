@@ -92,7 +92,7 @@ export default function HomePage() {
           <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
             <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</h2>
             {/* mobile: the "see all" link sits on the heading line instead of a button below */}
-            <Link to={to("/gallery")} className="md:hidden link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{h.seeAll} →</Link>
+            <Link to={to("/gallery")} className="md:hidden link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-foreground/80">{h.seeAll} →</Link>
           </div>
 
           {/* 2×2 on mobile, 3×2 on desktop, fading into the dark */}
@@ -121,7 +121,7 @@ export default function HomePage() {
             <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
               <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storiesEyebrow}</h2>
               {/* mobile: the "see all" link sits on the heading line instead of a button below */}
-              <Link to={to("/stories")} className="md:hidden link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{h.readAllStories} →</Link>
+              <Link to={to("/stories")} className="md:hidden link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-foreground/80">{h.readAllStories} →</Link>
             </div>
             <div className="relative">
               <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-h-[40rem] md:max-h-none overflow-hidden">
