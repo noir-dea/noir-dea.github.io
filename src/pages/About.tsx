@@ -24,8 +24,8 @@ const sectionIds = ["author", "comic", "world", "characters", "case"] as const;
 // Character sheets live in public/characters/<lang>/<file>.jpg.
 // Add a language to `langs` once its sheet is uploaded; others fall back to Russian.
 const characterSheets = [
-  { file: "kassandra.jpg", langs: ["ru"] as Lang[] },
-  { file: "vincente.jpg", langs: ["ru"] as Lang[] },
+  { file: "kassandra.jpg", langs: ["ru", "en"] as Lang[] },
+  { file: "vincente.jpg", langs: ["ru", "en"] as Lang[] },
 ];
 const sheetSrc = (i: number, lang: Lang) =>
   asset(`characters/${characterSheets[i].langs.includes(lang) ? lang : "ru"}/${characterSheets[i].file}`);
