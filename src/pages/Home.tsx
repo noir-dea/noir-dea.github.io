@@ -89,13 +89,17 @@ export default function HomePage() {
       {/* GALLERY PREVIEW */}
       <section className="py-14 md:py-20 border-t border-border">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
-          <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans mb-6 md:mb-8">{h.platesEyebrow}</h2>
+          <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
+            <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</h2>
+            {/* mobile: the "see all" link sits on the heading line instead of a button below */}
+            <Link to={to("/gallery")} className="md:hidden link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{h.seeAll} →</Link>
+          </div>
 
-          {/* 3×2 grid fading into the dark */}
+          {/* 2×2 on mobile, 3×2 on desktop, fading into the dark */}
           <div className="relative">
-            <div className="grid grid-cols-3 gap-1.5 md:gap-4">
-              {randomArts.map((a) => (
-                <Link key={a.id} to={to("/gallery")} className="block aspect-square overflow-hidden">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-2 md:gap-4">
+              {randomArts.map((a, i) => (
+                <Link key={a.id} to={to("/gallery")} className={`block aspect-square overflow-hidden ${i >= 4 ? "hidden md:block" : ""}`}>
                   <img src={thumb(a.file)} alt={t.galleryTitles[a.id] ?? ""} className="w-full h-full object-cover" loading="lazy" />
                 </Link>
               ))}
@@ -104,7 +108,7 @@ export default function HomePage() {
           </div>
 
 
-          <div className="-mt-6 md:-mt-10 relative text-center">
+          <div className="hidden md:block md:-mt-10 relative text-center">
             <Link to={to("/gallery")} className="btn-noir">{h.seeAll}</Link>
           </div>
         </div>
@@ -114,7 +118,11 @@ export default function HomePage() {
       {latestStories.length > 0 && (
         <section className="py-14 md:py-20 border-t border-border">
           <div className="max-w-[1200px] mx-auto px-6 md:px-12">
-            <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans mb-6 md:mb-8">{h.storiesEyebrow}</h2>
+            <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
+              <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storiesEyebrow}</h2>
+              {/* mobile: the "see all" link sits on the heading line instead of a button below */}
+              <Link to={to("/stories")} className="md:hidden link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{h.readAllStories} →</Link>
+            </div>
             <div className="relative">
               <div className="grid md:grid-cols-3 gap-4 md:gap-6 max-h-[40rem] md:max-h-none overflow-hidden">
                 {latestStories.map(({ p, v }) => (
@@ -131,7 +139,7 @@ export default function HomePage() {
               </div>
               <div aria-hidden className="md:hidden pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-background" />
             </div>
-            <div className="-mt-6 md:mt-10 relative text-center">
+            <div className="hidden md:block md:mt-10 relative text-center">
               <Link to={to("/stories")} className="btn-noir">{h.readAllStories}</Link>
             </div>
           </div>
