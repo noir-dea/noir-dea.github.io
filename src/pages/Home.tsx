@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import heroImg from "@/assets/hero-noir.jpg";
 import { useLang, useTitle } from "@/i18n";
 import { asset } from "@/config";
-import { Logo } from "@/components/Logo";
+import { FogLogo } from "@/components/FogLogo";
 import { animateScrollTo } from "@/lib/scroll";
 import { artworks } from "@/content/gallery";
 import { posts, pick } from "@/content/blog";
@@ -36,7 +36,7 @@ export default function HomePage() {
           </div>
           <h1 className="fade-up mt-4">
             <span className="sr-only">Noir Dea</span>
-            <Logo name="dea" className="mx-auto text-ivory w-[68vw] max-w-[300px] md:max-w-[400px] aspect-[1080/920]" />
+            <FogLogo className="mx-auto text-ivory w-[68vw] max-w-[300px] md:max-w-[400px] h-auto aspect-[1080/920]" />
           </h1>
           <div className="gold-rule w-40 mt-5 fade-in-slow" />
           <p className="fade-up font-serif italic text-lg md:text-2xl text-foreground/80 mt-4 max-w-xl text-balance" style={{ animationDelay: "0.3s" }}>
