@@ -62,7 +62,7 @@ const ru: Dict = {
     part: "Часть",
     ongoing: "Продолжение следует",
 
-    webtoonText: "Новые эпизоды выходят на Webtoon Canvas.",
+    webtoonText: "Новые эпизоды доступны патронам и трибьютам",
     webtoonCta: "Читать дальше на Webtoon ↗",
     footnote: "Новые главы выходят тогда, когда позволяет работа.",
   },
