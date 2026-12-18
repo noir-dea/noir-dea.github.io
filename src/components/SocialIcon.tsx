@@ -24,6 +24,16 @@ export function SocialIcon({ name, className = "w-[18px] h-[18px]" }: { name: st
     Telegram: (
       <path {...P} d="M21 4.5L2.8 11.4c-.6.2-.6 1.1 0 1.3l4.6 1.6 1.8 5.4c.2.6 1 .8 1.4.3l2.6-2.7 4.6 3.4c.5.4 1.2.1 1.4-.5L21.9 5.4c.2-.6-.4-1.1-.9-.9zM7.4 14.3L18 7.3l-7.6 7.5" />
     ),
+    Tribute: (
+      <>
+        {/* Tribute's mark: a circle with a tilted star cut out */}
+        <mask id="tr-cut">
+          <circle cx="12" cy="12" r="10" fill="#fff" />
+          <path fill="#000" strokeLinejoin="round" stroke="#000" strokeWidth="1.3" d="M11.69 6.45 L13.74 9.21 L17.14 8.65 L15.14 11.46 L16.73 14.51 L13.44 13.48 L10.20 17.98 L10.99 12.49 L7.91 10.95 L11.18 9.85Z" />
+        </mask>
+        <rect width="24" height="24" fill="currentColor" mask="url(#tr-cut)" />
+      </>
+    ),
     Patreon: (
       <>
         {/* rounded square with the Patreon mark cut out, the mark enlarged so it reads at small sizes */}
