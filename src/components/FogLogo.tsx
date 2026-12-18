@@ -16,7 +16,7 @@ const KT = "0;0.2;0.4;0.6;0.8;1";
 /**
  * Hero logo with fog crawling over it: two soft, pre-rendered fog textures slide slowly
  * across the letters inside a mask. No per-frame filters, so it stays light; the animation
- * pauses when the hero is off screen and is off for people who prefer reduced motion.
+ * pauses when the hero is off screen. It is slow and subtle, so it also runs with "reduce motion" on.
  */
 export function FogLogo({ className = "" }: { className?: string }) {
   const ref = useRef<SVGSVGElement>(null);
@@ -24,10 +24,6 @@ export function FogLogo({ className = "" }: { className?: string }) {
   useEffect(() => {
     const svg = ref.current;
     if (!svg) return;
-    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) {
-      svg.pauseAnimations();
-      return;
-    }
     const io = new IntersectionObserver(([e]) => (e.isIntersecting ? svg.unpauseAnimations() : svg.pauseAnimations()));
     io.observe(svg);
     return () => io.disconnect();
