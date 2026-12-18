@@ -60,7 +60,7 @@ const en = {
     part: "Part",
     ongoing: "To be continued",
 
-    webtoonText: "The story continues gradually, and Patreon and Tribute supporters get to see it first",
+    webtoonText: "The story continues gradually: Patreon and Tribute supporters see it first, and then it’s free for everyone",
     webtoonCta: "Continue on Webtoon ↗",
     footnote: "Further chapters appear as the work permits.",
   },
