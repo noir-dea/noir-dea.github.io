@@ -10,10 +10,13 @@ import ReaderPage from "@/pages/Reader";
 import GalleryPage from "@/pages/Gallery";
 import BlogPage from "@/pages/Blog";
 import PostPage from "@/pages/Post";
+import { countPage } from "@/lib/stats";
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
   const navType = useNavigationType();
+  // statistics: one page view per address, after the new page has set its title
+  useEffect(() => { const id = setTimeout(countPage, 300); return () => clearTimeout(id); }, [pathname]);
   useEffect(() => {
     // Returning to the blog from a post: restore the exact spot in the list.
     const sec = pathname.match(/\/(blog|stories)\/?$/)?.[1];

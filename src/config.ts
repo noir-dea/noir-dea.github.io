@@ -1,4 +1,8 @@
 // Site-wide links. Edit here.
+
+/** GoatCounter site code (the part before .goatcounter.com). Empty = statistics off. */
+export const GOATCOUNTER_CODE = "";
+
 export const WEBTOON_URL = "https://www.webtoons.com/en/canvas/noir-dea/list?title_no=880651";
 
 export const PATREON_URL = "https://www.patreon.com/cw/aleoow";
