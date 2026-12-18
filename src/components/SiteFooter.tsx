@@ -31,9 +31,9 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-border">
-        <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-6 flex justify-between items-center text-xs text-muted-foreground font-sans tracking-refined">
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-6 flex justify-between items-center gap-4 text-xs text-muted-foreground font-sans tracking-refined">
           <span>© {new Date().getFullYear()} Noir Dea · {t.footer.by}</span>
-          <span className="text-gold/70">— Vol. I —</span>
+          <span className="text-gold/70 whitespace-nowrap shrink-0">— Vol. I —</span>
         </div>
       </div>
     </footer>
