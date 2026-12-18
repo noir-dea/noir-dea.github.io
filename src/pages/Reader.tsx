@@ -1,4 +1,5 @@
 import ReadCtas from "@/components/ReadCtas";
+import NotifyForm from "@/components/NotifyForm";
 import { Link, useParams } from "react-router-dom";
 import { useLang, useTitle } from "@/i18n";
 import { units, pageFiles } from "@/content/comic";
@@ -93,6 +94,7 @@ export default function ReaderPage() {
       </div>
       {/* the three buttons need more width than the reading column */}
       {!next && <ReadCtas className="mt-8 px-6 max-w-[1100px] mx-auto" />}
+      {!next && <div className="px-6 max-w-[800px] mx-auto"><NotifyForm className="mt-12" /></div>}
       <BackToTop label={r.toTop} />
     </div>
   );

@@ -130,6 +130,15 @@ const en = {
     notTranslated: "This entry has not been translated into English yet — showing the original.",
     readMore: "Read →",
   },
+  notify: {
+    title: "Don’t miss new pages!",
+    text: "One short email when a new part is out. No spam.",
+    placeholder: "Your email",
+    button: "Subscribe",
+    sending: "Sending…",
+    done: "Almost there! Check your inbox and confirm your subscription.",
+    error: "Something went wrong. Please check the address and try again.",
+  },
   ctas: { webtoon: "Read on Webtoon", patreon: "Early access · Patreon", tribute: "Early access · Tribute" },
   footer: {
     blurb: "A paranormal detective comic",

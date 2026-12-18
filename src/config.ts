@@ -6,6 +6,9 @@ export const GOATCOUNTER_CODE = "noirdea";
 export const WEBTOON_URL = "https://www.webtoons.com/en/canvas/noir-dea/list?title_no=880651";
 
 export const PATREON_URL = "https://www.patreon.com/cw/aleoow";
+/** Kit form that collects "new pages" email subscribers. */
+export const KIT_FORM_ID = "10354483";
+
 export const TRIBUTE_URL = "https://t.me/tribute/app?startapp=sMtw";
 
 export const SOCIALS = [

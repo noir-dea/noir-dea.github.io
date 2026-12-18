@@ -1,5 +1,6 @@
 import { Link, useNavigate } from "react-router-dom";
 import ReadCtas from "@/components/ReadCtas";
+import NotifyForm from "@/components/NotifyForm";
 import { useLang, useTitle } from "@/i18n";
 import { chapters, units, pageCount, type Chapter } from "@/content/comic";
 import { WEBTOON_URL, asset } from "@/config";
@@ -112,6 +113,7 @@ export default function ComicPage() {
         <div className="mt-12 text-center">
           <p className="font-serif italic text-lg text-foreground/75">{c.webtoonText}</p>
           <ReadCtas className="mt-8" />
+          <NotifyForm className="mt-12 max-w-[800px] mx-auto" />
         </div>
       </div>
     </div>
