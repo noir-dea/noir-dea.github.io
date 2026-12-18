@@ -1,7 +1,7 @@
 // Site-wide links. Edit here.
 
 /** GoatCounter site code (the part before .goatcounter.com). Empty = statistics off. */
-export const GOATCOUNTER_CODE = "";
+export const GOATCOUNTER_CODE = "noirdea";
 
 export const WEBTOON_URL = "https://www.webtoons.com/en/canvas/noir-dea/list?title_no=880651";
 
