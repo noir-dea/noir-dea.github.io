@@ -25,11 +25,18 @@ export function SocialIcon({ name, className = "w-[18px] h-[18px]" }: { name: st
       <path {...P} d="M21 4.5L2.8 11.4c-.6.2-.6 1.1 0 1.3l4.6 1.6 1.8 5.4c.2.6 1 .8 1.4.3l2.6-2.7 4.6 3.4c.5.4 1.2.1 1.4-.5L21.9 5.4c.2-.6-.4-1.1-.9-.9zM7.4 14.3L18 7.3l-7.6 7.5" />
     ),
     Patreon: (
-      <path
-        fill="currentColor"
-        fillRule="evenodd"
-        d="M7 2.5h10a4.5 4.5 0 0 1 4.5 4.5v10a4.5 4.5 0 0 1-4.5 4.5H7A4.5 4.5 0 0 1 2.5 17V7A4.5 4.5 0 0 1 7 2.5zM9.4 17.2c-.9-.2-1.1-2.3-1-4.7.2-2.8 1.1-4.7 4.1-5.1 2.8-.4 4.3 1 4.1 3.1-.2 1.7-1.4 2.4-2.7 2.6-1.3.2-2.1.7-2.6 2.4-.4 1.2-1 1.9-1.9 1.7z"
-      />
+      <>
+        {/* rounded square with the Patreon mark cut out, the mark enlarged so it reads at small sizes */}
+        <mask id="pt-cut">
+          <rect x="2.5" y="2.5" width="19" height="19" rx="4.5" fill="#fff" />
+          <path
+            fill="#000"
+            transform="translate(12.4 12.25) scale(1.55) translate(-12.5 -12.25)"
+            d="M9.4 17.2c-.9-.2-1.1-2.3-1-4.7.2-2.8 1.1-4.7 4.1-5.1 2.8-.4 4.3 1 4.1 3.1-.2 1.7-1.4 2.4-2.7 2.6-1.3.2-2.1.7-2.6 2.4-.4 1.2-1 1.9-1.9 1.7z"
+          />
+        </mask>
+        <rect width="24" height="24" fill="currentColor" mask="url(#pt-cut)" />
+      </>
     ),
   };
   return (
