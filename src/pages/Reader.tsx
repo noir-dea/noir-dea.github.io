@@ -88,10 +88,11 @@ export default function ReaderPage() {
               )}
               <p className="text-foreground/50 italic font-serif text-lg">{r.end}</p>
             </div>
-            <ReadCtas className="mt-8" />
           </div>
         )}
       </div>
+      {/* the three buttons need more width than the reading column */}
+      {!next && <ReadCtas className="mt-8 px-6 max-w-[1100px] mx-auto" />}
       <BackToTop label={r.toTop} />
     </div>
   );
