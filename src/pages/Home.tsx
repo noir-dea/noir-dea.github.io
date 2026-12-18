@@ -24,7 +24,7 @@ export default function HomePage() {
   return (
     <>
       {/* HERO */}
-      <section className="relative h-[100vh] min-h-[720px] w-full overflow-hidden vignette">
+      <section className="relative hero-h min-h-[560px] md:min-h-[720px] w-full overflow-hidden vignette">
         <div className="absolute inset-0 drift">
           <img src={heroImg} alt="" className="w-full h-[110%] object-cover" width={1920} height={1080} />
         </div>
@@ -54,7 +54,7 @@ export default function HomePage() {
           type="button"
           aria-label={h.scroll}
           onClick={scrollToStory}
-          className="absolute z-20 bottom-6 left-1/2 -translate-x-1/2 cursor-pointer outline-none focus-visible:ring-1 focus-visible:ring-gold/60 text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
+          className="absolute z-20 bottom-12 md:bottom-6 left-1/2 -translate-x-1/2 cursor-pointer outline-none focus-visible:ring-1 focus-visible:ring-gold/60 text-gold/70 hover:text-gold transition-colors fade-in-slow p-3"
           style={{ animationDelay: "1.2s" }}
         >
           <svg className="scroll-cue block overflow-visible" width="28" height="40" viewBox="0 0 28 40" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
