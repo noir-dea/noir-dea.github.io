@@ -147,6 +147,8 @@ const ru: Dict = {
     home: "На главную",
   },
   galleryTitles: {
+    "hold-on": "Hold On",
+    between: "Между",
     "polaroid-kassandra": "Полароид: Кассандра",
     "vincente-2025": "Винсенте",
     "asleep-at-the-desk": "Уснула за столом",

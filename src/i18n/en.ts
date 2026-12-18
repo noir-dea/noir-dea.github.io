@@ -148,6 +148,8 @@ const en = {
 };
 
 en.galleryTitles = {
+  "hold-on": "Hold On",
+  between: "Between",
   "polaroid-kassandra": "Polaroid: Kassandra",
   "vincente-2025": "Vincente",
   "asleep-at-the-desk": "Asleep at the Desk",
