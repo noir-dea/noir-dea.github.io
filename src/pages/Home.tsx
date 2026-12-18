@@ -65,7 +65,7 @@ export default function HomePage() {
       </section>
 
       {/* STORY */}
-      <section id="story" className="scroll-mt-16 relative overflow-hidden pt-16 pb-12 md:py-32">
+      <section id="story" className="scroll-mt-16 relative overflow-hidden pt-16 pb-14 md:py-32">
         <div className="relative">
         <div className="relative isolate max-w-[1200px] mx-auto px-6 md:px-12 grid md:grid-cols-12 gap-6 md:gap-12 items-start">
           {/* backdrop illustration, placed against the text exactly as in Aleoo's mockups */}
@@ -87,7 +87,7 @@ export default function HomePage() {
       </section>
 
       {/* GALLERY PREVIEW */}
-      <section className="py-12 md:py-20 border-t border-border">
+      <section className="py-14 md:py-20 border-t border-border">
         <div className="max-w-[1200px] mx-auto px-6 md:px-12">
           <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
             <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.platesEyebrow}</h2>
@@ -111,7 +111,7 @@ export default function HomePage() {
 
       {/* STORIES TEASER */}
       {latestStories.length > 0 && (
-        <section className="py-12 md:py-20 border-t border-border">
+        <section className="py-14 md:py-20 border-t border-border">
           <div className="max-w-[1200px] mx-auto px-6 md:px-12">
             <div className="flex items-baseline justify-between gap-4 mb-6 md:mb-8">
               <h2 className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{h.storiesEyebrow}</h2>
