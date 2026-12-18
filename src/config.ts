@@ -13,3 +13,14 @@ export const SOCIALS = [
 
 /** Path to a file in /public, respecting the site base path. */
 export const asset = (p: string) => `${import.meta.env.BASE_URL}${p.replace(/^\//, "")}`;
+
+import images from "@/content/images.json";
+type Img = { w: number; h: number; t?: string; d?: string };
+const imgs = images as Record<string, Img>;
+const clean = (p: string) => p.replace(/^\//, "");
+/** Light copy for grids and cards (800 px), or the original if it is already small. */
+export const thumb = (p: string) => asset(imgs[clean(p)]?.t ?? p);
+/** Copy for reading on a page (1600 px); the original opens on click. */
+export const display = (p: string) => asset(imgs[clean(p)]?.d ?? p);
+/** True when a lighter display copy exists, so the original is worth opening full size. */
+export const hasLarger = (p: string) => !!imgs[clean(p)]?.d;

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useLang, useTitle } from "@/i18n";
 import { posts, pick, formatDate } from "@/content/blog";
-import { asset } from "@/config";
+import { asset, display, hasLarger } from "@/config";
 
 export default function PostPage({ section = "blog" }: { section?: "blog" | "stories" }) {
   const { slug } = useParams();
@@ -20,7 +20,7 @@ export default function PostPage({ section = "blog" }: { section?: "blog" | "sto
     if (!root) return;
     const mark = () =>
       root.querySelectorAll<HTMLImageElement>("img.post-cover, .prose-noir img").forEach((img) => {
-        if (img.complete && img.naturalWidth) img.classList.toggle("zoomable", img.naturalWidth > img.clientWidth + 1);
+        if (img.complete && img.naturalWidth) img.classList.toggle("zoomable", img.hasAttribute("data-larger") || img.naturalWidth > img.clientWidth + 1);
       });
     const imgs = root.querySelectorAll<HTMLImageElement>("img");
     imgs.forEach((img) => img.addEventListener("load", mark));
@@ -41,7 +41,7 @@ export default function PostPage({ section = "blog" }: { section?: "blog" | "sto
 
   const onArticleClick = (e: React.MouseEvent) => {
     const el = e.target as HTMLElement;
-    if (el instanceof HTMLImageElement && el.classList.contains("zoomable")) setZoom(el.currentSrc || el.src);
+    if (el instanceof HTMLImageElement && el.classList.contains("zoomable")) setZoom(el.dataset.full || el.currentSrc || el.src);
   };
 
   if (!post || !picked) {
@@ -54,7 +54,10 @@ export default function PostPage({ section = "blog" }: { section?: "blog" | "sto
   }
   const { v, fallback } = picked;
   // Resolve relative image paths in posts to /public/blog/
-  const html = v.html.replace(/(src|poster)="(?!https?:|\/)([^"]+)"/g, (_, a, f) => `${a}="${asset(`blog/${f}`)}"`);
+  // Images show a light copy; data-full points at the original, opened on click.
+  const html = v.html
+    .replace(/<img([^>]*?)src="(?!https?:|\/)([^"]+)"/g, (_, pre, f) => `<img${pre}src="${display(`blog/${f}`)}" data-full="${asset(`blog/${f}`)}"${hasLarger(`blog/${f}`) ? " data-larger" : ""}`)
+    .replace(/(poster)="(?!https?:|\/)([^"]+)"/g, (_, a, f) => `${a}="${asset(`blog/${f}`)}"`);
 
   return (
     <div className="pt-28 pb-4">
@@ -68,7 +71,7 @@ export default function PostPage({ section = "blog" }: { section?: "blog" | "sto
         <div className="gold-rule w-24 mt-6" />
         {fallback && <p className="mt-8 text-sm font-sans text-gold/80 border border-gold/30 px-4 py-3">{b.notTranslated}</p>}
         {v.cover && (
-          <img src={asset(`blog/${v.cover}`)} alt="" className="post-cover mt-10" />
+          <img src={display(`blog/${v.cover}`)} data-full={asset(`blog/${v.cover}`)} data-larger={hasLarger(`blog/${v.cover}`) ? "" : undefined} alt="" className="post-cover mt-10" />
         )}
         <div className="prose-noir mt-6" dangerouslySetInnerHTML={{ __html: html }} />
       </article>

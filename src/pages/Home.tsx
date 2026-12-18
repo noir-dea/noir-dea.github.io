@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import heroImg from "@/assets/hero-noir.jpg";
 import { useLang, useTitle } from "@/i18n";
-import { asset } from "@/config";
+import { asset, thumb } from "@/config";
 import { FogLogo } from "@/components/FogLogo";
 import { animateScrollTo } from "@/lib/scroll";
 import { artworks } from "@/content/gallery";
@@ -96,7 +96,7 @@ export default function HomePage() {
             <div className="grid grid-cols-3 gap-1.5 md:gap-4">
               {randomArts.map((a) => (
                 <Link key={a.id} to={to("/gallery")} className="block aspect-square overflow-hidden">
-                  <img src={asset(a.file)} alt={t.galleryTitles[a.id] ?? ""} className="w-full h-full object-cover" loading="lazy" />
+                  <img src={thumb(a.file)} alt={t.galleryTitles[a.id] ?? ""} className="w-full h-full object-cover" loading="lazy" />
                 </Link>
               ))}
             </div>
@@ -123,7 +123,7 @@ export default function HomePage() {
                     <p className="font-serif text-base text-foreground/70 mt-3 leading-relaxed line-clamp-3">{v.excerpt}</p>
                     {v.cover && (
                       <div className="mt-5 aspect-[4/3] overflow-hidden">
-                        <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" loading="lazy" />
+                        <img src={thumb(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" loading="lazy" />
                       </div>
                     )}
                   </Link>

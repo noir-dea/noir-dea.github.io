@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
 import { useLang, useTitle } from "@/i18n";
 import { posts, pick, formatDate } from "@/content/blog";
-import { asset } from "@/config";
+import { asset, thumb } from "@/config";
 
 export default function BlogPage({ section = "blog" }: { section?: "blog" | "stories" }) {
   const { t, to, lang } = useLang();
@@ -113,7 +113,7 @@ export default function BlogPage({ section = "blog" }: { section?: "blog" | "sto
                     </div>
                     {v.cover && (
                       <div className="md:col-span-4 gallery-card aspect-[4/3]">
-                        <img src={asset(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover" loading="lazy" />
+                        <img src={thumb(`blog/${v.cover}`)} alt="" className="w-full h-full object-cover" loading="lazy" />
                       </div>
                     )}
                     <div className={v.cover ? "md:col-span-8" : "md:col-span-12"}>

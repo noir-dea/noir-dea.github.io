@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLang, useTitle } from "@/i18n";
 import { artworks, type Artwork } from "@/content/gallery";
-import { asset } from "@/config";
+import { asset, thumb } from "@/config";
 
 export default function GalleryPage() {
   const { t } = useLang();
@@ -35,7 +35,7 @@ export default function GalleryPage() {
         <div className="max-w-[1200px] mx-auto px-6 md:px-12 columns-2 lg:columns-3 gap-3 md:gap-6">
           {artworks.map((item, i) => (
             <figure key={item.id} className="gallery-card mb-3 md:mb-6 break-inside-avoid cursor-zoom-in" onClick={() => setIndex(i)}>
-              <img src={asset(item.file)} alt={t.galleryTitles[item.id]} className="w-full h-auto block" loading="lazy" />
+              <img src={thumb(item.file)} alt={t.galleryTitles[item.id]} className="w-full h-auto block" loading="lazy" />
               <figcaption className="absolute bottom-0 inset-x-0 p-5 z-10 translate-y-2 opacity-0 transition-all duration-500 [.gallery-card:hover_&]:translate-y-0 [.gallery-card:hover_&]:opacity-100">
                 <div className="text-[0.6rem] tracking-luxury uppercase font-sans text-gold">{item.year}</div>
                 <div className="font-display text-xl text-ivory mt-1">{t.galleryTitles[item.id]}</div>
