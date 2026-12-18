@@ -57,7 +57,9 @@ function NotFound() {
 
 function LangLayout() {
   const { lang } = useParams();
-  if (!isLang(lang)) return <Navigate to={`/${preferredLang()}`} replace />;
+  const { pathname, hash } = useLocation();
+  // An address without a language (e.g. /read/ from an email) opens the same page in the reader's language.
+  if (!isLang(lang)) return <Navigate to={`/${preferredLang()}${pathname.replace(/\/$/, "")}/${hash}`} replace />;
   return (
     <LangProvider lang={lang}>
       <div className="min-h-screen flex flex-col grain">
