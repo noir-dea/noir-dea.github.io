@@ -1,5 +1,5 @@
 ---
-title: POV: You’re Having a Fight, but Home Is Too Lonely and Cold to Keep Pretending…
+title: POV
 date: 2025-10-03
 tags: Art
 cover: 2025-10-03-1263-1.jpg

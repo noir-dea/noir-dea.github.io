@@ -1,5 +1,5 @@
 ---
-title: You’ve Already Seen Her at the End of the Prologue…
+title: When She Was Still Alive
 date: 2024-07-11
 tags: Notes
 cover: 2024-07-11-574-1.jpg

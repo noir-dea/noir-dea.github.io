@@ -1,5 +1,5 @@
 ---
-title: What If Dea Were a Hidden-Object Detective Game? 🔍 The Little Demon Can Only See…
+title: A Hidden-Object Detective Game
 date: 2025-10-27
 tags: Art
 cover: 2025-10-27-1298-1.jpg

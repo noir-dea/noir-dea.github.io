@@ -1,5 +1,5 @@
 ---
-title: Kassandra’s Birthday Was on 21 January 😱
+title: Kassandra’s Birthday
 date: 2026-02-05
 tags: Sketches
 cover: 2026-02-05-1490-1.jpg
