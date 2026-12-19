@@ -1,10 +1,10 @@
 ---
-title: What If Dea Were a Hidden-Object Detective Game? 🔍 The Little Demon Can Only See…
+title: What If Dea Were a Hidden-Object Detective Game? 🔍
 date: 2025-10-27
 tags: Art
 cover: 2025-10-27-1298-1.jpg
 ---
-What if Dea were a hidden-object detective game? 🔍 *The little demon can only see Kass.* 👹
+*The little demon can only see Kass.* 👹
 
 *You could call it a family portrait.*
 

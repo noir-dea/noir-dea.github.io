@@ -4,7 +4,7 @@ date: 2026-02-09
 tags: Notes
 cover: 2026-02-09-1497-1.jpg
 ---
-That’s it — I’ve finally tied up all the loose ends in the comic: the detective, noir, romantic, and still-spoilery ones. Some of the revelations were enough to make me blush, haha. But I’m really happy with how everything has come together. The story now works as a whole instead of falling apart into an endless chain of relationship drama and mysteries.
+The detective, noir, romantic, and still-spoilery ones. Some of the revelations were enough to make me blush, haha. But I’m really happy with how everything has come together. The story now works as a whole instead of falling apart into an endless chain of relationship drama and mysteries.
 
 The only thing still driving me mad is the first chapter. But I’ll finish it as it is. I don’t want to go back and redo something that already has a shape of its own. Everything else will be updated.
 

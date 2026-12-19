@@ -4,8 +4,7 @@ date: 2025-08-08
 tags: Friday Noir
 cover: 2025-08-08-1180-1.jpg
 ---
-*If happiness was a tangible thing
-It would be you* ✨
+*It would be you* ✨
 
 *Ох, всем бы так радоваться переезду!..
 
