@@ -28,7 +28,7 @@ function parse(raw: string): PostVersion {
     }
   }
   body = ruTypo(body);
-  const plain = body.replace(/^\s*([-*_])\1{2,}\s*$/gm, " ").replace(/<[^>]+>/g, " ").replace(/[#>*_`\[\]!]/g, "").replace(/\(.*?\)/g, "").replace(/\s+/g, " ").trim();
+  const plain = body.replace(/^\s*([-*_])\1{2,}\s*$/gm, " ").replace(/<[^>]+>/g, " ").replace(/!\[[^\]]*\]\([^)]*\)/g, " ").replace(/[#>*_`\[\]]/g, "").replace(/\(.*?\)/g, "").replace(/\s+/g, " ").trim();
   return {
     title: ruTypo(head.title || "Untitled"),
     date: head.date || "",
