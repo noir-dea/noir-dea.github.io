@@ -65,7 +65,7 @@ export default function PostPage({ section = "blog" }: { section?: "blog" | "sto
         <Link to={`${to(`/${section}`)}#post-${slug}`} className="link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.back}</Link>
         <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-1 text-[0.65rem] tracking-luxury uppercase font-sans text-foreground/50">
           <span>{formatDate(v.date, lang)}</span>
-          {section !== "stories" && !v.tags.some((tg) => tg.toLowerCase() === "stories") && v.tags.map((tg) => <span key={tg} className="text-gold/80">{tg}</span>)}
+          {section !== "stories" && !v.tags.some((tg) => tg.toLowerCase() === "stories") && v.tags.map((tg) => <span key={tg} className="text-gold/80">{b.tagNames[tg] ?? tg}</span>)}
         </div>
         <h1 className="font-display text-4xl md:text-5xl mt-4 leading-[1.05]">{v.title}</h1>
         <div className="gold-rule w-24 mt-6" />

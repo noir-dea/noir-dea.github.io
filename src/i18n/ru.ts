@@ -131,6 +131,7 @@ const ru: Dict = {
     onlyIn: "Только на английском",
     notTranslated: "Эта запись пока не переведена на русский — показан оригинал.",
     readMore: "Читать →",
+    tagNames: { Art: "Арт", Comic: "Комикс", "Friday Noir": "Пятничный нуар", Music: "Музыка", Notes: "Заметки", Other: "Разное", Sketches: "Скетчи", Stories: "Истории", Text: "Текст" } as Record<string, string>,
   },
   notify: {
     title: "Не пропустите новые страницы!",

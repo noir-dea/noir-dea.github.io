@@ -1,5 +1,5 @@
 ---
-title: “Why Are You Looking at Me Like That?”
+title: Why Are You Looking at Me Like That?
 date: 2026-12-04
 tags: Art
 cover: 2026-12-04-nd203-1.jpg

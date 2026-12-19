@@ -1,5 +1,5 @@
 ---
-title: red thread
+title: Red Thread
 date: 2024-12-22
 tags: Art
 cover: 2024-12-22-795-1.jpg

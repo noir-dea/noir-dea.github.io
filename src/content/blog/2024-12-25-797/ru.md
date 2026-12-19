@@ -1,5 +1,5 @@
 ---
-title: fabric and details
+title: Fabric and Details
 date: 2024-12-25
 tags: Art
 cover: 2024-12-25-797-1.jpg

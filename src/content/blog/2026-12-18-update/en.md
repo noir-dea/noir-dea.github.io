@@ -1,5 +1,5 @@
 ---
-title: Hello, dear detectives!
+title: Hello, Dear Detectives!
 date: 2026-12-18
 tags: Comic
 cover: 2026-12-18-update-1.jpg

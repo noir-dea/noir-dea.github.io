@@ -1,5 +1,5 @@
 ---
-title: If I fell in love with you
+title: If I Fell in Love with You
 date: 2024-03-05
 tags: Art
 cover: 2024-03-05-416-1.jpg

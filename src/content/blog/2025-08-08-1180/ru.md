@@ -1,5 +1,5 @@
 ---
-title: If happiness was a tangible thing
+title: If Happiness Was a Tangible Thing
 date: 2025-08-08
 tags: Friday Noir
 cover: 2025-08-08-1180-1.jpg

@@ -1,5 +1,5 @@
 ---
-title: I'm not that girl
+title: I’m Not That Girl
 date: 2026-08-07
 tags: Stories, Art
 cover: 2026-08-07-1772-1.jpg

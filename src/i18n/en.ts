@@ -129,6 +129,7 @@ const en = {
     onlyIn: "Available in Russian only",
     notTranslated: "This entry has not been translated into English yet — showing the original.",
     readMore: "Read →",
+    tagNames: { Art: "Art", Comic: "Comic", "Friday Noir": "Friday Noir", Music: "Music", Notes: "Notes", Other: "Other", Sketches: "Sketches", Stories: "Stories", Text: "Text" } as Record<string, string>,
   },
   notify: {
     title: "Don’t miss new pages!",

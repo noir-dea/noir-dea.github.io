@@ -1,5 +1,5 @@
 ---
-title: “Far Beyond the Line of Breakwaters…”
+title: Far Beyond the Line of Breakwaters…
 date: 2023-09-28
 tags: Art
 cover: 2023-09-28-43-1.jpg

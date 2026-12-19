@@ -1,5 +1,5 @@
 ---
-title: “W-What, for Me?”
+title: W-What, for Me?
 date: 2025-05-27
 tags: Art
 cover: 2025-05-27-1069-1.jpg
