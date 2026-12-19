@@ -1,5 +1,5 @@
 ---
-title: A Portrait of the Two of Them 🤎
+title: I Forgot to Share This Portrait of the Two of Them 🤎 Drew It on a Whim a Month Ago
 date: 2025-11-26
 tags: Art
 cover: 2025-11-26-1354-1.jpg

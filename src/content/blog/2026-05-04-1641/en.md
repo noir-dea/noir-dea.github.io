@@ -1,5 +1,5 @@
 ---
-title: Lowbrow Jokes
+title: I’m Allowed to Make Lowbrow Jokes When They’re Very Much in Character 🟡 By the Way…
 date: 2026-05-04
 tags: Art, Comic
 cover: 2026-05-04-1641-1.jpg

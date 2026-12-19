@@ -1,5 +1,5 @@
 ---
-title: All the Loose Ends Tied Up
+title: That’s It — I’ve Finally Tied Up All the Loose Ends in the Comic
 date: 2026-02-09
 tags: Notes
 cover: 2026-02-09-1497-1.jpg
