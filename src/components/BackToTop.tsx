@@ -16,7 +16,7 @@ export function BackToTop({ label }: { label: string }) {
       aria-label={label}
       title={label}
       onClick={() => animateScrollTo(0, Math.min(1400, 500 + window.scrollY / 20))}
-      className={`fixed z-40 right-4 bottom-5 md:right-8 md:bottom-8 w-11 h-11 md:w-12 md:h-12 flex items-center justify-center
+      className={`fixed z-40 right-4 bottom-[calc(4.6rem+env(safe-area-inset-bottom))] md:right-8 md:bottom-8 w-11 h-11 md:w-12 md:h-12 flex items-center justify-center
         rounded-full border border-gold/50 bg-background/80 backdrop-blur-sm text-gold
         hover:bg-gold hover:text-charcoal transition-all duration-300
         ${show ? "opacity-100 translate-y-0" : "opacity-0 translate-y-3 pointer-events-none"}`}

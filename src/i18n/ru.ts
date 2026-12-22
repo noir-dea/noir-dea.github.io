@@ -12,6 +12,7 @@ const ru: Dict = {
     stories: "Истории — Noir Dea",
   },
   nav: {
+    home: "Главная",
     read: "Комикс",
     blog: "Блог",
     gallery: "Галерея",

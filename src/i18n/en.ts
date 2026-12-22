@@ -10,6 +10,7 @@ const en = {
     stories: "Stories — Noir Dea",
   },
   nav: {
+    home: "Home",
     read: "Comic",
     blog: "Blog",
     gallery: "Gallery",

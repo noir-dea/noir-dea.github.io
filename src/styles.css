@@ -153,6 +153,8 @@
   .text-balance { text-wrap: balance; }
 
   .tracking-luxury { letter-spacing: 0.32em; }
+  /* the narrowest phones (320 px): a little less spacing so small caps lines don't break */
+  @media (max-width: 359px) { .tracking-luxury { letter-spacing: 0.22em; } }
   .tracking-refined { letter-spacing: 0.18em; }
 
   .link-elegant {
@@ -328,6 +330,13 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
   mask-image: linear-gradient(to right, transparent 0%, #000 55%), linear-gradient(to bottom, transparent 0%, #000 18%, #000 78%, transparent 100%);
   mask-composite: intersect;
 }
+/* phones: the map fills the whole card as a faint background, fading only at the top and bottom */
+@media (max-width: 767px) {
+  .map-fade {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 85%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 85%, transparent 100%);
+  }
+}
 
 /* Chapter cover kept clear of the text: strip on top (mobile), right side (desktop) */
 .cover-side {
@@ -347,7 +356,7 @@ a:focus-visible, button:focus-visible { outline: 1px solid color-mix(in oklab, v
 
 /* Avoid lone last words on a line */
 p, li, blockquote, figcaption { text-wrap: pretty; }
-h1, h2, h3 { text-wrap: balance; }
+h1, h2, h3 { text-wrap-style: balance; }
 
 
 /* Cormorant Garamond has small lowercase letters: read it ~12% larger.

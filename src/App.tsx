@@ -2,6 +2,7 @@ import { Routes, Route, Link, Navigate, Outlet, useLocation, useNavigationType, 
 import { useEffect } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { BottomNav } from "@/components/BottomNav";
 import { LangProvider, isLang, preferredLang, useLang } from "@/i18n";
 import HomePage from "@/pages/Home";
 import AboutPage from "@/pages/About";
@@ -62,10 +63,11 @@ function LangLayout() {
   if (!isLang(lang)) return <Navigate to={`/${preferredLang()}${pathname.replace(/\/$/, "")}/${hash}`} replace />;
   return (
     <LangProvider lang={lang}>
-      <div className="min-h-screen flex flex-col grain">
+      <div className="min-h-screen flex flex-col grain pb-[calc(3.6rem+env(safe-area-inset-bottom))] md:pb-0">
         <SiteHeader />
         <main className="flex-1"><Outlet /></main>
         <SiteFooter />
+        <BottomNav />
       </div>
     </LangProvider>
   );

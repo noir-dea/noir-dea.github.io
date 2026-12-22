@@ -95,7 +95,7 @@ export default function AboutPage() {
                 aria-hidden
                 src={asset("about/map.jpg")}
                 alt=""
-                className="map-fade absolute right-0 top-0 h-full w-auto max-w-[75%] md:max-w-[60%] object-cover object-left opacity-55"
+                className="map-fade absolute inset-0 w-full h-full object-cover object-center opacity-20 md:inset-auto md:right-0 md:top-0 md:w-auto md:max-w-[60%] md:object-left md:opacity-55"
                 loading="lazy"
               />
               <div className="relative px-6 md:px-10 py-8 md:py-12">
