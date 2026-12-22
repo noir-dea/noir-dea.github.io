@@ -34,14 +34,14 @@ export default function GalleryPage() {
           <span className="text-[0.7rem] tracking-luxury uppercase text-gold font-sans">{g.eyebrow}</span>
           <h1 className="font-display text-4xl md:text-6xl mt-6 leading-none">{g.title}</h1>
           <p className="font-serif italic text-xl text-foreground/70 mt-6 max-w-2xl">{g.subtitle}</p>
-          <div role="tablist" aria-label={g.title} className="flex gap-2 mt-8 overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0 [scrollbar-width:none]">
+          <div role="tablist" aria-label={g.title} className="flex flex-wrap gap-2 mt-8">
             {cats.map((c) => (
               <button
                 key={c}
                 role="tab"
                 aria-selected={cat === c}
                 onClick={() => { setCat(c); setIndex(null); }}
-                className={`shrink-0 whitespace-nowrap font-sans text-[0.66rem] tracking-[0.2em] uppercase px-4 py-2.5 border transition-colors ${cat === c ? "border-gold text-gold" : "border-border text-foreground/60 hover:text-foreground"}`}
+                className={`whitespace-nowrap font-sans text-[0.62rem] md:text-[0.66rem] tracking-[0.16em] md:tracking-[0.2em] uppercase px-3 md:px-4 py-2.5 border transition-colors ${cat === c ? "border-gold text-gold" : "border-border text-foreground/60 hover:text-foreground"}`}
               >
                 {g.cats[c]}
               </button>

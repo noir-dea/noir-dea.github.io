@@ -74,18 +74,18 @@ export default function HomePage() {
       <Link
         id="news"
         to={to(latest.path)}
-        className="group block scroll-mt-16 border-y border-gold/40 bg-card/40 hover:bg-card/70 transition-colors"
+        className="group block scroll-mt-16 bg-gold text-charcoal hover:bg-ivory transition-colors"
       >
         <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-4 md:py-5 flex items-center justify-between gap-4">
           <div className="flex flex-col md:flex-row md:items-baseline md:gap-6 min-w-0">
-            <span className="text-[0.66rem] tracking-[0.2em] md:tracking-luxury uppercase text-gold font-sans whitespace-nowrap">
+            <span className="text-[0.66rem] tracking-[0.2em] md:tracking-luxury uppercase text-charcoal/70 font-sans whitespace-nowrap">
               {h.newEyebrow}{latestDate ? ` · ${formatDate(latestDate, lang)}` : ""}
             </span>
             <span className="font-display text-xl md:text-2xl mt-1 md:mt-0 truncate">
               {latestTitle}{latestPart ? `, ${latestPart.toLowerCase()}` : ""}
             </span>
           </div>
-          <span className="shrink-0 font-serif text-lg text-gold group-hover:text-foreground transition-colors">{h.newRead}</span>
+          <span className="shrink-0 font-serif text-lg text-charcoal">{h.newRead}</span>
         </div>
       </Link>
 
