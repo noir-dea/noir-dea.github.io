@@ -2,12 +2,13 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useLang, useTitle } from "@/i18n";
 import { posts, pick, formatDate } from "@/content/blog";
-import { asset, display, hasLarger } from "@/config";
+import { asset, display, hasLarger, thumb } from "@/config";
 
 export default function PostPage({ section = "blog" }: { section?: "blog" | "stories" }) {
   const { slug } = useParams();
   const { t, to, lang } = useLang();
   const b = section === "stories" ? { ...t.blog, back: t.stories.back } : t.blog;
+  const isStory = (p: (typeof posts)[number]) => pick(p, lang).v.tags.some((tg) => tg.toLowerCase() === "stories");
   const post = posts.find((p) => p.slug === slug);
   const picked = post ? pick(post, lang) : null;
   useTitle(picked ? `${picked.v.title} — Noir Dea` : t.meta.blog);
@@ -53,6 +54,11 @@ export default function PostPage({ section = "blog" }: { section?: "blog" | "sto
     );
   }
   const { v, fallback } = picked;
+  // neighbours in the same section; posts are newest first
+  const siblings = posts.filter((p) => isStory(p) === (section === "stories"));
+  const at = siblings.findIndex((p) => p.slug === slug);
+  const older = at >= 0 ? siblings[at + 1] : undefined;
+  const newer = at > 0 ? siblings[at - 1] : undefined;
   // Resolve relative image paths in posts to /public/blog/
   // Images show a light copy; data-full points at the original, opened on click.
   const html = v.html
@@ -75,6 +81,32 @@ export default function PostPage({ section = "blog" }: { section?: "blog" | "sto
         )}
         <div className="prose-noir mt-6" dangerouslySetInnerHTML={{ __html: html }} />
       </article>
+
+      {(older || newer) && (
+        <nav className="max-w-[760px] mx-auto px-6 mt-14 pt-8 border-t border-border grid sm:grid-cols-2 gap-4">
+          {[older, newer].map((p, i) => {
+            if (!p) return <span key={i} className="max-sm:hidden" />;
+            const pv = pick(p, lang).v;
+            const right = i === 1;
+            return (
+              <Link
+                key={p.slug}
+                to={to(`/${section}/${p.slug}`)}
+                className={`group flex items-center gap-4 border border-border hover:border-gold/50 transition-colors p-3 ${right ? "sm:flex-row-reverse sm:text-right" : ""}`}
+              >
+                {pv.cover && <img src={thumb(`blog/${pv.cover}`)} alt="" loading="lazy" className="w-16 h-16 object-cover shrink-0" />}
+                <div className="min-w-0">
+                  <div className="text-[0.62rem] tracking-[0.2em] uppercase font-sans text-gold">{right ? b.newer : b.older}</div>
+                  <div className="font-display text-lg leading-tight mt-1 line-clamp-2 group-hover:text-gold transition-colors">{pv.title}</div>
+                </div>
+              </Link>
+            );
+          })}
+        </nav>
+      )}
+      <div className="text-center mt-8">
+        <Link to={`${to(`/${section}`)}#post-${slug}`} className="link-elegant text-[0.7rem] tracking-luxury uppercase font-sans text-gold">{b.back}</Link>
+      </div>
       {zoom && (
         <div className="fixed inset-0 z-[100] bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 md:p-10 lightbox-in cursor-zoom-out" onClick={() => setZoom(null)}>
           <button className="absolute top-6 right-6 text-gold text-3xl font-display" aria-label="Close" onClick={() => setZoom(null)}>×</button>

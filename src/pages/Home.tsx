@@ -6,10 +6,11 @@ import { asset, thumb } from "@/config";
 import { FogLogo } from "@/components/FogLogo";
 import { animateScrollTo } from "@/lib/scroll";
 import { artworks } from "@/content/gallery";
-import { posts, pick } from "@/content/blog";
+import { posts, pick, formatDate } from "@/content/blog";
+import { units } from "@/content/comic";
 
 function scrollToStory() {
-  const el = document.getElementById("story");
+  const el = document.getElementById("news") ?? document.getElementById("story");
   if (el) animateScrollTo(el.getBoundingClientRect().top + window.scrollY - 64);
 }
 
@@ -20,6 +21,11 @@ export default function HomePage() {
   const latestStories = posts.map((p) => ({ p, ...pick(p, lang) })).filter((x) => x.v.tags.some((tg) => tg.toLowerCase() === "stories")).slice(0, 3);
   const h = t.home;
   useTitle(t.meta.siteTitle);
+  // newest readable part: the last unit in reading order
+  const latest = units[units.length - 1];
+  const latestTitle = t.comic.chapters[latest.chapter.key].title;
+  const latestPart = latest.part ? `${t.comic.part} ${latest.partIndex! + 1}` : null;
+  const latestDate = latest.part?.date;
 
   return (
     <>
@@ -63,6 +69,25 @@ export default function HomePage() {
           </svg>
         </button>
       </section>
+
+      {/* NEW: the latest part, one line under the first screen */}
+      <Link
+        id="news"
+        to={to(latest.path)}
+        className="group block scroll-mt-16 border-y border-gold/40 bg-card/40 hover:bg-card/70 transition-colors"
+      >
+        <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-4 md:py-5 flex items-center justify-between gap-4">
+          <div className="flex flex-col md:flex-row md:items-baseline md:gap-6 min-w-0">
+            <span className="text-[0.66rem] tracking-[0.2em] md:tracking-luxury uppercase text-gold font-sans whitespace-nowrap">
+              {h.newEyebrow}{latestDate ? ` · ${formatDate(latestDate, lang)}` : ""}
+            </span>
+            <span className="font-display text-xl md:text-2xl mt-1 md:mt-0 truncate">
+              {latestTitle}{latestPart ? `, ${latestPart.toLowerCase()}` : ""}
+            </span>
+          </div>
+          <span className="shrink-0 font-serif text-lg text-gold group-hover:text-foreground transition-colors">{h.newRead}</span>
+        </div>
+      </Link>
 
       {/* STORY */}
       <section id="story" className="scroll-mt-16 relative overflow-hidden pt-16 pb-[3.25rem] md:py-32">

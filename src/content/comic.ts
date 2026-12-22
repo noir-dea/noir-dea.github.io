@@ -5,7 +5,7 @@
 import type { Lang } from "@/i18n";
 
 export type Pages = Record<Lang, number>;
-export type Part = { id: string; pages: Pages };
+export type Part = { id: string; pages: Pages; date?: string }; // date "YYYY-MM-DD": shown in the "New" line on the home page
 export type Chapter = {
   id: string; // folder name + url segment
   key: "prologue" | "chapter1";
