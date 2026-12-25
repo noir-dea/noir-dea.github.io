@@ -39,8 +39,6 @@ const ru: Dict = {
     seeAll: "Смотреть всё",
     aboutEyebrow: "— О проекте",
     readMoreAbout: "Читать полностью",
-    newEyebrow: "Новое",
-    newRead: "Читать →",
     storiesEyebrow: "— Рассказы",
     readAllStories: "Прочесть все",
     quote: "«Я работаю в одной области, вы в другой, но мы можем помочь друг другу!»",

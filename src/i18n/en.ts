@@ -37,8 +37,6 @@ const en = {
     seeAll: "See All",
     aboutEyebrow: "— About",
     readMoreAbout: "Read More",
-    newEyebrow: "New",
-    newRead: "Read →",
     storiesEyebrow: "— Tales",
     readAllStories: "Read All",
     quote: "‘Look, we’re in different areas, but we can still help each other.’",
