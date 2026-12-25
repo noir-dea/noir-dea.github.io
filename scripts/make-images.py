@@ -1,6 +1,6 @@
 """Make light copies of the site's big images (run after adding images, then commit the output).
 
-public/_t/...  thumbnails, 800 px wide, for grids and cards
+public/_t/...  thumbnails, 720 px wide (quality 78), for grids and cards: sharp on retina in a 3-column grid, ~25% lighter than 800 px
 public/_d/...  display copies, 1600 px wide, for post pages (the original still opens on click)
 src/content/images.json  which images have which copies
 """
@@ -8,7 +8,8 @@ import json, os
 from PIL import Image
 
 ROOTS = ["gallery", "blog", "about"]
-THUMB_W, DISP_W = 800, 1600
+THUMB_W, DISP_W = 720, 1600
+JPEG = {"t": dict(quality=78, progressive=True, optimize=True, subsampling=2), "d": dict(quality=82, progressive=True)}
 out = {}
 for root in ROOTS:
     for dirpath, _, files in os.walk(os.path.join("public", root)):
@@ -33,7 +34,7 @@ for root in ROOTS:
                     w = min(width, im.width)
                     h = round(im.height * w / im.width)
                     r = im.convert("RGBA" if has_alpha else "RGB").resize((w, h), Image.LANCZOS)
-                    r.save(dst, **({} if has_alpha else {"quality": 82, "progressive": True}))
+                    r.save(dst, **({} if has_alpha else JPEG[key]))
                 entry[key] = dst_rel
             out[rel] = entry
 with open("src/content/images.json", "w") as fh:
